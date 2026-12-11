@@ -44,6 +44,4 @@ weight: 5
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an array of integers `nums` and an integer `k`, return the total number of continuous subarrays whose sum equals to `k`.
-
-A **subarray** is a contiguous non-empty sequence of elements within an array.
+Count the contiguous, non-empty blocks of the integer array `nums` whose elements add up to exactly `k`, and return that count. The array may contain negative numbers.

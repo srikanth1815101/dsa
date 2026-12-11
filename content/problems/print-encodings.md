@@ -42,8 +42,6 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given a string of digits `str`, decode it into all possible English letter strings according to the mapping:
-- `'1'` $\rightarrow$ `'a'`, `'2'` $\rightarrow$ `'b'`, ..., `'26'` $\rightarrow$ `'z'`
-- Any digit sequence starting with `'0'` has no corresponding character and is invalid.
+Digits stand for lowercase letters using `'1'` $\rightarrow$ `'a'`, `'2'` $\rightarrow$ `'b'`, ..., `'26'` $\rightarrow$ `'z'`. A group of digits that starts with `'0'` stands for nothing and is invalid.
 
-Return a list of strings containing all valid decoded letter sequences.
+List every letter string that the digit string `str` could represent, and return them as a list.

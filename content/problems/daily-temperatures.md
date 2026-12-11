@@ -43,6 +43,6 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an array of integers `temperatures` representing daily temperatures, return an array `answer` such that `answer[i]` is the number of days you have to wait after the `i-th` day to get a warmer temperature.
+The array `temperatures` lists one temperature per day. For each day `i`, count how many days you must wait until a strictly warmer day occurs.
 
-If there is no future day for which this is possible, keep `answer[i] == 0` instead.
+Return these counts as the array `answer`, and use `answer[i] == 0` for any day after which it never gets warmer.

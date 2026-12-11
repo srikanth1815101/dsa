@@ -45,10 +45,10 @@ weight: 87
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Implement a **Disjoint Set Union (Union-Find)** data structure supporting `n` elements labeled from `0` to `n - 1`.
+Build a **Disjoint Set Union (Union-Find)** structure over `n` elements labelled `0` to `n - 1`, starting with every element in its own group.
 
-You are given an integer `n` and a 2D array `operations` where each element represents one of the following operations:
-- `[1, u, v]`: Connect element `u` with element `v` (`union(u, v)`).
-- `[2, u, v]`: Check whether element `u` and element `v` belong to the same connected component (`connected(u, v)`).
+The 2D array `operations` holds two kinds of request:
+- `[1, u, v]`: merge the groups of `u` and `v` (`union(u, v)`).
+- `[2, u, v]`: ask whether `u` and `v` are currently in the same group (`connected(u, v)`).
 
-Return a boolean array containing the results of all type `2` (`connected`) queries in the order they appear.
+Return a boolean array with the answer to every type `2` request, in order.

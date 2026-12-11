@@ -43,6 +43,6 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an array of integers `arr` representing a pre-order binary tree serialization with `-1` denoting `null`, return the vertical order traversal of the binary tree's node values.
+A binary tree is supplied as its pre-order serialization `arr`, with `-1` standing for `null`. Group its node values by vertical column.
 
-For each node at coordinate `(row, col)`, its left child is positioned at `(row + 1, col - 1)` and its right child is at `(row + 1, col + 1)`. The root node is located at `(0, 0)`. The vertical order traversal progresses from the leftmost column to the rightmost column. Within each column, nodes are ordered from top to bottom (row by row). Return the result as a 2D array of integers. If the tree is empty, return an empty 2D array `[]`.
+Place the root at `(0, 0)`. A node at `(row, col)` has its left child at `(row + 1, col - 1)` and its right child at `(row + 1, col + 1)`. List the columns from the leftmost to the rightmost, and within each column list the nodes from top to bottom (row by row). Return the result as a 2D array, or `[]` for an empty tree.

@@ -43,6 +43,6 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an array of integers `nums` which is sorted in ascending order, and an integer `target`, write a function to search `target` in `nums`. If `target` exists, then return its 0-based index. Otherwise, return `-1`.
+The array `nums` is sorted in ascending order. Locate `target` in it and return its 0-based index, or `-1` if it does not occur.
 
-You must write an algorithm with $O(\log n)$ runtime complexity.
+Your solution must run in $O(\log n)$ time, so a linear scan is not acceptable.

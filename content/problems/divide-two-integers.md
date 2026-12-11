@@ -43,10 +43,10 @@ weight: 75
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given two integers `dividend` and `divisor`, divide two integers without using multiplication, division, and mod operator.
+Compute `dividend / divisor` for two integers without using the multiplication, division or modulus operators.
 
-The integer division should truncate toward zero, which means losing its fractional part. For example, `8.345` would be truncated to `8`, and `-2.7335` would be truncated to `-2`.
+The result is truncated toward zero, discarding any fractional part, so `8.345` becomes `8` and `-2.7335` becomes `-2`.
 
-Return the **quotient** after dividing `dividend` by `divisor`.
+Return the resulting **quotient**.
 
-**Note:** Assume we are dealing with an environment that could only store integers within the **32-bit signed integer range**: `[-2^31, 2^31 - 1]`. For this problem, if the quotient is **strictly greater than** `2^31 - 1`, then return `2^31 - 1`, and if the quotient is **strictly less than** `-2^31`, then return `-2^31`.
+**Note:** Assume the environment can only store integers in the **32-bit signed range** `[-2^31, 2^31 - 1]`. If the true quotient is **strictly greater than** `2^31 - 1`, return `2^31 - 1`; if it is **strictly less than** `-2^31`, return `-2^31`.

@@ -43,8 +43,8 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-You are given an integer array `arr` of size `n`, where `arr[i]` represents the maximum number of steps you can jump forward from stair `i`.
+There are `n` stairs before the top, and `arr[i]` tells you the longest jump allowed from stair `i`.
 
-You start at stair `0` and want to reach the top at stair `n`. In each move from stair `i`, you can jump any distance `j` such that `1 <= j <= arr[i]` and `i + j <= n`.
+You begin on stair `0` and want to land exactly on stair `n`. From stair `i` you may jump any distance `j` with `1 <= j <= arr[i]`, provided `i + j <= n`.
 
-Determine the minimum number of moves required to climb from stair `0` to stair `n`. If it is impossible to reach the destination, return `-1`.
+Return the fewest jumps needed to reach stair `n`, or `-1` if it cannot be reached.

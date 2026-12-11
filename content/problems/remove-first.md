@@ -43,8 +43,8 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Implement the `removeFirst` operation for a singly linked list.
+Build the `removeFirst` operation of a singly linked list.
 
-Given an array of integers `arr` representing the initial nodes of a linked list in order, remove the first element (the head) from the linked list.
+The list holds the values of `arr` from head to tail. Delete its first node (the head).
 
-If the list is empty or contains only one node, the resulting list is empty. Return an array representing the sequence of remaining elements in the linked list.
+A list with zero or one node becomes empty. Return the remaining values, from head to tail, as an array.

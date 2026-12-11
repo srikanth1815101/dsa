@@ -1,9 +1,10 @@
 ---
 title: "Privacy Policy"
+description: "Privacy Policy for CSRGO DSA: what data is stored in your browser, what the contact form collects, and how Google AdSense and analytics use cookies."
 date: 2026-03-06
 layout: "legal"
 ---
-Last Updated: March 2026
+Last Updated: December 11, 2026
 
 CSRGO DSA ("we", "our", or "the platform") respects your privacy. This website is designed as a lightweight educational platform and does not require user accounts or personal data for normal use.
 
@@ -40,23 +41,27 @@ Providing this information is completely optional.
 
 ## 2. Cookies and Similar Technologies
 
-CSRGO DSA itself does not actively use tracking cookies.
+CSRGO DSA itself does not set first-party tracking cookies.
 
-However, certain third-party services (such as analytics providers or advertising networks) may use cookies to operate their services.
+Third-party services we use, Google Analytics and Google AdSense, set cookies to operate their services, as described below.
 
-## 3. Advertising
+### Google Analytics
 
-In the future, this website may display advertisements through services such as Google AdSense.
+We use Google Analytics to understand aggregate usage, for example which problems and learning paths are popular. This data is statistical and does not identify you personally to us. Your notes, progress and interview history stay in your browser and are never sent to analytics.
 
-Third-party vendors, including Google, may use cookies to serve ads based on your visits to this or other websites.
+## 3. Advertising (Google AdSense)
 
-Users may opt out of personalized advertising by visiting:
+This website uses Google AdSense to display advertisements that help keep the platform free.
 
-https://adssettings.google.com
+- Third-party vendors, including Google, use cookies to serve ads based on a user's prior visits to this website or other websites.
+- Google's use of advertising cookies enables it and its partners to serve ads to our users based on their visit to this site and/or other sites on the Internet.
+- Users may opt out of personalised advertising by visiting [Google Ads Settings](https://adssettings.google.com). You can also opt out of some third-party vendors' use of cookies for personalised advertising at [www.aboutads.info/choices](https://www.aboutads.info/choices/).
+- For more information, see [How Google uses information from sites or apps that use its services](https://policies.google.com/technologies/partner-sites).
+- Where required by law (for example, for visitors in the EEA, the UK and Switzerland), consent for personalised advertising is requested through a Google-certified consent message.
 
 ## 4. Third-Party Services
 
-The platform may rely on third-party services for hosting, analytics, or advertising.
+The platform relies on third-party services for hosting (GitHub Pages and Cloudflare), analytics (Google Analytics) and advertising (Google AdSense).
 
 These services operate under their own privacy policies.
 
@@ -74,4 +79,4 @@ This Privacy Policy may be updated from time to time. Updated versions will be p
 
 ## 8. Contact
 
-For questions regarding this Privacy Policy, please use the website contact form.
+For questions regarding this Privacy Policy, please use the [contact page](/contact/) or email [support@csrgo.com](mailto:support@csrgo.com).

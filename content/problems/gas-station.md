@@ -44,8 +44,8 @@ weight: 38
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-There are `n` gas stations along a circular route, where the amount of gas at the `i`-th station is `gas[i]`.
+`n` fuel stations sit on a circular road. Station `i` supplies `gas[i]` units of fuel, and driving from station `i` to the next station `(i + 1)` burns `cost[i]` units.
 
-You have a car with an unlimited gas tank and it costs `cost[i]` of gas to travel from the `i`-th station to its next `(i + 1)`-th station. You begin the journey with an empty tank at one of the gas stations.
+Your car's tank has no size limit and starts empty at whichever station you choose.
 
-Given two integer arrays `gas` and `cost`, return the starting gas station's index if you can travel around the circuit once in the clockwise direction, otherwise return `-1`. If there exists a solution, it is guaranteed to be unique.
+Return the index of a starting station from which you can drive one full lap clockwise without running out of fuel, or `-1` if no such station exists. When a valid start exists, it is unique.

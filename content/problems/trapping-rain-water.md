@@ -43,4 +43,6 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given `n` non-negative integers representing an elevation map where the width of each bar is `1`, compute how much water it can trap after raining.
+The array `height` describes a landscape of `n` side-by-side columns, each `1` unit wide, where `height[i]` is the height of column `i`.
+
+When it rains, water collects in the dips between taller columns. Return the total amount of water the landscape holds once the rain stops.

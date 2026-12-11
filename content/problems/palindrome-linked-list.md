@@ -43,6 +43,6 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an array of integers `arr` representing a singly linked list, determine whether the list is a palindrome. Return `true` if it is a palindrome, and `false` otherwise.
+A singly linked list is given as the array `arr`. Return `true` if its values read the same from head to tail as from tail to head, and `false` otherwise.
 
-Can you solve it in $O(n)$ time complexity and $O(1)$ auxiliary space complexity?
+Try to do it in $O(n)$ time with only $O(1)$ extra space.

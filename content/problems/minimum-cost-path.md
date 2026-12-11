@@ -43,8 +43,6 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an `m x n` grid filled with non-negative integers representing cell costs, find a path from the top-left cell `(0, 0)` to the bottom-right cell `(m - 1, n - 1)` which minimizes the sum of all cell values along the path.
+Each cell of the `m x n` grid holds a non-negative cost. Travel from the top-left cell `(0, 0)` to the bottom-right cell `(m - 1, n - 1)`, moving only down or right at each step.
 
-You can only move either down or right at any point in time.
-
-Return the minimum cost required to reach the bottom-right cell.
+Return the smallest possible sum of the cell costs along such a route.

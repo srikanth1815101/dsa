@@ -44,8 +44,6 @@ weight: 30
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-You are given the root of a binary tree represented by its pre-order serialized array (where `-1` represents a null node). We install cameras on the tree nodes.
+A binary tree is given by its pre-order serialization, where `-1` marks a null node. Cameras can be installed on nodes, and a camera watches its own node, that node's parent, and that node's direct children.
 
-Each camera at a node can monitor its parent, itself, and its immediate children.
-
-Return the minimum number of cameras needed to monitor all nodes of the tree.
+Return the fewest cameras needed so that every node in the tree is watched.

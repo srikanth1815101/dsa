@@ -45,8 +45,6 @@ weight: 91
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-There are `n` computers numbered from `0` to `n - 1` and a set of ethernet cable connections `connections` where `connections[i] = [a, b]` connects computers `a` and `b`.
+`n` computers are numbered `0` to `n - 1`, and each `connections[i] = [a, b]` is a cable between computers `a` and `b`. Computers in the same connected group can all reach each other, directly or through other computers.
 
-Any computer can reach any other computer directly or indirectly through intermediate computers if they belong to the same connected component.
-
-You can extract redundant cables from cycles and re-route them between any two disconnected computers. Return the minimum number of times you need to change cables to connect all computers. If it is impossible, return `-1`.
+You may unplug a cable that is not needed, because the computers it joins are already linked another way, and use it to join two computers in different groups. Return the fewest such moves needed to connect every computer, or `-1` if there are not enough cables.

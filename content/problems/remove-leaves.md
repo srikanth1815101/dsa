@@ -43,6 +43,6 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an array of integers `arr` representing the Euler tour traversal of a generic tree, remove all leaf nodes from the tree and return the level-order traversal of the pruned tree.
+A generic tree is supplied as the Euler tour array `arr`. Delete every node that is a leaf (has no children) and return the level-order traversal of what remains.
 
-Only the original leaf nodes (nodes with 0 children) should be removed in a single pruning pass; internal nodes that subsequently become childless must not be pruned. If the root itself is a leaf node, pruning leaves makes the tree empty, so return an empty array `[]`.
+Do this as a single pass: only the original leaves are removed, and a node that loses all its children in the process stays. If the root is itself a leaf, the tree becomes empty, so return `[]`.

@@ -44,9 +44,9 @@ weight: 29
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given the root of a binary tree represented by its pre-order serialized array (with `-1` indicating null nodes), flatten the tree into a "linked list" in-place:
+A binary tree is given by its pre-order serialization, with `-1` marking null nodes. Rearrange it in place into a "linked list" that reuses the tree nodes:
 
-- The "linked list" should use the same tree node structure where the `right` child pointer points to the next node in the list and the `left` child pointer is always null.
-- The "linked list" sequence corresponds precisely to the preorder traversal of the original binary tree.
+- Each node's `right` pointer leads to the next node in the list, and every `left` pointer is set to null.
+- The nodes appear in the same order as a preorder traversal of the original tree.
 
-Return an array containing the sequence of node values in the flattened linked list.
+Return the values of the flattened list, in order, as an array.

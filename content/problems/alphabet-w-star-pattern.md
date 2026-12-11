@@ -44,11 +44,11 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an odd integer `n`, construct the uppercase alphabet `W` star pattern across an `n x n` grid.
+Draw the capital letter `W` with stars on an `n x n` grid, where `n` is odd.
 
 ### Pattern Rules
-1. The total number of rows `n` is guaranteed to be an odd positive integer. The middle row is `mid = n / 2 + 1`.
-2. Vertical pillars of stars (`*`) run along the first column (`j = 1`) and the last column (`j = n`) for every row.
-3. In the lower half of the grid (where row index `i >= mid`), an inner inverted V (`/\`) of stars is formed along the main diagonal (`j = i`) and anti-diagonal (`i + j = n + 1`).
-4. Elements in each row are separated by a tab character (`\t`).
-5. Each row terminates immediately after column `n` with a newline character (`\n`) without trailing tabs.
+1. `n` is always an odd positive integer, and the middle row is `mid = n / 2 + 1`.
+2. Every row has a star (`*`) in its first column (`j = 1`) and its last column (`j = n`), forming the two outer strokes.
+3. From the middle row downward (row index `i >= mid`), two inner strokes forming an inverted V (`/\`) are drawn along the main diagonal (`j = i`) and the anti-diagonal (`i + j = n + 1`).
+4. Separate the cells of a row with a tab character (`\t`).
+5. End each row right after column `n` with a newline (`\n`), with no trailing tabs.

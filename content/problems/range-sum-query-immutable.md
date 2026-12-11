@@ -45,6 +45,6 @@ weight: 82
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an integer array `nums` and a sequence of queries `queries` where each query consists of a pair `[left, right]`, compute the sum of the elements in `nums` between indices `left` and `right` inclusive (i.e. `nums[left] + nums[left + 1] + ... + nums[right]`).
+The integer array `nums` never changes. Each query in `queries` is a pair `[left, right]` asking for `nums[left] + nums[left + 1] + ... + nums[right]`, inclusive.
 
-Return an integer array containing the answers to each query in order.
+Answer every query in order and return the answers as an integer array.

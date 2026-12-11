@@ -46,11 +46,11 @@ weight: 111
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Design a Tic-tac-toe game that is played on an `n x n` grid between two players.
+Model a game of Tic-tac-toe on an `n x n` board between two players.
 
-A move is guaranteed to be valid and is placed on an empty cell. Once a winning condition is reached, the winner is returned.
+Every move is valid and lands on an empty cell. A player wins by filling an entire row, column or diagonal.
 
-Implement the `solve` function that accepts `n` (the board dimensions) and `moves` (an array where `moves[i] = [row, col, player]`), and returns an array where each element is:
-- `0` if no player has won after the move,
-- `1` if Player 1 wins after the move,
-- `2` if Player 2 wins after the move.
+Write the `solve` function, which takes the board size `n` and the list `moves`, where `moves[i] = [row, col, player]`. After each move, report the state of the game in an output array:
+- `0` if nobody has won yet,
+- `1` if Player 1 has just won,
+- `2` if Player 2 has just won.

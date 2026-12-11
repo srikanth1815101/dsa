@@ -44,6 +44,6 @@ weight: 9
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an integer `numRows`, return the first `numRows` of **Pascal's triangle**.
+Build the first `numRows` rows of **Pascal's triangle** and return them.
 
-In **Pascal's triangle**, each number is the sum of the two numbers directly above it.
+Each row begins and ends with `1`, and every other entry is the sum of the two entries diagonally above it.

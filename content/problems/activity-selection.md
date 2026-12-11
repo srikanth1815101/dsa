@@ -44,8 +44,8 @@ weight: 35
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given `n` activities with their start and end times, select the maximum number of activities that can be performed by a single person, assuming that a person can only work on a single activity at a time.
+A single person has `n` activities to choose from, each with a start time and an end time, and can only do one activity at a time.
 
-An activity can start at the exact same moment that the previous activity finishes (i.e., if activity A ends at time `t`, activity B can start at time `t`).
+Two activities are compatible when one finishes no later than the other starts; an activity may begin at exactly the moment the previous one ends (if A ends at `t`, B may start at `t`).
 
-Return the maximum number of activities that can be selected.
+Return the largest number of mutually compatible activities the person can complete.

@@ -43,6 +43,6 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an array of integers `arr` representing a pre-order binary tree serialization with `-1` denoting `null`, and an integer `k`, find all nodes located exactly `k` levels below the root (where root is at level `0`).
+A binary tree is supplied as its pre-order serialization `arr`, with `-1` standing for `null`. The root is on level `0`, its children on level `1`, and so on.
 
-Return the values of all nodes at level `k` ordered from left to right as an array. If no nodes exist at level `k`, return an empty array `[]`.
+Return the values of all nodes that sit exactly on level `k`, listed from left to right. If level `k` has no nodes, return `[]`.

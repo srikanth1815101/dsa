@@ -42,6 +42,6 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an integer array `nums` that may contain duplicate elements, return all possible subsets (the power set).
+The integer array `nums` may contain repeated values. Return every possible subset of it (its power set).
 
-The solution set must not contain duplicate subsets. Return the solution in any order.
+Subsets made of the same values count as the same subset, so each must appear only once. Any order of the result is accepted.

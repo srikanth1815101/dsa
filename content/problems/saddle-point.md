@@ -43,10 +43,8 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an $r \times c$ matrix `mat` of distinct positive integers, find its **saddle point**.
+The $r \times c$ matrix `mat` holds distinct positive integers. Find its **saddle point**: the element that is at the same time
+1. the **smallest** value in its row, and
+2. the **largest** value in its column.
 
-A **saddle point** of a matrix is defined as an element that is simultaneously:
-1. The **minimum** element in its row.
-2. The **maximum** element in its column.
-
-Return the value of the saddle point. If no saddle point exists, return `-1`.
+Return that value, or `-1` if the matrix has no saddle point.

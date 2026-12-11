@@ -43,11 +43,9 @@ weight: 24
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Design an algorithm that collects daily price quotes for some stock and returns the span of that stock's price for the current day.
+A stock's price is recorded once per day. For each day, report its **span**: the number of consecutive days, counting back from and including today, on which the price was no higher than today's price.
 
-The span of the stock's price in one day is the maximum number of consecutive days (starting from that day and going backward) for which the stock price was less than or equal to the price of that day.
+- If the four previous prices were `[7, 2, 1, 2]` and today's price is `2`, the span is `4`: today and the three days before it were all at most `2`, and the run stops at `7`.
+- If the four previous prices were `[7, 34, 1, 2]` and today's price is `8`, the span is `3`: today, `2` and `1` qualify, and the run stops at `34`.
 
-- For example, if the prices of the stock in the last four days is `[7, 2, 1, 2]` and the price of the stock today is `2`, then the span of today is `4` because starting from today, the price of the stock was less than or equal to `2` for `4` consecutive days.
-- Also, if the prices of the stock in the last four days is `[7, 34, 1, 2]` and the price of the stock today is `8`, then the span of today is `3` because starting from today, the price of the stock was less than or equal to `8` for `3` consecutive days.
-
-Given an integer array `prices` representing consecutive daily stock prices, return an array `spans` of the same length where `spans[i]` is the span of the stock's price on day `i`.
+The array `prices` holds consecutive daily prices. Return the array `spans` of the same length, where `spans[i]` is the span on day `i`.

@@ -43,4 +43,4 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given a number `n` represented in base `b1` ($2 \le b1 \le 10$), convert it directly into its representation in base `b2` ($2 \le b2 \le 10$) and return the resulting number.
+A number `n` is written in base `b1` ($2 \le b1 \le 10$). Rewrite the same value in base `b2` ($2 \le b2 \le 10$) and return the result.

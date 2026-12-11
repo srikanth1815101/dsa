@@ -43,8 +43,6 @@ constraints:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given a Directed Acyclic Graph (DAG) with `vtces` vertices numbered from `0` to `vtces - 1` and a list of directed `edges` where `edges[i] = [u, v]` represents a directed edge from vertex `u` to vertex `v`.
+A Directed Acyclic Graph (DAG) has `vtces` vertices numbered `0` to `vtces - 1`, and each `edges[i] = [u, v]` is an edge pointing from `u` to `v`.
 
-Return any valid **Topological Sort** order of the vertices as an array of integers.
-
-A topological sort of a directed graph is a linear ordering of its vertices such that for every directed edge `u -> v`, vertex `u` appears before vertex `v` in the ordering.
+Return any **topological order** of the vertices as an integer array: an ordering in which, for every edge `u -> v`, `u` comes before `v`.

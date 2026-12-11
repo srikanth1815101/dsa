@@ -43,8 +43,8 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an array of non-negative integers `arr`, sort the array in ascending order using the Radix Sort algorithm.
+Arrange the non-negative integers in `arr` in ascending order using Radix Sort.
 
-Radix sort is a non-comparative sorting algorithm. It sorts integers by processing individual digits from the least significant digit (LSD) to the most significant digit (MSD), using a stable sub-sorting algorithm such as Counting Sort for each digit place.
+Radix Sort never compares two numbers directly. It sorts by one digit at a time, starting with the least significant digit and moving to the most significant, using a stable method such as Counting Sort for each digit so that earlier passes are not undone.
 
 Return the sorted array.

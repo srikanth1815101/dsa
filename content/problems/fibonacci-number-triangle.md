@@ -43,11 +43,11 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an integer `n`, construct a right-angled triangle pattern consisting of consecutive Fibonacci numbers starting from `0` spanning `n` rows.
+Print a right-angled triangle of `n` rows filled with the Fibonacci sequence, starting from `0`.
 
 ### Pattern Rules
-1. Row `1` contains the first Fibonacci number: `0`.
-2. Row `2` contains the next two Fibonacci numbers: `1` and `1`.
-3. Each row `i` (from `1` to `n`) contains exactly `i` consecutive Fibonacci numbers continuing from the previous row.
-4. Values on the same row are separated by a tab character (`\t`).
-5. Each row terminates immediately with a newline character (`\n`) without any trailing tab characters.
+1. Row `1` holds the first Fibonacci number, `0`.
+2. Row `2` holds the next two, `1` and `1`.
+3. In general, row `i` (for `1` to `n`) holds exactly `i` Fibonacci numbers, picking up where the previous row stopped.
+4. Separate values in a row with a tab character (`\t`).
+5. End each row with a newline (`\n`), with no trailing tab.

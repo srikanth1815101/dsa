@@ -42,9 +42,9 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given a string `str` of digits from `0` to `9`, find and return all possible keypad letter combinations.
+On an old-style keypad each digit stands for a few characters. For the digit string `str` (using digits `0` to `9`), list every word that can be formed by picking one character for each digit, in order.
 
-The mapping of digits to characters is:
+The keypad mapping is:
 - `0`: `".;"`
 - `1`: `"abc"`
 - `2`: `"def"`

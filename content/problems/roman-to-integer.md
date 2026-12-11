@@ -43,7 +43,7 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Roman numerals are represented by seven different symbols: `I`, `V`, `X`, `L`, `C`, `D` and `M`.
+Roman numerals use seven symbols: `I`, `V`, `X`, `L`, `C`, `D` and `M`.
 
 | Symbol | Value |
 |---|---|
@@ -55,11 +55,11 @@ Roman numerals are represented by seven different symbols: `I`, `V`, `X`, `L`, `
 | D | 500 |
 | M | 1000 |
 
-For example, `2` is written as `II` in Roman numeral, just two ones added together. `12` is written as `XII`, which is simply `X + II`. The number `27` is written as `XXVII`, which is `XX + V + II`.
+Usually the symbols are written from largest to smallest and their values are added: `II` is 2, `XII` is `X + II` = 12, and `XXVII` is `XX + V + II` = 27.
 
-Roman numerals are usually written largest to smallest from left to right. However, the numeral for four is not `IIII`. Instead, the number four is written as `IV`. Because the one is before the five we subtract it making four. The same principle applies to the number nine, which is written as `IX`. There are six instances where subtraction is used:
-- `I` can be placed before `V` (5) and `X` (10) to make 4 and 9. 
-- `X` can be placed before `L` (50) and `C` (100) to make 40 and 90. 
-- `C` can be placed before `D` (500) and `M` (1000) to make 400 and 900.
+Six special pairs use subtraction instead, where a smaller symbol placed before a larger one is subtracted from it:
+- `I` before `V` or `X` gives 4 (`IV`) or 9 (`IX`).
+- `X` before `L` or `C` gives 40 (`XL`) or 90 (`XC`).
+- `C` before `D` or `M` gives 400 (`CD`) or 900 (`CM`).
 
-Given a roman numeral string `s`, convert it to an integer and return its value.
+Convert the Roman numeral string `s` into an integer and return it.

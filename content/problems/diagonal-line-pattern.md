@@ -43,10 +43,10 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an integer `n`, generate a diagonal line pattern of asterisks (`*`) from the top-left to the bottom-right corner across `n` rows.
+Print a single diagonal line of asterisks (`*`) running from the top-left corner down to the bottom-right corner of an `n`-row square.
 
-In this pattern:
-- The pattern spans `n` rows and `n` logical columns.
-- The `i`-th row (where `1 <= i <= n`) begins with `i - 1` tab characters (`\t`) followed by a single asterisk (`*`).
-- Every row (including the final row) must end with a newline character (`\n`).
-- There must be no trailing tab or whitespace after the star on any row.
+Formatting rules:
+- The figure has `n` rows and `n` logical columns.
+- Row `i` (for `1 <= i <= n`) consists of `i - 1` tab characters (`\t`) followed by one asterisk (`*`).
+- Finish every row, including the last, with a newline (`\n`).
+- Nothing may follow the star on a row: no trailing tabs or spaces.

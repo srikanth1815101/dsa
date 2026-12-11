@@ -43,6 +43,6 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an array `nums` of size `n`, return the majority element.
+The array `nums` has `n` elements, and one value fills more than half of it, appearing more than $\lfloor n / 2 \rfloor$ times. That value always exists.
 
-The **majority element** is the element that appears more than $\lfloor n / 2 \rfloor$ times. You may assume that the majority element always exists in the array.
+Return this **majority element**.

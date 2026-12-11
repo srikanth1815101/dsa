@@ -43,8 +43,8 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an array of integers `arr` representing a singly linked list, group all the nodes with odd indices together followed by the nodes with even indices, and return the reordered list as an array.
+A singly linked list is given as the array `arr`. Rearrange it so that all nodes in odd positions come first, followed by all nodes in even positions, and return the result as an array.
 
-The first node is considered odd, the second node is even, and so on. Note that the relative order inside both the even and odd groups should remain as it was in the input.
+Positions are counted from `1`, so the first node is odd and the second is even. Keep the original relative order within the odd group and within the even group.
 
-You must solve the problem in $O(1)$ extra space complexity and $O(n)$ time complexity.
+Use only $O(1)$ extra space and $O(n)$ time.

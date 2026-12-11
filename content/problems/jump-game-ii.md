@@ -44,10 +44,8 @@ weight: 106
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-You are given a **0-indexed** array of integers `nums` of length `n`. You are initially positioned at `nums[0]`.
-
-Each element `nums[i]` represents the maximum length of a forward jump from index `i`. In other words, if you are at `nums[i]`, you can jump to any `nums[i + j]` where:
+You stand at index `0` of the **0-indexed** array `nums` of length `n`. The value `nums[i]` is the longest jump you can make forward from index `i`: from `i` you can land on any index `i + j` where
 - `0 <= j <= nums[i]` and
-- `i + j < n`
+- `i + j < n`.
 
-Return *the minimum number of jumps to reach* `nums[n - 1]`. The test cases are generated such that you can reach `nums[n - 1]`.
+Return *the fewest jumps needed to reach the last index* `n - 1`. The inputs always allow the last index to be reached.

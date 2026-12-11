@@ -44,8 +44,8 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-You are given `n` items, where each item has a weight `weights[i]` and an associated value `values[i]`. You are also given a knapsack of capacity `capacity`.
+Imagine filling a bag that can hold at most `capacity` units of weight. There are `n` kinds of item: an item of kind `i` weighs `weights[i]` and is worth `values[i]`.
 
-You can select each item an **unlimited** number of times. Maximize the total value of items that can be accommodated in the knapsack without exceeding its capacity.
+You may pack **as many copies** of each kind as you like. Choose the items so that the total weight stays within `capacity` and the total value is as large as possible.
 
-Return the maximum total value.
+Return that largest total value.

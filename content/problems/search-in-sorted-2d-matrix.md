@@ -42,8 +42,8 @@ constraints:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Write an efficient algorithm that searches for a value `target` in an $m \times n$ integer matrix `mat`. This matrix has the following properties:
-- Integers in each row are sorted in ascending order from left to right.
-- Integers in each column are sorted in ascending order from top to bottom.
+The $m \times n$ integer matrix `mat` is sorted in two directions:
+- Each row increases from left to right.
+- Each column increases from top to bottom.
 
-Return `true` if `target` exists in `mat`, otherwise return `false`.
+Search it efficiently for `target`, returning `true` if it is present and `false` otherwise.

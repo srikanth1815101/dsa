@@ -44,6 +44,6 @@ weight: 64
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-You are given an integer array `arr`. You can choose a set of integers and remove all the occurrences of these integers in the array.
+From the integer array `arr`, you may pick some distinct values and delete every occurrence of each picked value.
 
-Return the **minimum size of the set** so that at least half of the integers of the array are removed.
+Return the **smallest number of distinct values** you need to pick so that at least half of the array's elements are deleted.

@@ -44,4 +44,4 @@ weight: 19
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given the `head` of a linked list, rotate the list to the right by `k` places.
+Rotate the linked list that starts at `head` to the right by `k` places: the last `k` nodes move, in order, to the front of the list. `k` may be larger than the list's length, in which case it wraps around.

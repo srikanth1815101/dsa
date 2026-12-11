@@ -43,6 +43,6 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an array of integers `arr` representing the Euler tour traversal of a generic tree, calculate and return the diameter of the generic tree.
+A generic tree (where a node may have any number of children) is supplied as the Euler tour array `arr`. Return its diameter.
 
-The diameter is defined as the maximum number of edges between any two nodes in the tree. If the tree has fewer than 2 nodes, its diameter is `0`.
+The diameter is the largest number of edges on the path between any two nodes. A tree with fewer than 2 nodes has diameter `0`.

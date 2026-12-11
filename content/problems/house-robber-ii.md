@@ -43,6 +43,6 @@ weight: 49
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-You are a professional robber planning to rob houses along a street. Each house has a certain amount of money stashed. All houses at this place are **arranged in a circle**. That means the first house is the neighbor of the last one. Meanwhile, adjacent houses have a security system connected, and it will automatically contact the police if two adjacent houses were broken into on the same night.
+Houses on a street hold the amounts of cash listed in `nums`, and this time the houses form a **circle**, so the first house and the last house are neighbours. An alarm goes off if two neighbouring houses are robbed on the same night.
 
-Given an integer array `nums` representing the amount of money of each house, return the maximum amount of money you can rob tonight without alerting the police.
+Return the most money that can be taken in one night without robbing any two neighbouring houses.

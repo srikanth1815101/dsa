@@ -44,8 +44,6 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an undirected graph with `vtces` vertices (labeled from `0` to `vtces - 1`) and a 2D integer array `edges` where each edge is represented as `[u, v, wt]`.
+An undirected graph has `vtces` vertices labelled `0` to `vtces - 1`, with its edges listed in the 2D array `edges` as `[u, v, wt]`.
 
-Determine whether the graph is **connected** (i.e., there is a path between every pair of vertices).
-
-Return `true` if the graph is connected, otherwise return `false`. A graph with `0` or `1` vertex is considered connected.
+The graph is **connected** when every vertex can reach every other vertex. Return `true` if it is connected and `false` otherwise; a graph with `0` or `1` vertex counts as connected.

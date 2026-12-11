@@ -43,6 +43,6 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an array of integers `arr`, recursively traverse and collect all elements in sequential index order from index `0` to `arr.length - 1`.
+Using recursion instead of a loop, visit the elements of `arr` from index `0` up to `arr.length - 1` and collect them in that order.
 
-Return a list of integers containing the recursively collected elements.
+Return the collected elements as a list of integers.

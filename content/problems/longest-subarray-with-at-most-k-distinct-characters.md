@@ -44,4 +44,4 @@ weight: 77
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given a string `s` and an integer `k`, return the **length of the longest substring** (or contiguous subarray of characters) that contains at most `k` distinct characters.
+Return the **length of the longest substring** of `s` (a contiguous block of characters) that uses no more than `k` different characters.

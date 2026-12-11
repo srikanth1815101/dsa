@@ -45,6 +45,6 @@ weight: 100
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given a circular array of daily temperatures `temperatures` where the weather pattern repeats cyclically (the next day after `temperatures[n - 1]` is `temperatures[0]`), return an array `answer` such that `answer[i]` is the number of days you have to wait after the `i-th` day to experience a warmer temperature.
+The array `temperatures` records one temperature per day, and the pattern repeats in a loop: the day after `temperatures[n - 1]` is `temperatures[0]` again.
 
-If no future day is warmer even after traversing the circular cycle, set `answer[i] = 0`.
+For each day `i`, count how many days you must wait, moving forward around the loop, until a strictly warmer day arrives. Return these counts as the array `answer`, using `answer[i] = 0` when no warmer day exists anywhere in the cycle.

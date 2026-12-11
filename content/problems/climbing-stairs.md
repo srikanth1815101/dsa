@@ -43,6 +43,6 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-You are climbing a staircase that takes `n` steps to reach the top. Each time you can either climb `1` or `2` steps.
+A staircase has `n` steps to the top, and each move you take climbs either `1` step or `2` steps.
 
-Find and return the number of distinct ways you can climb to the top.
+Return the number of different sequences of moves that bring you exactly to the top.

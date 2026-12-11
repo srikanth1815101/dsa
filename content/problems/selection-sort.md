@@ -43,8 +43,8 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an array of integers `arr`, sort the array in ascending order using the Selection Sort algorithm.
+Arrange the integers in `arr` in ascending order using Selection Sort.
 
-The algorithm segments the list into two parts: a sorted subarray built from left to right, and a remaining unsorted subarray. In every iteration, the smallest element from the unsorted subarray is identified and swapped into its final position at the boundary of the sorted subarray.
+Selection Sort grows a sorted section from the left. On each pass it scans the unsorted section for its smallest value and swaps that value into the first unsorted position, which then becomes part of the sorted section.
 
 Return the sorted array.

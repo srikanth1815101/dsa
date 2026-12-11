@@ -43,10 +43,10 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-You are given `k` identical eggs and a building with `n` floors labeled from `1` to `n`.
+You have `k` identical eggs and access to a building whose floors are numbered `1` to `n`.
 
-There exists a floor `f` where `0 <= f <= n` such that any egg dropped from a floor higher than `f` will break, and any egg dropped from or below floor `f` will not break.
+Somewhere there is a critical floor `f`, with `0 <= f <= n`: an egg dropped from any floor above `f` breaks, and an egg dropped from floor `f` or lower survives.
 
-In each move, you may take an unbroken egg and drop it from any floor `x` ($1 \le x \le n$). If the egg breaks, you cannot use it again. If the egg does not break, you may reuse it in subsequent moves.
+A move consists of dropping one unbroken egg from a floor `x` of your choice ($1 \le x \le n$). A broken egg is gone for good; an egg that survives can be dropped again.
 
-Return the **minimum number of moves** that you need to determine with certainty what the value of `f` is.
+Return the **fewest moves** that guarantee you can identify `f`, however the drops turn out.

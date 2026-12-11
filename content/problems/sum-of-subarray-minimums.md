@@ -44,6 +44,6 @@ weight: 98
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an array of integers `arr`, find the sum of `min(b)`, where `b` ranges over every (contiguous) subarray of `arr`.
+For every contiguous subarray `b` of the integer array `arr`, take its smallest element, `min(b)`. Add all of these minimums together.
 
-Since the answer may be large, return the answer **modulo** `10^9 + 7` (`1000000007`).
+The total can be huge, so return it **modulo** `10^9 + 7` (`1000000007`).

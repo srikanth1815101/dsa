@@ -43,6 +43,4 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an array of integers `arr` representing a sorted singly linked list, delete all duplicates such that each element appears only once. Return the linked list as an array.
-
-The input list is guaranteed to be sorted in ascending order.
+A singly linked list, given as the array `arr`, is sorted in ascending order, so equal values sit next to each other. Remove the extra copies so that each value appears only once, and return the list as an array.

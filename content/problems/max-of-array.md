@@ -42,4 +42,4 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given a non-empty array of integers `arr`, recursively find and return the maximum value in the array.
+Using recursion instead of a loop, find the largest value in the non-empty integer array `arr` and return it.

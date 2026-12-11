@@ -43,4 +43,4 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given three positive integers `a`, `b`, and `c`, your task is to determine if they form a Pythagorean Triplet. A Pythagorean Triplet consists of three positive integers such that the square of the largest number is equal to the sum of the squares of the other two numbers.
+Decide whether the positive integers `a`, `b` and `c` form a Pythagorean triplet: whether the square of the largest of the three equals the sum of the squares of the other two, as with `3`, `4` and `5`.

@@ -43,4 +43,4 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given two integers `x` and `n`, your task is to calculate the value of `x` raised to the power `n` ($x^n$) using recursion.
+Using recursion, compute `x` raised to the power `n`, that is $x^n$, for the integers `x` and `n`.

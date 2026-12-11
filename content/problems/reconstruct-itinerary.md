@@ -45,10 +45,8 @@ weight: 46
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-You are given a list of airline tickets where `tickets[i] = [fromi, toi]` represent the departure and the arrival airports of one flight. Reconstruct the itinerary in order and return it.
+Each ticket `tickets[i] = [fromi, toi]` is one flight from airport `fromi` to airport `toi`. All the tickets belong to one traveller, whose trip starts at `"JFK"`.
 
-All of the tickets belong to a traveler who departs from `"JFK"`, thus, the itinerary must begin with `"JFK"`. If there are multiple valid itineraries, you should return the itinerary that has the smallest lexical order when read as a single string.
+Rebuild the trip in order. It must use every ticket exactly once, and the tickets always allow at least one valid trip. When several trips are possible, return the one that comes first alphabetically when its airport codes are read together as one string.
 
-- For example, the itinerary `["JFK", "LGA"]` has a smaller lexical order than `["JFK", "LGB"]`.
-
-You may assume all tickets form at least one valid itinerary. You must use all the tickets once and only once.
+- For example, `["JFK", "LGA"]` comes before `["JFK", "LGB"]`.

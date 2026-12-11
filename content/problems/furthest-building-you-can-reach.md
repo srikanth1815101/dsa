@@ -45,12 +45,10 @@ weight: 63
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-You are given an integer array `heights` representing the heights of buildings, some `bricks`, and some `ladders`.
+The array `heights` gives the heights of a row of buildings. You start on building `0`, carrying a number of `bricks` and a number of `ladders`, and you move from each building to the next one in turn.
 
-You start your journey from building `0` and move to the next building by possibly using bricks or ladders.
+Going from building `i` to building `i + 1` (0-indexed):
+- If the next building is the **same height or lower**, the step is free.
+- If the next building is **taller**, you must spend either **one ladder** or `(heights[i + 1] - heights[i])` **bricks**.
 
-While moving from building `i` to building `i + 1` (0-indexed):
-- If the current building's height is **greater than or equal to** the next building's height, you do **not** need a ladder or bricks.
-- If the current building's height is **less than** the next building's height, you can either use **one ladder** or `(heights[i + 1] - heights[i])` **bricks**.
-
-Return the furthest building index (0-indexed) you can reach if you use the given ladders and bricks optimally.
+Using your bricks and ladders as wisely as possible, return the index of the furthest building you can reach.

@@ -43,6 +43,6 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an array of integers `arr` representing a pre-order binary tree serialization with `-1` denoting `null`, transform the binary tree such that for every node, a duplicate node with identical value is inserted as its left child.
+A binary tree is supplied as its pre-order serialization `arr`, with `-1` standing for `null`. For every node, insert a copy of it, with the same value, as its new left child.
 
-The original left child of the node becomes the left child of the newly created duplicate node, while the right child of the original node remains unchanged. Return the pre-order traversal of the transformed tree as an array of integers. If the tree is empty, return an empty array `[]`.
+The node's original left subtree moves down to become the left subtree of the copy, and the node's right child stays where it is. Return the pre-order traversal of the resulting tree, or `[]` if the tree is empty.

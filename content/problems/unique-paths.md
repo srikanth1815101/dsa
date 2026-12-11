@@ -43,8 +43,6 @@ weight: 51
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-There is a robot on an `m x n` grid. The robot is initially located at the **top-left corner** (i.e., `grid[0][0]`). The robot tries to move to the **bottom-right corner** (i.e., `grid[m - 1][n - 1]`). The robot can only move either down or right at any point in time.
+A robot sits in the **top-left cell** `grid[0][0]` of an `m x n` grid and wants to reach the **bottom-right cell** `grid[m - 1][n - 1]`. Each move goes either one cell down or one cell right.
 
-Given the two integers `m` and `n`, return the number of possible unique paths that the robot can take to reach the bottom-right corner.
-
-The test cases are generated so that the answer will be less than or equal to $2 \times 10^9$.
+For the grid size given by `m` and `n`, return how many different routes the robot can take. The answer never exceeds $2 \times 10^9$.

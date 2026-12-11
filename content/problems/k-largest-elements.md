@@ -42,6 +42,4 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an array of integers `arr` and an integer `k`, find the `k` largest elements in `arr`.
-
-Return the `k` largest elements sorted in ascending order.
+From the integer array `arr`, pick out the `k` largest values and return them sorted in ascending order.

@@ -43,4 +43,4 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given a non-negative integer `n`, your task is to return a list of its individual digits in the order they appear (from left to right). For example, if the input is `1234`, the output should be `[1, 2, 3, 4]`.
+Split the non-negative integer `n` into its decimal digits and return them as a list in reading order, from left to right. For example, `1234` becomes `[1, 2, 3, 4]`.

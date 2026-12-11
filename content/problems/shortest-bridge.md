@@ -44,10 +44,8 @@ weight: 102
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-You are given an `n x n` binary matrix `grid` where `1` represents land and `0` represents water.
+The `n x n` binary matrix `grid` is a map in which `1` is land and `0` is water. It contains **exactly two islands**, where an island is a group of land cells connected up, down, left or right.
 
-An **island** is a 4-directionally connected group of `1`s not connected to any other `1`s. There are **exactly two islands** in `grid`.
+You can turn water cells into land to join the two islands into **one**.
 
-You may change `0`s to `1`s to connect the two islands to form **one island**.
-
-Return *the smallest number of `0`s you must flip to connect the two islands*.
+Return *the fewest water cells you need to convert*.

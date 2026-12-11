@@ -43,10 +43,10 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an array of integers `arr` representing a singly linked list:
+A singly linked list is given as the array `arr`:
 $L_0 \to L_1 \to \dots \to L_{n-1} \to L_n$
 
-Reorder the list on itself (fold the list) so that it follows the pattern:
+Fold it onto itself by alternately taking a node from the front and a node from the back, producing:
 $L_0 \to L_n \to L_1 \to L_{n-1} \to L_2 \to L_{n-2} \to \dots$
 
-Return the resulting reordered linked list as an array.
+Return the folded list as an array.

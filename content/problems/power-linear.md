@@ -42,4 +42,4 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given two integers `x` (the base) and `n` (the non-negative exponent), calculate $x^n$ using linear recursion.
+Compute $x^n$ for the integer base `x` and the non-negative integer exponent `n` using straightforward linear recursion, where each call reduces the exponent by one.

@@ -43,13 +43,11 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Implement the `myAtoi(string s)` function, which converts a string to a 32-bit signed integer.
+Write `myAtoi(string s)`, which turns a string into a 32-bit signed integer by following these steps in order:
 
-The algorithm for `myAtoi(string s)` is as follows:
+1. **Whitespace**: skip any leading spaces (`" "`).
+2. **Sign**: if the next character is `'-'` or `'+'`, use it as the sign; otherwise the number is positive.
+3. **Digits**: read consecutive digits, ignoring leading zeros, until a non-digit or the end of the string. If no digits are read, the result is `0`.
+4. **Clamping**: if the value falls outside the 32-bit signed range `[-2^31, 2^31 - 1]`, replace it with the nearest end of that range: anything below `-2^31` becomes `-2^31`, and anything above `2^31 - 1` becomes `2^31 - 1`.
 
-1. **Whitespace**: Ignore any leading whitespace (`" "`).
-2. **Signedness**: Determine the sign by checking if the next character is `'-'` or `'+'`, assuming positivity if neither present.
-3. **Conversion**: Read the integer by ignoring leading zeros until a non-digit character is encountered or the end of the string is reached. If no digits were read, then the integer is `0`.
-4. **Rounding**: If the integer is out of the 32-bit signed integer range `[-2^31, 2^31 - 1]`, then clamp the integer so that it remains in the range. Specifically, integers less than `-2^31` should be clamped to `-2^31`, and integers greater than `2^31 - 1` should be clamped to `2^31 - 1`.
-
-Return the integer as the final result.
+Return the resulting integer.

@@ -42,6 +42,6 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given a string `str`, find and return the character that appears with the maximum frequency in the string.
+Find the character that occurs most often in the string `str` and return it.
 
-If multiple characters have the same highest frequency, return the character that appears earliest in the string among them.
+If several characters tie for the highest count, return whichever of them appears first in the string.

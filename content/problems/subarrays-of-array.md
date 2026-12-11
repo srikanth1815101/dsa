@@ -43,4 +43,4 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an array of integers `arr`, generate and return all **contiguous subarrays** of the array in order of their starting and ending indices. Each subarray should be formatted on its own line with elements separated by a tab (`\t`).
+List every **contiguous subarray** of the integer array `arr`, ordered by starting index and then by ending index. Print each subarray on its own line, with its elements separated by tabs (`\t`).

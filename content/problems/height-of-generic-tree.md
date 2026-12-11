@@ -43,6 +43,6 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an array of integers `arr` representing the Euler tour traversal of a generic tree, calculate and return the height of the tree in terms of edges.
+A generic tree is supplied as the Euler tour array `arr`. Return its height measured in edges.
 
-The height in terms of edges is defined as the number of edges on the longest path from the root to any leaf node. A single node tree has height `0`. If the tree is empty, return `-1`.
+The height is the number of edges on the longest path from the root down to a leaf, so a tree with a single node has height `0`. Return `-1` for an empty tree.

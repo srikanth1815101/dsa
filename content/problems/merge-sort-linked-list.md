@@ -43,6 +43,6 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an array of integers `arr` representing an unsorted singly linked list, sort the linked list in ascending order using the Merge Sort algorithm and return the sorted list as an array.
+The array `arr` holds the values of an unsorted singly linked list. Sort the list into ascending order with Merge Sort and return the result as an array.
 
-Your algorithm should run in $O(n \log n)$ time complexity and use $O(\log n)$ auxiliary space (accounting for the recursion call stack).
+Your solution should take $O(n \log n)$ time and only $O(\log n)$ extra space, which is the depth of the recursion.

@@ -43,10 +43,8 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-A linked list of length `n` is given such that each node contains an additional random pointer, which could point to any node in the list, or `null`.
+Each node of a linked list of length `n` has the usual `next` pointer plus a `random` pointer, which may refer to any node of the list or be `null`.
 
-Construct a deep copy of the list. The deep copy should consist of exactly `n` brand new nodes, where each new node has its value set to the value of its corresponding original node. Both the `next` and `random` pointer of the new nodes should point to new nodes in the copied list such that the pointers in the original list and copied list represent the same list state. None of the pointers in the new list should point to nodes in the original list.
+Build a deep copy of this list: exactly `n` new nodes with the same values, whose `next` and `random` pointers reproduce the original structure while pointing only at the new nodes, never at nodes of the original list.
 
-The input is represented by an array `arr` where each element is a pair `[val, randomIndex]`. `randomIndex` is the 0-based index of the node that the random pointer points to, or `-1` if it does not point to any node.
-
-Return the deep copy of the linked list as a 2D array of pairs `[val, randomIndex]`.
+The list is given as the array `arr` of pairs `[val, randomIndex]`, where `randomIndex` is the 0-based position of the node that `random` refers to, or `-1` for `null`. Return the copy in the same 2D array of pairs `[val, randomIndex]`.

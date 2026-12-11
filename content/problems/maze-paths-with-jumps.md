@@ -42,9 +42,9 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given the source row `sr`, source column `sc`, destination row `dr`, and destination column `dc` of a grid, find and return all possible paths to travel from `(sr, sc)` to `(dr, dc)` allowing multi-step jumps.
+On a grid you start at row `sr`, column `sc` and must reach row `dr`, column `dc`. List every route you can take when each move may jump several cells at once.
 
-From any cell `(r, c)`, you can make:
-1. **Horizontal moves (`h<step>`)**: move `step` units right to `(r, c + step)` for `1 <= step <= dc - c`.
-2. **Vertical moves (`v<step>`)**: move `step` units down to `(r + step, c)` for `1 <= step <= dr - r`.
-3. **Diagonal moves (`d<step>`)**: move `step` units diagonally down-right to `(r + step, c + step)` for `1 <= step <= min(dr - r, dc - c)`.
+From `(r, c)` the available moves are:
+1. **Horizontal (`h<step>`)**: jump `step` cells right to `(r, c + step)`, for `1 <= step <= dc - c`.
+2. **Vertical (`v<step>`)**: jump `step` cells down to `(r + step, c)`, for `1 <= step <= dr - r`.
+3. **Diagonal (`d<step>`)**: jump `step` cells down and right to `(r + step, c + step)`, for `1 <= step <= min(dr - r, dc - c)`.

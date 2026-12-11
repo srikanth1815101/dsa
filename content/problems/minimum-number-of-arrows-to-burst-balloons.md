@@ -44,8 +44,8 @@ weight: 108
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-There are some spherical balloons taped to a flat wall that represents the XY-plane. The balloons are represented as a 2D integer array `points` where `points[i] = [xstart, xend]` denotes a balloon whose horizontal diameter stretches between `xstart` and `xend`. You do not know the exact y-coordinates of the balloons.
+Balloons are stuck to a wall. Each `points[i] = [xstart, xend]` gives the horizontal span of one balloon; their heights do not matter.
 
-An arrow can be shot up **exactly vertically** from different points along the x-axis. A balloon with `[xstart, xend]` is burst by an arrow shot at `x` if `xstart <= x <= xend`. There is no limit to the number of arrows that can be shot. A shot arrow keeps traveling up infinitely, bursting any balloons in its path.
+An arrow fired straight up from position `x` on the floor travels upward forever and pops every balloon whose span satisfies `xstart <= x <= xend`. You can fire as many arrows as you like.
 
-Given the array `points`, return *the minimum number of arrows that must be shot to burst all balloons*.
+Return *the fewest arrows needed to pop every balloon*.

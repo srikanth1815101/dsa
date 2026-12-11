@@ -43,6 +43,6 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Design an algorithm to serialize and deserialize a binary tree. There is no restriction on how your serialization/deserialization algorithm should work; you just need to ensure that a binary tree can be serialized to a string and this string can be deserialized to the original tree structure.
+Design a way to turn a binary tree into a string (serialize) and to rebuild the same tree from that string (deserialize). Any format works, as long as the round trip reproduces the original tree exactly.
 
-Given a string `data` representing a comma-separated pre-order binary tree serialization with `"null"` representing null pointers, deserialize the string into a binary tree data structure, and then re-serialize the tree back into its canonical comma-separated string representation.
+The input `data` is a comma-separated pre-order serialization in which `"null"` marks a missing child. Deserialize it into a tree, serialize that tree again into the canonical comma-separated form, and return the resulting string.

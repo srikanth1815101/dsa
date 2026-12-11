@@ -43,11 +43,11 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an integer `n`, generate a mirrored (right-aligned) right-angled triangle pattern of asterisks (`*`) of height `n`.
+Print a right-angled triangle of asterisks (`*`), `n` rows tall, aligned to the right edge.
 
-In this pattern:
-- The triangle is right-aligned across `n` rows.
-- The `i`-th row (where `1 <= i <= n`) begins with `n - i` tab characters (`\t`) for indentation, followed by `i` asterisks (`*`).
-- Consecutive stars in the same row are separated by a tab character (`\t`).
-- Every row (including the final row) must end with a newline character (`\n`).
-- There must be no trailing tab or whitespace after the last star of any row.
+Formatting rules:
+- The triangle is right-aligned over `n` rows.
+- Row `i` (for `1 <= i <= n`) starts with `n - i` tab characters (`\t`) and then has `i` asterisks (`*`).
+- Separate stars in a row with a tab character (`\t`).
+- End every row, including the last, with a newline (`\n`).
+- Nothing may follow the last star of a row: no trailing tabs or spaces.

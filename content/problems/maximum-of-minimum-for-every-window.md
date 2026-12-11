@@ -43,8 +43,6 @@ weight: 23
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an integer array `arr` of size `n`, find the maximum of the minimums of every possible window size in the array, for window sizes ranging from `1` to `n`.
+For each window size `k` from `1` to `n`, slide a window of `k` consecutive elements across the integer array `arr` of length `n`. Take the smallest value inside every window position, and then keep the largest of those minimums.
 
-Specifically, for each window size `k` (where `1 <= k <= n`), consider all contiguous subarrays of length `k`. Determine the minimum element in each subarray, and then find the maximum among these minimum values.
-
-Return an array `ans` of length `n` where `ans[i]` represents the maximum of minimums for window size `i + 1`.
+Return the array `ans` of length `n`, where `ans[i]` is that maximum-of-minimums for window size `i + 1`.

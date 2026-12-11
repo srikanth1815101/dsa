@@ -45,12 +45,8 @@ weight: 90
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given a list of `accounts` where each element `accounts[i]` is a list of strings:
-- The first element `accounts[i][0]` is a person's name.
-- The remaining elements `accounts[i][1 ... k]` are email addresses belonging to that account.
+You receive a list `accounts`. Each entry `accounts[i]` is a list of strings whose first string `accounts[i][0]` is a person's name and whose remaining strings `accounts[i][1 ... k]` are email addresses.
 
-Two accounts definitely belong to the same person if there is at least one common email address between them. Note that even if two accounts have the identical name, they may belong to distinct individuals if they do not share any email addresses. Conversely, all accounts of a single person always have the same name.
+Treat two entries as the same person whenever they share at least one email address, directly or through a chain of shared addresses. A shared name alone proves nothing: two different people can have the same name. Entries that belong to one person, however, always carry that person's name.
 
-After merging the accounts, return the merged accounts where:
-- The first element is the account name.
-- The remaining elements are the unique email addresses belonging to that person in **lexicographical (sorted) order**.
+Merge the entries and return one list per person. Each list starts with the name, followed by every distinct email address of that person sorted in **lexicographical (sorted) order**.

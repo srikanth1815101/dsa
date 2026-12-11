@@ -43,10 +43,8 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-You are given an $m \times n$ integer matrix `mat` with the following two properties:
-1. Each row is sorted in non-decreasing order.
-2. The first integer of each row is greater than the last integer of the previous row.
+The $m \times n$ integer matrix `mat` is arranged so that:
+1. Each row is in non-decreasing order.
+2. Each row starts with a value larger than the last value of the row above.
 
-Given an integer `target`, return `true` if `target` is in `mat` or `false` otherwise.
-
-You must write a solution in $O(\log(m \times n))$ time complexity.
+Reading it row by row therefore gives one sorted sequence. Return `true` if `target` is in `mat` and `false` otherwise, in $O(\log(m \times n))$ time.

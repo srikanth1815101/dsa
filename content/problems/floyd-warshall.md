@@ -58,9 +58,9 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-The problem is to find the **all-pairs shortest path** in a given directed graph with `n` vertices labeled from `0` to `n - 1`. The graph is represented by an adjacency matrix `matrix` of size `n x n` where:
-- `matrix[i][j]` denotes the weight of the directed edge from vertex `i` to vertex `j`.
-- If there is no direct edge between vertex `i` and vertex `j`, then `matrix[i][j] = -1`.
-- If `i == j`, `matrix[i][j] = 0`.
+Compute the **shortest path between every pair of vertices** of a directed graph with `n` vertices labelled `0` to `n - 1`. The graph is given as the `n x n` adjacency matrix `matrix`:
+- `matrix[i][j]` is the weight of the edge from `i` to `j`.
+- `matrix[i][j] = -1` means there is no direct edge from `i` to `j`.
+- `matrix[i][i] = 0` for every vertex.
 
-Update and return the matrix such that `matrix[i][j]` represents the shortest path from vertex `i` to vertex `j`. If vertex `j` is unreachable from vertex `i`, `matrix[i][j]` should remain `-1`.
+Update the matrix in place so that `matrix[i][j]` becomes the shortest distance from `i` to `j`, leaving `-1` wherever `j` cannot be reached from `i`, and return it.

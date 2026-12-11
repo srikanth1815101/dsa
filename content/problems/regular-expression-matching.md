@@ -45,8 +45,8 @@ weight: 18
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an input string `s` and a pattern `p`, implement regular expression matching with support for `'.'` and `'*'` where:
-- `'.'` Matches any single character.
-- `'*'` Matches zero or more of the preceding element.
+Decide whether the pattern `p` matches the string `s`, where the pattern may use two special symbols:
+- `'.'` stands for exactly one character, whatever it is.
+- `'*'` means the character just before it may appear any number of times, including zero.
 
-The matching should cover the **entire** input string (not partial).
+The pattern must match the **whole** of `s`, not just part of it.

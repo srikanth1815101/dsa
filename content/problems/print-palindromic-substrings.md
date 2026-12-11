@@ -42,8 +42,6 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given a string `s`, find and return all **palindromic substrings** of `s`.
+Find every contiguous substring of `s` that is a **palindrome**, meaning it reads the same in both directions, and return them.
 
-A string is called **palindromic** if it reads the same backward as forward.
-
-The substrings should be returned in lexicographical generation order: outer loop iterating start index $i$ from $0$ to $n - 1$, and inner loop iterating end index $j$ from $i + 1$ to $n$.
+List them in the order produced by trying every start index $i$ from $0$ to $n - 1$ and, for each start, every end index $j$ from $i + 1$ to $n$.

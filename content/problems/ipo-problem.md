@@ -45,10 +45,8 @@ weight: 62
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Suppose LeetCode will start its **IPO** soon. In order to sell a good price to Venture Capital, LeetCode would like to work on some projects to increase its capital before the IPO.
+A start-up wants to grow its capital as much as possible before going public. It can complete at most `k` different projects, one after another.
 
-You are given `n` projects where the $i^{th}$ project has a pure profit `profits[i]` and a minimum capital of `capital[i]` is needed to start it.
+Project `i` needs at least `capital[i]` in available capital before it can start, and when finished it adds a pure profit of `profits[i]` to that capital. The start-up begins with capital `w`.
 
-Initially, you have `w` capital. When you finish a project, you will obtain its pure profit and the profit will be added to your total capital.
-
-Pick a list of **at most `k` distinct projects** from given projects to **maximize your final capital**, and return the final maximized capital.
+Choose up to `k` **distinct** projects in a sensible order so that the final capital is as large as possible, and return that **final maximised capital**.

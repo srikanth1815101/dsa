@@ -44,6 +44,6 @@ weight: 68
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given a **non-empty** array of integers `nums`, every element appears *twice* except for one. Find that single one.
+In the **non-empty** integer array `nums`, every value appears *twice* except one value, which appears only once. Return that value.
 
-You must implement a solution with a linear runtime complexity $\mathcal{O}(n)$ and use only constant extra space $\mathcal{O}(1)$.
+Your solution must run in linear time, $\mathcal{O}(n)$, and use only constant extra space, $\mathcal{O}(1)$.

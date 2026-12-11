@@ -42,9 +42,9 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given a string `s`, toggle the case of every character:
-- Convert all uppercase characters (`'A'` through `'Z'`) into their lowercase equivalents (`'a'` through `'z'`).
-- Convert all lowercase characters (`'a'` through `'z'`) into their uppercase equivalents (`'A'` through `'Z'`).
-- Characters that are not English letters (digits, spaces, symbols) should remain unchanged.
+Flip the case of each letter in the string `s`:
+- Uppercase letters (`'A'` to `'Z'`) become the matching lowercase letters (`'a'` to `'z'`).
+- Lowercase letters (`'a'` to `'z'`) become the matching uppercase letters (`'A'` to `'Z'`).
+- Everything that is not an English letter, such as digits, spaces and symbols, stays the same.
 
-Return the toggled string.
+Return the resulting string.

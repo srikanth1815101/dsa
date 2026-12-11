@@ -44,6 +44,6 @@ weight: 69
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an integer array `nums` where every element appears **three times** except for one, which appears **exactly once**. Find the single element and return it.
+In the integer array `nums`, every value appears **three times** except one value, which appears **exactly once**. Return that single value.
 
-You must implement a solution with a linear runtime complexity $\mathcal{O}(n)$ and use only constant extra space $\mathcal{O}(1)$.
+Your solution must run in linear time, $\mathcal{O}(n)$, and use only constant extra space, $\mathcal{O}(1)$.

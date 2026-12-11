@@ -43,4 +43,4 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an array of integers `arr` and an integer `k`, rotate the array `k` steps to the right. If `k` is negative, rotate the array `|k|` steps to the left. The rotation must be performed in-place with $O(1)$ extra memory, and return the modified array `arr`.
+Shift the elements of the integer array `arr` by `k` positions to the right, wrapping around the end; if `k` is negative, shift `|k|` positions to the left instead. Do it in place using only $O(1)$ extra memory, and return `arr`.

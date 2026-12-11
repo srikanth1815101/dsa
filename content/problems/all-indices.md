@@ -43,6 +43,6 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an array of integers `arr` and a target value `target`, recursively find and return an array containing all 0-based indices where `target` occurs in `arr`, in ascending order.
+Using recursion, collect every 0-based position at which `target` appears in the array `arr`, in ascending order, and return those positions as an array.
 
-If `target` does not appear in `arr`, return an empty array.
+Return an empty array when `target` never appears.

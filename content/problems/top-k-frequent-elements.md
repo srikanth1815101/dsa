@@ -44,6 +44,6 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an integer array `nums` and an integer `k`, return the `k` most frequent elements.
+Find the `k` values that occur most often in the integer array `nums`.
 
-To ensure deterministic testing, return the resulting $k$ elements sorted in ascending numerical order.
+So that results can be checked exactly, return those $k$ values sorted in ascending numerical order.

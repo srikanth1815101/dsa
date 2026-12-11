@@ -42,4 +42,4 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given two integers `x` (base) and `n` (exponent), calculate $x^n$ using logarithmic recursion (Divide and Conquer).
+Compute $x^n$ for the integer base `x` and exponent `n` using logarithmic recursion: halve the exponent at each step (divide and conquer) and square the result, so only about $\log n$ calls are made.

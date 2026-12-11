@@ -44,8 +44,8 @@ weight: 17
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an input string (`s`) and a pattern (`p`), implement wildcard pattern matching with support for `'?'` and `'*'` where:
-- `'?'` Matches any single character.
-- `'*'` Matches any sequence of characters (including the empty sequence).
+Decide whether the pattern `p` matches the string `s`, where the pattern may use two wildcards:
+- `'?'` stands for exactly one character, whatever it is.
+- `'*'` stands for any run of characters, including none at all.
 
-The matching should cover the **entire** input string (not partial).
+The pattern must match the **whole** of `s`, not just part of it.

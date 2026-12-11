@@ -43,4 +43,4 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given two numbers `n1` and `n2` represented in base `b` ($2 \le b \le 10$), multiply the two numbers and return their product represented in the same base `b`.
+Two numbers `n1` and `n2` are written in base `b`, where $2 \le b \le 10$. Multiply them using base-`b` arithmetic and return the product written in base `b`.

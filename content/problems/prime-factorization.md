@@ -43,4 +43,4 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given a positive integer `n`, your task is to find all of its prime factors. A prime factor is a prime number that divides the given integer exactly, leaving no remainder. The factors should be returned in non-decreasing order.
+Break the positive integer `n` into the primes that multiply to give it, and return those prime factors in non-decreasing order, repeating a prime as many times as it divides `n`.

@@ -43,6 +43,6 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given a string `exp` representing an infix arithmetic expression containing non-negative integers, operators `+`, `-`, `*`, `/`, parentheses `(`, `)`, and optional spaces, evaluate and return its integer value.
+The string `exp` is an infix arithmetic expression made of non-negative integers, the operators `+`, `-`, `*` and `/`, parentheses `(` and `)`, and optional spaces. Calculate its integer value.
 
-The evaluation must respect standard operator precedence (`*` and `/` have higher precedence than `+` and `-`) and parentheses grouping, performing integer division truncating toward zero.
+Apply the usual precedence (`*` and `/` before `+` and `-`), respect parentheses, and make integer division truncate toward zero.

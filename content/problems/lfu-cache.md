@@ -44,10 +44,8 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Design and implement a data structure for a Least Frequently Used (LFU) cache.
+Build a Least Frequently Used (LFU) cache with a fixed `capacity` that supports two operations:
+- `"get key"`: return the value stored for `key`, or `-1` if it is absent. A successful lookup adds one to that key's use count.
+- `"put key value"`: store `value` for `key`, updating it if the key already exists. If a new key arrives while the cache is full, first remove the key with the lowest use count; if several keys share that lowest count, remove the one that was used longest ago.
 
-The cache is initialized with a given `capacity` and supports the following operations:
-- `"get key"`: Gets the value of the `key` if the `key` exists in the cache. Otherwise, returns `-1`. The use counter for the key is incremented.
-- `"put key value"`: Update the value of the `key` if present, or inserts the `key` if not already present. When the cache reaches its `capacity`, it should invalidate and remove the least frequently used key before inserting a new item. If there is a tie in minimum frequency, the least recently used key among them is evicted.
-
-Given `capacity` and an array of `operations`, execute each operation and return a list of outputs corresponding to each operation (`null` for put operations, integer value for get operations).
+Given `capacity` and a list of `operations`, run them in order and return one output per operation: `null` for each `put` and the returned integer for each `get`.

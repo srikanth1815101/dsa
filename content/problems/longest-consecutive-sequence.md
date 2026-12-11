@@ -42,6 +42,6 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an unsorted array of integers `nums`, return the length of the longest consecutive elements sequence.
+The array `nums` is unsorted. Find the longest run of values that are consecutive integers (such as 4, 5, 6, 7), regardless of where they appear in the array, and return how many values that run contains.
 
-You must write an algorithm that runs in $O(n)$ time.
+Your algorithm must run in $O(n)$ time, so sorting is not allowed.

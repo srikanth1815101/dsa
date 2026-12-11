@@ -43,6 +43,6 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an array of integers `arr` representing the Euler tour traversal of a generic tree, mirror the generic tree by reversing the order of children at every node.
+A generic tree is supplied as the Euler tour array `arr`. Mirror it by reversing the order of the children at every node.
 
-Return the level-order traversal of the mirrored tree as an array. If the tree is empty, return an empty array.
+Return the level-order traversal of the mirrored tree, or an empty array if the tree is empty.

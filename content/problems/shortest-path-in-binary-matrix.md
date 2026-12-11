@@ -45,10 +45,10 @@ weight: 67
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an `n x n` binary matrix `grid`, return the length of the **shortest clear path** in the matrix. If there is no clear path, return `-1`.
+In the `n x n` binary matrix `grid`, find the length of the **shortest clear path**, or return `-1` if none exists.
 
-A **clear path** in a binary matrix is a path from the **top-left** cell `(0, 0)` to the **bottom-right** cell `(n - 1, n - 1)` such that:
-- All the visited cells of the path are `0`.
-- All adjacent cells of the path are **8-directionally** connected (i.e., they are different and share an edge or a corner).
+A **clear path** runs from the **top-left** cell `(0, 0)` to the **bottom-right** cell `(n - 1, n - 1)` where:
+- every cell on the path contains `0`, and
+- each step moves to one of the **8 neighbouring** cells, sharing either an edge or a corner.
 
-The **length of a clear path** is the number of visited cells of this path.
+The **length** of a path is the number of cells it visits.

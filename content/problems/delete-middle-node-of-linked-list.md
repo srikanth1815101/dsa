@@ -43,10 +43,10 @@ weight: 22
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-You are given the head of a linked list. Delete the middle node, and return the head of the modified linked list.
+Remove the middle node from a linked list and return the head of the shortened list.
 
-The middle node of a linked list of size `n` is the `⌊n / 2⌋`-th node from the start using 0-based indexing, where `⌊x⌋` denotes the largest integer less than or equal to `x`.
+For a list of `n` nodes, the middle node is the one at 0-based position `⌊n / 2⌋`, where `⌊x⌋` means rounding `x` down to the nearest integer.
 
-- For `n = 1`, `2`, `3`, `4`, and `5`, the 0-based index of the middle node is `0`, `1`, `1`, `2`, and `2`, respectively.
+- For `n = 1`, `2`, `3`, `4` and `5`, that position is `0`, `1`, `1`, `2` and `2` respectively.
 
-In the array representation, the linked list is represented as an array of integers, and the result should also be an array representing the modified linked list.
+The list is given as an array of integers from head to tail, and the result should be returned the same way.

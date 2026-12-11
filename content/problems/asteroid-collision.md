@@ -43,14 +43,11 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-We are given an array `asteroids` of integers representing asteroids in a row.
+The array `asteroids` lists asteroids from left to right along a line. The magnitude of each value is the asteroid's size; a positive sign means it travels right and a negative sign means it travels left. All asteroids move at the same speed.
 
-For each asteroid, the absolute value represents its size, and the sign represents its direction (positive meaning right, negative meaning left). Each asteroid moves at the same speed.
+Simulate what is left once all collisions have happened:
+- Only a right-moving asteroid followed later by a left-moving one can collide; asteroids travelling the same way never meet.
+- When two collide, the smaller one is destroyed.
+- When they are the same size, both are destroyed.
 
-Find the state of the asteroids after all collisions:
-- If two asteroids meet, the smaller one explodes.
-- If both are the same size, both explode.
-- Two asteroids moving in the same direction will never meet.
-- A collision only occurs when an asteroid moving right meets an asteroid moving left.
-
-Return an array representing the remaining asteroids in order.
+Return the surviving asteroids in their left-to-right order.

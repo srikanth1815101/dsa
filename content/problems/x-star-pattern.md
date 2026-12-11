@@ -43,12 +43,12 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an odd integer `n`, generate an `X` pattern of asterisks (`*`) spanning `n` rows and `n` columns.
+Draw a large `X` of asterisks (`*`) on an `n x n` grid, where `n` is odd.
 
-In this pattern:
-- The pattern consists of `n` rows where `n` is guaranteed to be an odd positive integer.
-- Asterisks (`*`) appear at cells where the row index `i` and column index `j` (both 1-indexed) satisfy either `i == j` (main diagonal) or `i + j == n + 1` (anti-diagonal).
-- At the exact center row, the two diagonals intersect at a single asterisk.
-- Cells between diagonal asterisks are filled with tab delimiters (`\t`).
-- Every row (including the final row) must end with a newline character (`\n`).
-- There must be no trailing tab or whitespace after the last star of any row.
+Formatting rules:
+- `n` is always an odd positive integer.
+- With rows `i` and columns `j` both counted from `1`, a cell holds a star when `i == j` (the main diagonal) or `i + j == n + 1` (the anti-diagonal).
+- In the centre row the two diagonals cross, so that row has just one star.
+- Cells before and between the stars are filled with tab characters (`\t`).
+- End every row, including the last, with a newline (`\n`).
+- Nothing may follow the last star of a row: no trailing tabs or spaces.

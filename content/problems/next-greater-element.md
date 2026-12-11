@@ -43,8 +43,6 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an array `arr` of integers, find the next greater element for each element in the array.
+For every position `i` of the integer array `arr`, look to the right and find the first value that is strictly larger than `arr[i]`. That value is the next greater element; if there is none, use `-1`.
 
-The next greater element for an element `arr[i]` is the first element to its right that is strictly greater than `arr[i]`. If no greater element exists to its right, the next greater element is defined as `-1`.
-
-Return an array containing the next greater element for each index in `arr`.
+Return an array holding the next greater element for each position.

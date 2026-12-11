@@ -44,8 +44,8 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an undirected graph with `vtces` vertices (labeled from `0` to `vtces - 1`) and a 2D integer array `edges` where each edge is represented as `[u, v, wt]`.
+An undirected graph has `vtces` vertices labelled `0` to `vtces - 1`, and its edges are listed in the 2D array `edges`, each as `[u, v, wt]`.
 
-Find and return **all simple paths** from vertex `src` to vertex `dest` using DFS and backtracking. A simple path visits each vertex at most once.
+Using depth-first search with backtracking, list **every simple path** (no vertex repeated) that starts at `src` and ends at `dest`.
 
-Each path should be formatted as a string with vertices joined by `->` (e.g., `"0->1->2->3"`). The returned list of paths should be sorted in ascending lexicographical order.
+Write each path as its vertices joined by `->`, such as `"0->1->2->3"`, and return the paths sorted in ascending lexicographical order.

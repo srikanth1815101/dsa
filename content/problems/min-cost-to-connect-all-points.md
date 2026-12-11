@@ -44,8 +44,8 @@ weight: 66
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-You are given an array `points` representing integer coordinates of some points on a 2D-plane, where `points[i] = [xi, yi]`.
+Each `points[i] = [xi, yi]` is a point with integer coordinates on a 2D plane.
 
-The cost of connecting two points `[xi, yi]` and `[xj, yj]` is the **Manhattan distance** between them: `|xi - xj| + |yi - yj|`, where `|val|` denotes the absolute value of `val`.
+Linking two points `[xi, yi]` and `[xj, yj]` costs their **Manhattan distance**, `|xi - xj| + |yi - yj|`, where `|val|` is the absolute value.
 
-Return the **minimum cost** to make all points connected. All points are connected if there is exactly one simple path between any two points.
+Return the **lowest total cost** of links needed so that every point is connected to every other point, directly or through other points, with exactly one simple path between any two of them.

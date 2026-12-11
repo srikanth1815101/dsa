@@ -43,8 +43,6 @@ weight: 25
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-You are given a string `s` consisting of lowercase English letters. A duplicate removal consists of choosing two adjacent and equal letters and removing them.
+The string `s` consists of lowercase English letters. Whenever two equal letters are next to each other, delete both of them, and keep doing this, since a deletion can bring a new equal pair together, until no such pair remains.
 
-We repeatedly make duplicate removals on `s` until we no longer can.
-
-Return the final string after all such duplicate removals have been made. It can be proven that the final answer is unique.
+Return the string that is left. It is always the same, whatever order the deletions are made in.

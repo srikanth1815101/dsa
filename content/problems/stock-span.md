@@ -43,8 +43,8 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an array of integers `prices` where `prices[i]` represents the price of a given stock on day `i`, calculate the span of the stock's price for each day.
+The array `prices` lists a stock's price for each day, `prices[i]` being the price on day `i`. For each day, compute its span.
 
-The span of the stock's price on day `i` is defined as the maximum number of consecutive days (starting from day `i` and moving backwards towards day `0`) for which the stock price was less than or equal to `prices[i]`.
+The span on day `i` is how many consecutive days, counting back from day `i` itself toward day `0`, had a price no higher than `prices[i]`.
 
-Return an array `span` of the same length where `span[i]` is the stock span for day `i`.
+Return the array `span`, of the same length, where `span[i]` is the span on day `i`.

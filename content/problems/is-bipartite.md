@@ -44,8 +44,8 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an undirected graph with `vtces` vertices (labeled from `0` to `vtces - 1`) and a 2D integer array `edges` where each edge is represented as `[u, v, wt]`.
+An undirected graph has `vtces` vertices labelled `0` to `vtces - 1`, with its edges listed in the 2D array `edges` as `[u, v, wt]`.
 
-Determine whether the graph is **bipartite**. A graph is bipartite if its vertices can be partitioned into two independent sets $A$ and $B$ such that every edge in the graph connects a vertex in $A$ to a vertex in $B$.
+The graph is **bipartite** when its vertices can be split into two groups $A$ and $B$ so that every edge joins a vertex of $A$ to a vertex of $B$ and no edge stays inside one group.
 
-Return `true` if the graph is bipartite, otherwise return `false`.
+Return `true` if the graph is bipartite and `false` otherwise.

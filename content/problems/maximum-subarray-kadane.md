@@ -42,6 +42,6 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an integer array `nums`, find the contiguous subarray (containing at least one number) which has the largest sum and return its sum.
+Among all non-empty contiguous stretches of the integer array `nums`, find the one with the largest sum and return that sum.
 
-A **subarray** is a contiguous part of an array.
+A **subarray** is a block of consecutive elements and must contain at least one of them.

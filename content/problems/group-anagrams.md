@@ -43,6 +43,6 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an array of strings `strs`, group the **anagrams** together. You can return the answer in any order.
+Sort the strings of `strs` into groups so that every group contains words that are **anagrams** of each other. The groups, and the words within them, may be returned in any order.
 
-An **anagram** is a word or phrase formed by rearranging the letters of a different word or phrase, using all the original letters exactly once.
+Two words are anagrams when one is a rearrangement of the letters of the other, using every letter exactly once.

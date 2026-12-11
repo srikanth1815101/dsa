@@ -44,8 +44,8 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an undirected graph with non-negative edge weights containing `vtces` vertices (labeled from `0` to `vtces - 1`) and a 2D integer array `edges` where each edge is represented as `[u, v, wt]`.
+An undirected graph has `vtces` vertices labelled `0` to `vtces - 1`, and its edges are listed in the 2D array `edges` as `[u, v, wt]`, with every weight non-negative.
 
-Given a source vertex `src`, compute the shortest path distance from `src` to all vertices in the graph using **Dijkstra's Algorithm**.
+Starting at vertex `src`, use **Dijkstra's Algorithm** to compute the cheapest distance to every vertex.
 
-Return an integer array `dist` of length `vtces` where `dist[i]` is the minimum distance from `src` to vertex `i`. If a vertex `i` is unreachable from `src`, set `dist[i] = -1`.
+Return the array `dist` of length `vtces`, where `dist[i]` is the shortest distance from `src` to vertex `i`, or `-1` if vertex `i` cannot be reached.

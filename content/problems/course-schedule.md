@@ -43,8 +43,8 @@ constraints:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-There are a total of `numCourses` courses you have to take, labeled from `0` to `numCourses - 1`. You are given an array `prerequisites` where `prerequisites[i] = [a, b]` indicates that you **must** take course `b` first if you want to take course `a`.
+You need to complete `numCourses` courses labelled `0` to `numCourses - 1`. Each pair `prerequisites[i] = [a, b]` means course `b` **must** be completed before course `a` can be started.
 
-For example, the pair `[0, 1]` indicates that to take course `0` you have to first take course `1`.
+For instance, `[0, 1]` means you have to finish course `1` before starting course `0`.
 
-Return `true` if you can finish all courses. Otherwise, return `false`.
+Return `true` if there is some order in which every course can be completed, and `false` if the prerequisites make that impossible.

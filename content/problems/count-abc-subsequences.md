@@ -43,6 +43,6 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given a string `s`, find and return the number of subsequences of `s` that match the pattern $a^+ b^+ c^+$ (one or more occurrences of `'a'`, followed by one or more occurrences of `'b'`, followed by one or more occurrences of `'c'`).
+Count the subsequences of the string `s` that have the shape $a^+ b^+ c^+$: at least one `'a'`, then at least one `'b'`, then at least one `'c'`, with nothing else in between.
 
-Return the total count of valid subsequences.
+Subsequences built from different index positions are counted separately. Return the total count.

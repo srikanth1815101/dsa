@@ -43,6 +43,6 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given a string `exp` representing a postfix arithmetic expression (Reverse Polish Notation) containing operands and operators `+`, `-`, `*`, `/`, evaluate the expression and return its resulting integer value.
+The string `exp` is an arithmetic expression in postfix form (Reverse Polish Notation), where each operator follows its two operands. It uses the operators `+`, `-`, `*` and `/`. Calculate the expression and return its integer value.
 
-Operands can be single digits or space-separated multi-digit integers. When an operator is evaluated, integer division truncates toward zero.
+Operands are either single digits or multi-digit integers separated by spaces. Integer division truncates toward zero.

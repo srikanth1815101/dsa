@@ -43,4 +43,4 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given two arrays of integers `a1` and `a2`, where each element represents a single decimal digit ($0 \le digit \le 9$) of a number, calculate the sum of the two numbers and return the result as a new array of digits.
+The arrays `a1` and `a2` each spell out a number one decimal digit per element ($0 \le digit \le 9$), most significant digit first. Add the two numbers, carrying as you would on paper, and return the sum as a new array of digits.

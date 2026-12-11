@@ -42,6 +42,6 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given two strings `needle` and `haystack`, return the index of the first occurrence of `needle` in `haystack`, or `-1` if `needle` is not part of `haystack`.
+Find where the string `needle` first occurs inside the string `haystack` and return that starting index, or `-1` if it never occurs.
 
-If `needle` is an empty string `""`, return `0`.
+An empty `needle` (`""`) is treated as occurring at index `0`.

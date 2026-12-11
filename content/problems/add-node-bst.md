@@ -44,6 +44,6 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an array of integers `arr` representing a pre-order binary search tree (BST) serialization with `-1` denoting `null`, and an integer `val` to insert into the tree, insert the value into the BST such that the binary search tree property is preserved.
+A binary search tree (BST) is supplied as its pre-order serialization `arr`, where `-1` marks a missing child. Insert the value `val` into this tree at the position that keeps the BST ordering rule intact.
 
-Return the pre-order traversal of the BST after the insertion as an array of integers. If the tree is initially empty, the newly inserted value becomes the root node.
+If the tree starts empty, `val` becomes the root. Return the pre-order traversal of the updated tree as an array of integers.

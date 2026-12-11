@@ -43,8 +43,8 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-You are given an integer array `coins` of distinct positive integers and an integer `amount` representing a target sum. You have an infinite supply of each coin denomination.
+The array `coins` holds distinct positive denominations, each available in unlimited quantity, and `amount` is the total to reach.
 
-Find the number of possible distinct permutations that add up to `amount`. Two combinations are considered different if the order of the coins differs (e.g., `(2, 3)` and `(3, 2)` are distinct).
+Count the ordered sequences of coins whose values add up to `amount`. Order matters here, so paying `(2, 3)` and `(3, 2)` count as two different sequences.
 
-Return the total number of permutations.
+Return that count.

@@ -43,6 +43,6 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an array of integers `arr` representing a pre-order binary search tree (BST) serialization with `-1` denoting `null`, replace the value of each node with the sum of all node values that are strictly greater than it in the original BST.
+A binary search tree is supplied as its pre-order serialization `arr`, with `-1` standing for `null`. Replace each node's value with the total of all values in the original tree that are strictly larger than it.
 
-Return the pre-order traversal of the transformed tree as an array of integers. If the tree is empty, return an empty array `[]`.
+Return the pre-order traversal of the transformed tree, or `[]` if the tree is empty.

@@ -43,4 +43,4 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given two arrays of decimal digits `a1` and `a2` representing two non-negative integers where `a1 >= a2`, calculate the difference `a1 - a2` and return the resulting number as an array of digits without leading zeros (except for the number `0` which is represented as `[0]`).
+The arrays `a1` and `a2` each hold the decimal digits of a non-negative integer, most significant digit first, and `a1 >= a2`. Subtract `a2` from `a1` digit by digit and return the result as an array of digits with no leading zeros; a result of zero is written as `[0]`.

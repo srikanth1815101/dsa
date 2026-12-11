@@ -43,8 +43,6 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an array `arr` containing `n` integers where each element is either `0`, `1`, or `2`, sort the array in-place so that all `0`s come first, followed by all `1`s, and all `2`s come last.
+Every element of the array `arr` is `0`, `1` or `2`. Rearrange it in place so that all `0`s come first, then all `1`s, then all `2`s.
 
-You must solve this problem without using any library sort function and achieve an in-place single-pass $O(n)$ time complexity using the Dutch National Flag algorithm.
-
-Return the sorted array.
+Do not use a library sort. Use the Dutch National Flag technique to finish in a single $O(n)$ pass, and return the array.

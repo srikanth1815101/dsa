@@ -43,10 +43,10 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given a binary matrix `mat` of dimensions $r \times c$ consisting of only `0`s and `1`s.
+The binary matrix `mat` has $r$ rows and $c$ columns and contains only `0`s and `1`s.
 
-You enter the matrix at cell `(0, 0)` facing **East** (to the right). As you traverse the matrix:
-- When you land on a cell with value `0`, continue moving in the **same direction**.
-- When you land on a cell with value `1`, turn **90 degrees clockwise** (East $\to$ South $\to$ West $\to$ North $\to$ East), change the value of that cell to `0` (so you do not repeat the turn on re-entry), and proceed in the new direction.
+You enter at cell `(0, 0)` heading **East** (right) and keep walking:
+- On a `0`, keep going in the **same direction**.
+- On a `1`, turn **90 degrees clockwise** (East $\to$ South $\to$ West $\to$ North $\to$ East), reset that cell to `0` so the turn is not repeated if you return, and continue in the new direction.
 
-Determine the **exit point** of the matrix, which is the 0-indexed coordinate `[row, col]` of the last valid cell inside the matrix before stepping outside its boundaries.
+Eventually you walk off the edge. Return the **exit point**: the 0-indexed `[row, col]` of the last cell you stood on inside the matrix.

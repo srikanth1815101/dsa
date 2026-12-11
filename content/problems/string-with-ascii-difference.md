@@ -42,13 +42,13 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given a string `s`, construct a new string where between every two consecutive characters, their **ASCII difference** (`s.charAt(i) - s.charAt(i - 1)`) is inserted.
+Build a new string from `s` by inserting, between every pair of neighbouring characters, the difference of their ASCII codes, `s.charAt(i) - s.charAt(i - 1)`.
 
-For example, for `"abecd"`:
-- Between `'a'` and `'b'`: `'b' - 'a' = 1` $\to$ `"a1b"`
-- Between `'b'` and `'e'`: `'e' - 'b' = 3` $\to$ `"b3e"`
-- Between `'e'` and `'c'`: `'c' - 'e' = -2` $\to$ `"e-2c"`
-- Between `'c'` and `'d'`: `'d' - 'c' = 1` $\to$ `"c1d"`
-- Result: `"a1b3e-2c1d"`
+For `"abecd"`:
+- `'b' - 'a' = 1`, giving `"a1b"`
+- `'e' - 'b' = 3`, giving `"b3e"`
+- `'c' - 'e' = -2`, giving `"e-2c"`
+- `'d' - 'c' = 1`, giving `"c1d"`
+- so the result is `"a1b3e-2c1d"`.
 
-Return the resulting string.
+Return the new string.

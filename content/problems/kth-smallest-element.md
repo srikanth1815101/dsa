@@ -42,8 +42,8 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an integer array `nums` and an integer `k`, return the $k^{\text{th}}$ smallest element in the array.
+Return the $k^{\text{th}}$ smallest value in the integer array `nums`.
 
-Note that it is the $k^{\text{th}}$ smallest element in sorted order, not the $k^{\text{th}}$ distinct element.
+Count duplicates separately: this is the value that would be in position $k$ if the array were sorted from smallest to largest, not the $k^{\text{th}}$ smallest distinct value.
 
-Can you solve it in $O(n \log k)$ runtime complexity?
+Aim for $O(n \log k)$ time.

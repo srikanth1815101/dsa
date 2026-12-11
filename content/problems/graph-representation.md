@@ -44,6 +44,6 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given the total number of vertices `vtces` (labeled from `0` to `vtces - 1`) and a 2D integer array `edges` representing weighted undirected edges, where each edge is given as `[u, v, wt]`.
+A weighted undirected graph has `vtces` vertices labelled `0` to `vtces - 1`, with its edges listed in the 2D array `edges` as `[u, v, wt]`.
 
-Construct and return the **adjacency list representation** of the graph. For consistent output, the adjacent edges for each vertex should be ordered in ascending order of neighbor vertex ID.
+Build the graph's **adjacency list**: for each vertex, the list of edges that touch it. List the edges of each vertex in ascending order of the neighbouring vertex's ID so the output is predictable, and return the adjacency list.

@@ -43,4 +43,4 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given a non-negative integer `n` and a single decimal digit `d` (from `0` to `9`), count and return how many times the digit `d` occurs in `n`.
+Count how many times the single digit `d` (between `0` and `9`) appears in the decimal form of the non-negative integer `n`, and return that count.

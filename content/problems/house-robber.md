@@ -43,6 +43,6 @@ weight: 48
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-You are a professional robber planning to rob houses along a street. Each house has a certain amount of money stashed, the only constraint stopping you from robbing each of them is that adjacent houses have security systems connected and it will automatically contact the police if two adjacent houses were broken into on the same night.
+Houses along a street hold the amounts of cash listed in `nums`. Neighbouring houses share an alarm system that goes off if both are robbed on the same night, which is the only restriction.
 
-Given an integer array `nums` representing the amount of money of each house, return the maximum amount of money you can rob tonight without alerting the police.
+Return the most money that can be taken in one night without robbing two houses that sit next to each other.

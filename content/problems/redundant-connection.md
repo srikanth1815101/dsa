@@ -45,8 +45,8 @@ weight: 89
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-In this problem, a tree is an undirected graph that is connected and has no cycles.
+For this problem, a tree is an undirected graph that is connected and contains no cycles.
 
-You are given a graph that started as a tree with `n` nodes labeled from `1` to `n`, with one additional edge added. The added edge has two different vertices chosen from `1` to `n`, and was not an edge that already existed. The resulting graph is given as a 2D array of `edges` where each `edges[i] = [u_i, v_i]` denotes an edge between nodes `u_i` and `v_i`.
+The graph in `edges` began as a tree on the nodes `1` to `n`, and then one extra edge was added between two different nodes that were not already directly connected. Each `edges[i] = [u_i, v_i]` is an edge between `u_i` and `v_i`.
 
-Return an edge that can be removed so that the resulting graph is a tree of `n` nodes. If there are multiple answers, return the answer that occurs last in the input.
+Return an edge whose removal turns the graph back into a tree of `n` nodes. If several edges would work, return the one that appears last in `edges`.

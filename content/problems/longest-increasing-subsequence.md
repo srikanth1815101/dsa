@@ -43,8 +43,8 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an integer array `nums`, return the length of the longest strictly increasing subsequence.
+Return the length of the longest strictly increasing subsequence of the integer array `nums`.
 
-A **subsequence** is a sequence derived from an array by deleting some or no elements without changing the order of the remaining elements. A sequence is strictly increasing if each element is strictly greater than its predecessor.
+A **subsequence** keeps some or all elements in their original order, possibly skipping some. It is strictly increasing when each element is larger than the one before it.
 
-If the array is empty or `null`, return `0`.
+Return `0` when the array is empty or `null`.

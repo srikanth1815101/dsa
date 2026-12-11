@@ -43,6 +43,6 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an array of integers `arr` representing a pre-order binary tree serialization with `-1` denoting `null`, find the diameter of the binary tree.
+A binary tree is supplied as its pre-order serialization `arr`, with `-1` standing for `null`. Return its diameter.
 
-The diameter of a binary tree is the length of the longest path between any two nodes in a tree, measured by the number of edges along the path. This path may or may not pass through the root. If the tree is empty or contains only a single node, its diameter is `0`.
+The diameter is the number of edges on the longest path between any two nodes. That path may avoid the root entirely. A tree that is empty or has a single node has diameter `0`.

@@ -42,6 +42,6 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an `ArrayList<Integer>` of positive integers, remove all **prime numbers** from it in-place and return the modified list.
+The `ArrayList<Integer>` holds positive integers. Delete every **prime** from it in place and return the same list.
 
-A prime number is a natural number strictly greater than `1` that has no positive divisors other than `1` and itself.
+A prime is a natural number greater than `1` whose only positive divisors are `1` and itself.

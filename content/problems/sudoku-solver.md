@@ -42,11 +42,11 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Write a program to solve a Sudoku puzzle by filling the empty cells.
+Complete a Sudoku puzzle by filling in its empty cells.
 
-A sudoku solution must satisfy all of the following rules:
-1. Each of the digits `1-9` must occur exactly once in each row.
-2. Each of the digits `1-9` must occur exactly once in each column.
-3. Each of the digits `1-9` must occur exactly once in each of the `9` `3x3` sub-boxes of the grid.
+A finished grid must obey three rules:
+1. Every row contains each digit `1-9` exactly once.
+2. Every column contains each digit `1-9` exactly once.
+3. Each of the nine `3x3` boxes contains each digit `1-9` exactly once.
 
-The `'.'` character indicates empty cells. The function should modify `board` in-place and return `true` when solved.
+Empty cells are shown as `'.'`. Fill `board` in place and return `true` once it is solved.

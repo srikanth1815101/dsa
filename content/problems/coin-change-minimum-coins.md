@@ -44,8 +44,6 @@ weight: 50
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-You are given an integer array `coins` representing coins of different denominations and an integer `amount` representing a total amount of money.
+The array `coins` lists the coin denominations you can use, with an unlimited supply of each. Your job is to pay exactly `amount`.
 
-Return the fewest number of coins that you need to make up that amount. If that amount of money cannot be made up by any combination of the coins, return `-1`.
-
-You may assume that you have an infinite number of each kind of coin.
+Return the smallest number of coins that adds up to `amount`. If no combination of the available coins reaches `amount` exactly, return `-1`.

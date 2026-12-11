@@ -43,6 +43,6 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an array of integers `arr` representing a pre-order binary tree serialization with `-1` denoting `null`, return the zigzag level order traversal of its nodes' values.
+A binary tree is supplied as its pre-order serialization `arr`, with `-1` standing for `null`. Return its node values level by level, alternating direction.
 
-Traverse nodes level by level, alternating directions: from left to right for the first level, right to left for the next level, and continuing to alternate between each subsequent level. Return the result as a 2D array of integers. If the tree is empty, return an empty 2D array `[]`.
+Read the first level from left to right, the second from right to left, and keep switching on every level. Return one row per level as a 2D array, or `[]` for an empty tree.

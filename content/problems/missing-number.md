@@ -44,4 +44,4 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an array `nums` containing `n` distinct numbers in the range `[0, n]`, return the only number in the range that is missing from the array.
+The array `nums` contains `n` different numbers, all taken from the range `0` to `n`. Exactly one number from that range is absent; return it.

@@ -1,0 +1,78 @@
+{{- /* SEO head: title, description, canonical, robots, social tags, structured data */ -}}
+{{- $site := .Site.Title -}}
+{{- $title := printf "%s | %s" .Title $site -}}
+{{- $desc := .Params.metaDescription | default .Description | default .Site.Params.description -}}
+{{- $problem := false -}}
+{{- if .IsHome -}}
+  {{- $title = printf "%s: Java DSA Practice Problems & Interview Prep" $site -}}
+{{- else if and (eq .Section "problems") .IsPage -}}
+  {{- $title = printf "%s – Java DSA Problem | %s" .Title $site -}}
+  {{- if not .Description -}}
+    {{- $plain := .Plain | plainify | replaceRE `\s+` " " | strings.TrimSpace -}}
+    {{- $desc = printf "%s – %s Java DSA problem. %s" .Title (.Params.difficulty | default "Practice") $plain | truncate 158 -}}
+  {{- end -}}
+{{- else if eq .Section "problems" -}}
+  {{- $title = printf "All 394 Java DSA Practice Problems | %s" $site -}}
+{{- else if and (eq .Section "solutions") .IsPage -}}
+  {{- with .Params.problemUrl }}{{ $problem = site.GetPage . }}{{ end -}}
+  {{- $name := replaceRE ` - Solution$` "" .Title -}}
+  {{- with $problem }}{{ $name = .Title }}{{ end -}}
+  {{- $title = printf "%s Solution in Java | %s" $name $site -}}
+  {{- if not .Description -}}
+    {{- $tc := "" -}}{{- $sc := "" -}}{{- $lvl := "" -}}
+    {{- with $problem -}}{{- $tc = .Params.timeComplexity -}}{{- $sc = .Params.spaceComplexity -}}{{- $lvl = .Params.difficulty -}}{{- end -}}
+    {{- if $tc -}}
+      {{- $desc = printf "Step-by-step Java solution to %s%s: the approach, annotated code and why it runs in %s time and %s space." $name (cond (ne $lvl "") (printf " (%s)" $lvl) "") $tc $sc -}}
+    {{- else -}}
+      {{- $desc = printf "Step-by-step Java solution to %s: the approach, annotated code and its time and space complexity explained." $name -}}
+    {{- end -}}
+  {{- end -}}
+{{- else if eq .RelPermalink "/paths/" -}}
+  {{- $title = printf "DSA Learning Paths: Basic, Advanced & Mastery | %s" $site -}}
+  {{- $desc = "Three structured Java DSA learning paths with 394 problems in total: Basic for foundations, Advanced for interview prep and Mastery for the hardest challenges." -}}
+{{- else if and (eq .Section "paths") .IsPage -}}
+  {{- $title = printf "%s DSA Learning Path | %s" .Title $site -}}
+{{- end -}}
+{{- if gt (len $desc) 160 }}{{ $desc = $desc | truncate 157 }}{{ end -}}
+{{- $noindex := or (in (slice "/admin/" "/profile/" "/interview/session/" "/interview/review/" "/interview/history/" "/problems-metadata/") .RelPermalink) (and (in (slice "taxonomy" "term") .Kind) (ne .RelPermalink "/paths/")) -}}
+    <title>{{ $title }}</title>
+    <link rel="canonical" href="{{ .Permalink }}">
+    <meta name="description" content="{{ $desc }}">
+    <meta name="robots" content="{{ if $noindex }}noindex, follow{{ else }}index, follow, max-image-preview:large{{ end }}">
+    <meta name="author" content="{{ .Site.Params.author }}">
+
+    <!-- Open Graph / Social Meta -->
+    <meta property="og:type" content="{{ if .IsPage }}article{{ else }}website{{ end }}">
+    <meta property="og:url" content="{{ .Permalink }}">
+    <meta property="og:title" content="{{ $title }}">
+    <meta property="og:description" content="{{ $desc }}">
+    <meta property="og:image" content="{{ "logo.png" | absURL }}">
+    <meta property="og:site_name" content="{{ $site }}">
+    <meta property="og:locale" content="en_US">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="{{ $title }}">
+    <meta name="twitter:description" content="{{ $desc }}">
+    <meta name="twitter:image" content="{{ "logo.png" | absURL }}">
+
+{{- $org := dict "@type" "Organization" "name" "CSRGO" "url" "https://csrgo.com/" "logo" ("logo.png" | absURL) -}}
+{{- $crumbs := slice (dict "@type" "ListItem" "position" 1 "name" "Home" "item" ("/" | absURL)) -}}
+{{- $ld := slice -}}
+{{- if .IsHome -}}
+  {{- $ld = $ld | append (dict "@context" "https://schema.org" "@type" "WebSite" "name" $site "url" ("/" | absURL) "description" $desc "publisher" $org) -}}
+{{- else if and (eq .Section "problems") .IsPage -}}
+  {{- $crumbs = $crumbs | append (dict "@type" "ListItem" "position" 2 "name" "Problems" "item" ("/problems/" | absURL)) | append (dict "@type" "ListItem" "position" 3 "name" .Title "item" .Permalink) -}}
+  {{- $lr := dict "@context" "https://schema.org" "@type" "LearningResource" "name" .Title "description" $desc "url" .Permalink "learningResourceType" "Practice problem" "educationalLevel" (.Params.difficulty | default "") "inLanguage" "en" "isAccessibleForFree" true "provider" $org -}}
+  {{- with .Params.topics }}{{ $lr = merge $lr (dict "teaches" .) }}{{ end -}}
+  {{- $ld = $ld | append $lr (dict "@context" "https://schema.org" "@type" "BreadcrumbList" "itemListElement" $crumbs) -}}
+{{- else if and (eq .Section "solutions") .IsPage -}}
+  {{- with $problem }}{{ $crumbs = $crumbs | append (dict "@type" "ListItem" "position" 2 "name" "Problems" "item" ("/problems/" | absURL)) | append (dict "@type" "ListItem" "position" 3 "name" .Title "item" .Permalink) }}{{ end -}}
+  {{- $crumbs = $crumbs | append (dict "@type" "ListItem" "position" (add (len $crumbs) 1) "name" "Solution" "item" .Permalink) -}}
+  {{- $art := dict "@context" "https://schema.org" "@type" "TechArticle" "headline" $title "description" $desc "url" .Permalink "inLanguage" "en" "author" $org "publisher" $org "proficiencyLevel" "Beginner" -}}
+  {{- with $problem }}{{ $art = merge $art (dict "about" (dict "@type" "LearningResource" "name" .Title "url" .Permalink)) }}{{ end -}}
+  {{- $ld = $ld | append $art (dict "@context" "https://schema.org" "@type" "BreadcrumbList" "itemListElement" $crumbs) -}}
+{{- end -}}
+{{- range $ld }}
+    <script type="application/ld+json">{{ . | jsonify | safeJS }}</script>
+{{- end }}

@@ -43,6 +43,6 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-The inverse of a number is defined by interchanging its digits and positions. If a digit `d` is at position `p` in the original number, then in the inverse number, the digit `p` will be at position `d`. Positions start from 1 (rightmost digit).
+Number the digit positions of `n` from `1` at the rightmost digit. Every `k`-digit input uses each of the digits `1` to `k` exactly once.
 
-Given a number `n`, return its inverse. It is guaranteed that for a number with `k` digits, the digits will be a permutation of `1` to `k`.
+Build the inverse by swapping the roles of digit and position: if digit `d` sits at position `p` in `n`, then the inverse has digit `p` at position `d`. Return the inverse.

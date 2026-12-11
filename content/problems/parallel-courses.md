@@ -45,8 +45,8 @@ weight: 65
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-You are given an integer `n`, which denotes that there are `n` courses labeled from `1` to `n`. You are also given an array `relations` where `relations[i] = [prevCourse_i, nextCourse_i]`, representing a prerequisite relationship between course `prevCourse_i` and course `nextCourse_i`: course `prevCourse_i` must be taken before course `nextCourse_i`.
+There are `n` courses labelled `1` to `n`. Each `relations[i] = [prevCourse_i, nextCourse_i]` means course `prevCourse_i` has to be completed before course `nextCourse_i`.
 
-In one semester, you can take any number of courses as long as you have taken all the prerequisites in the previous semesters for the courses you are taking.
+In a single semester you may take as many courses as you like, provided every prerequisite of each one was completed in an earlier semester.
 
-Return the **minimum number of semesters** needed to take all courses. If there is no way to take all the courses because of a cyclic dependency, return `-1`.
+Return the **fewest semesters** needed to complete every course, or `-1` if the prerequisites form a cycle and that is impossible.

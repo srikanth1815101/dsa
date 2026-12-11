@@ -49,9 +49,8 @@ realWorld:
   - title: "Multi-Modal Freight Shipping Cost Minimization"
     description: "Logistics shipping planners calculate lowest freight transit costs subject to maximum warehouse transfer limitations."
 ---
-
 <!-- All rights reserved to CSRGO DSA -->
 
-There are `n` cities connected by some number of flights. You are given an array `flights` where `flights[i] = [fromi, toi, pricei]` indicates that there is a flight from city `fromi` to city `toi` with cost `pricei`.
+`n` cities are linked by one-way flights. Each `flights[i] = [fromi, toi, pricei]` is a flight from city `fromi` to city `toi` costing `pricei`.
 
-You are also given three integers `src`, `dst`, and `k`. Return the **cheapest price** from `src` to `dst` with at most `k` stops. If there is no such route, return `-1`.
+Starting at `src` and ending at `dst`, you may pass through at most `k` intermediate cities. Return the **cheapest price** of such a trip, or `-1` if no trip within that limit exists.

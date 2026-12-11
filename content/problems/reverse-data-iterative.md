@@ -43,8 +43,8 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Implement the `reverseDataIterative` operation for a singly linked list.
+Build the `reverseDataIterative` operation of a singly linked list.
 
-Given an array of integers `arr` representing the initial nodes of a linked list, reverse the linked list by iteratively swapping the data values stored within the nodes (leaving the node pointer links unmodified) using a two-pointer index approach.
+The list holds the values of `arr` from head to tail. Reverse it by swapping the values stored in the nodes, using two index pointers that move toward each other, while leaving every `next` link exactly as it was.
 
-Return an array representing the sequence of values in the linked list after the data reversal.
+Return the list's values, from head to tail, as an array after the reversal.

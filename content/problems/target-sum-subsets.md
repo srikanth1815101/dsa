@@ -43,6 +43,6 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an array of positive integers `arr` and a target value `target`, find and return all unique subsets of `arr` whose elements sum up to `target`.
+The array `arr` holds positive integers. List every distinct subset of its elements whose values add up to `target`.
 
-Each element may be chosen at most once per subset.
+Within a subset, each element of `arr` can be used at most once.

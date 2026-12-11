@@ -44,4 +44,4 @@ weight: 12
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given a string `s`, find the first non-repeating character in it and return its index. If it does not exist, return `-1`.
+Scan the string `s` for characters that occur exactly once, and return the index of the earliest such character. Return `-1` if every character repeats.

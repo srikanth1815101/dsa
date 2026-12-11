@@ -44,6 +44,6 @@ weight: 11
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given two strings `s` and `t`, return `true` if `s` is a **subsequence** of `t`, or `false` otherwise.
+Decide whether the string `s` is a **subsequence** of the string `t`, returning `true` or `false`.
 
-A **subsequence** of a string is a new string that is formed from the original string by deleting some (can be none) of the characters without disturbing the relative positions of the remaining characters. (i.e., `"ace"` is a subsequence of `"abcde"` while `"aec"` is not).
+`s` is a **subsequence** of `t` when you can obtain `s` by deleting zero or more characters from `t` without reordering the characters that remain. For example, `"ace"` can be obtained from `"abcde"`, but `"aec"` cannot.

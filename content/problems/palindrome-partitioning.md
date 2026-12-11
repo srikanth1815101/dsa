@@ -42,6 +42,6 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given a string `s`, partition `s` such that every substring of the partition is a **palindrome**. Return all possible palindrome partitionings of `s`.
+List every way of cutting the string `s` into pieces such that each piece is a **palindrome**, meaning it reads the same in both directions.
 
-A **palindrome** string is a string that reads the same backward as forward.
+Return all such partitions.

@@ -41,11 +41,11 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given a positive integer `n`, generate and print the zigzag recursion pattern (Euler tour of a binary recursion tree).
+For the positive integer `n`, produce the zigzag output of a recursive function that calls itself twice. The output is the Euler tour of its recursion tree.
 
-For a given `n`, the pattern follows:
-1. Output `n` (Pre-order)
-2. Recursively solve for `n - 1` (Left child)
-3. Output `n` (In-order)
-4. Recursively solve for `n - 1` (Right child)
-5. Output `n` (Post-order)
+A call for `n` does the following, in order:
+1. Output `n` (pre-order)
+2. Make the recursive call for `n - 1` (left child)
+3. Output `n` again (in-order)
+4. Make the recursive call for `n - 1` again (right child)
+5. Output `n` a third time (post-order)

@@ -43,4 +43,4 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given a non-negative decimal integer `n` and a target base `b` ($2 \le b \le 10$), convert the decimal number `n` into its equivalent numerical representation in base `b` and return the resulting number.
+Convert the non-negative decimal integer `n` into base `b`, where $2 \le b \le 10$, and return the result as a number whose digits are the base-`b` digits.

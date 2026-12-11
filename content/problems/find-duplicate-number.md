@@ -42,8 +42,6 @@ constraints:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an array of integers `nums` containing `n + 1` integers where each integer is in the range `[1, n]` inclusive.
+The array `nums` contains `n + 1` integers, and each of them lies between `1` and `n` inclusive. By the pigeonhole principle at least one value repeats; here exactly **one value** is repeated, possibly several times.
 
-There is only **one repeated number** in `nums`, return this repeated number.
-
-You must solve the problem **without modifying** the array `nums` and uses only constant extra space.
+Return that repeated value **without changing** `nums` and using only constant extra memory.

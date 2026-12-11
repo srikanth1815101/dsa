@@ -45,6 +45,6 @@ weight: 26
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given two integer arrays `preorder` and `inorder` where `preorder` is the preorder traversal of a binary tree and `inorder` is the inorder traversal of the same tree, construct and return the binary tree represented by its postorder traversal.
+The arrays `preorder` and `inorder` are the preorder and inorder traversals of one binary tree, and every value in the tree is unique.
 
-All elements in `preorder` and `inorder` are unique.
+Rebuild the tree from these two traversals and return it as its postorder traversal.

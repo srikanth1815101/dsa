@@ -43,8 +43,8 @@ weight: 104
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an `m x n` matrix `board` containing `'X'` and `'O'`, **capture all regions** that are 4-directionally surrounded by `'X'`.
+The `m x n` matrix `board` contains the letters `'X'` and `'O'`. **Capture** every group of `'O'` cells that is completely enclosed by `'X'` cells (looking up, down, left and right) by turning those `'O'`s into `'X'`s.
 
-A region is captured by flipping all `'O'`s into `'X'`s in that surrounded region. Any `'O'` that is on the border, or connected 4-directionally to an `'O'` on the border, is **not** flipped.
+An `'O'` on the edge of the board, or connected through other `'O'`s to one on the edge, is not enclosed and stays as it is.
 
-Return the modified `board`.
+Return the updated `board`.

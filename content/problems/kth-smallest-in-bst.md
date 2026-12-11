@@ -43,6 +43,6 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an array of integers `arr` representing a pre-order binary search tree (BST) serialization with `-1` denoting `null`, and an integer `k` (1-indexed), find the `k`-th smallest element in the BST.
+A binary search tree is supplied as its pre-order serialization `arr`, with `-1` standing for `null`. Return the value of the `k`-th smallest node, counting from `1`.
 
-Return the integer value of the `k`-th smallest node. The value `k` is guaranteed to be within the range `1 <= k <= n` where `n` is the number of nodes in the tree.
+`k` always satisfies `1 <= k <= n`, where `n` is the number of nodes.

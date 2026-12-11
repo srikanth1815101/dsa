@@ -45,6 +45,6 @@ weight: 59
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given two sorted arrays `nums1` and `nums2` of size `m` and `n` respectively, return the **median** of the two sorted arrays.
+The arrays `nums1` (length `m`) and `nums2` (length `n`) are each sorted. Imagine combining them into one sorted list and return that list's **median**: the middle value, or the average of the two middle values when the combined length is even.
 
-The overall run time complexity should be $\mathcal{O}(\log(m + n))$.
+You must not actually merge them: the solution has to run in $\mathcal{O}(\log(m + n))$ time.

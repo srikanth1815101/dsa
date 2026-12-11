@@ -43,6 +43,6 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an array of integers `nums` and an integer `target`, return the 0-based indices of the two numbers such that they add up to `target`.
+Find two different positions in the integer array `nums` whose values add up to `target`, and return those two 0-based positions.
 
-You may not use the same element twice. If no valid pair exists, return `[-1, -1]`.
+An element cannot be paired with itself. If no pair adds up to `target`, return `[-1, -1]`.

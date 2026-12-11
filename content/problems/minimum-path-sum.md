@@ -45,6 +45,6 @@ weight: 53
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an `m x n` `grid` filled with non-negative numbers, find a path from top-left to bottom-right, which minimizes the sum of all numbers along its path.
+Each cell of the `m x n` `grid` holds a non-negative number. Find a route from the top-left corner to the bottom-right corner whose cells add up to the smallest possible total, and return that total.
 
-**Note:** You can only move either down or right at any point in time.
+**Note:** each step may only move down or right.

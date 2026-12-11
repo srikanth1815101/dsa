@@ -44,11 +44,11 @@ weight: 101
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-You are given an `m x n` `grid` where each cell can have one of three values:
-- `0` representing an empty cell,
-- `1` representing a fresh orange, or
-- `2` representing a rotten orange.
+Each cell of the `m x n` `grid` holds one of three values:
+- `0` for an empty cell,
+- `1` for a fresh orange, or
+- `2` for a rotten orange.
 
-Every minute, any fresh orange that is **4-directionally adjacent** to a rotten orange becomes rotten.
+Every minute, each fresh orange directly above, below, left or right of a rotten orange becomes rotten too.
 
-Return *the minimum number of minutes that must elapse until no cell has a fresh orange*. If this is impossible, return `-1`.
+Return *the number of minutes until no fresh orange is left*, or `-1` if some fresh orange can never be reached.

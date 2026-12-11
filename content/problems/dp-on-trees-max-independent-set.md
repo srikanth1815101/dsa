@@ -45,8 +45,8 @@ weight: 56
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an undirected tree of `n` nodes labeled from `0` to `n - 1`, represented by a 2D array `edges` where `edges[i] = [u, v]`, and an array `weights` where `weights[i]` represents the non-negative weight of node `i`.
+An undirected tree has `n` nodes labelled `0` to `n - 1`, connected by the pairs in `edges` (`edges[i] = [u, v]`). Node `i` carries the non-negative weight `weights[i]`.
 
-An **independent set** of a tree is a subset of nodes such that no two nodes in the subset are connected by an edge.
+An **independent set** is a group of nodes in which no two are joined by an edge.
 
-Return the **maximum total weight** among all independent sets of the tree.
+Choose the independent set with the largest combined weight and return that **maximum total weight**.

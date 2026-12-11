@@ -43,8 +43,6 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an array of integers `nums` sorted in non-decreasing order, find the starting and ending position of a given `target` value.
+The array `nums` is sorted in non-decreasing order, so all copies of `target` sit next to each other. Return the first and last positions of that block as `[first, last]`.
 
-If `target` is not found in the array, return `[-1, -1]`.
-
-You must write an algorithm with $O(\log n)$ runtime complexity.
+Return `[-1, -1]` when `target` does not occur. Your algorithm must run in $O(\log n)$ time.

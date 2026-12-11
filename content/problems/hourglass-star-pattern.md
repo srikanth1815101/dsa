@@ -44,12 +44,12 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an odd integer `n`, construct an hourglass star pattern across `n` rows.
+Print an hourglass made of stars, `n` rows tall, where `n` is odd.
 
 ### Pattern Rules
-1. The total number of rows `n` is guaranteed to be an odd positive integer. The middle waist row is `mid = n / 2 + 1`.
-2. Row `1` contains a solid line of `n` stars (`*`) separated by tabs (`\t`).
-3. For rows `2` through `mid - 1`, the upper bulb is hollow: each row begins with `i - 1` leading tabs (`\t`), followed by a star at column `i`, then `n - 2 * i + 1` tabs, and a second star at column `n - i + 1`.
-4. Row `mid` has `mid - 1` leading tabs followed by a single star (`*`).
-5. For rows `mid + 1` through `n`, the lower bulb forms a solid pyramid: row `i` begins with `n - i` leading tabs followed by `2 * (i - mid) + 1` stars separated by tabs.
-6. Each row terminates immediately with a newline character (`\n`) without trailing tabs.
+1. `n` is always an odd positive integer, and the narrow waist is row `mid = n / 2 + 1`.
+2. Row `1` is a full line of `n` stars (`*`) separated by tabs (`\t`).
+3. Rows `2` to `mid - 1` form the hollow upper bulb: row `i` starts with `i - 1` tabs (`\t`), has a star at column `i`, then `n - 2 * i + 1` tabs, then a second star at column `n - i + 1`.
+4. Row `mid` has `mid - 1` leading tabs and then one star (`*`).
+5. Rows `mid + 1` to `n` form a solid lower bulb: row `i` starts with `n - i` tabs and then has `2 * (i - mid) + 1` tab-separated stars.
+6. End each row with a newline (`\n`), with no trailing tabs.

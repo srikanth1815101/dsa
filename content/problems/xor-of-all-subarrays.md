@@ -43,6 +43,4 @@ weight: 74
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an integer array `nums`, return the bitwise **XOR sum of all possible contiguous subarrays**.
-
-Specifically, for each pair of indices `(i, j)` where `0 <= i <= j < nums.length`, calculate the XOR of the subarray `nums[i...j]`, and then calculate the XOR of all these values combined.
+For every contiguous subarray `nums[i...j]` of the integer array `nums` (with `0 <= i <= j < nums.length`), compute the XOR of its elements. Then XOR all of those results together and return the final value.

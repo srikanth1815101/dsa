@@ -43,4 +43,4 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an array of integers `arr`, generate and return all $2^n$ **subsets** (power set) of the array in standard binary order from $0$ to $2^n - 1$. Each subset should occupy its own line, with elements or dashes (`-` for omitted elements) separated by a tab (`\t`).
+Produce all $2^n$ **subsets** (the power set) of the integer array `arr`, in binary counting order from $0$ to $2^n - 1$, where the bits decide which elements are included. Put each subset on its own line, writing an included element as its value and a left-out element as `-`, separated by tabs (`\t`).

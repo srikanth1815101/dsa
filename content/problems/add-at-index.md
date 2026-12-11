@@ -43,8 +43,8 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Implement the `addAtIndex` operation for a singly linked list.
+Build the `addAtIndex` operation of a singly linked list.
 
-Given an array of integers `arr` representing the initial nodes of a linked list, an integer index `idx` (0-based), and an integer `val`, insert a new node containing `val` at index `idx` in the linked list.
+The list starts with the values in `arr`, in order. Insert a new node holding `val` so that it ends up at 0-based position `idx`.
 
-If `idx == 0`, the node becomes the new head. If `idx == arr.length`, the node is appended at the tail. Return an array representing the sequence of elements in the linked list after the insertion.
+When `idx == 0` the new node becomes the head, and when `idx == arr.length` it is appended after the current tail. Return the list's values, from head to tail, as an array after the insertion.

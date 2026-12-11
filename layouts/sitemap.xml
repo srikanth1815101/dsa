@@ -17,10 +17,10 @@
     {{- end -}}
 
     {{/* 2. Exclude solutions, companies, topics, datastructures, difficulties */}}
-    {{- if or (eq $sec "solutions") (eq $sec "companies") (eq $sec "topics") (eq $sec "datastructures") (eq $sec "difficulties") -}}
+    {{- if or (eq $sec "companies") (eq $sec "topics") (eq $sec "datastructures") (eq $sec "difficulties") -}}
       {{- $exclude = true -}}
     {{- end -}}
-    {{- if or (strings.HasPrefix $rel "/solutions") (strings.HasPrefix $rel "/companies") (strings.HasPrefix $rel "/topics") (strings.HasPrefix $rel "/datastructures") (strings.HasPrefix $rel "/difficulties") -}}
+    {{- if or (strings.HasPrefix $rel "/companies") (strings.HasPrefix $rel "/topics") (strings.HasPrefix $rel "/datastructures") (strings.HasPrefix $rel "/difficulties") -}}
       {{- $exclude = true -}}
     {{- end -}}
 
@@ -28,7 +28,7 @@
     {{- if strings.HasSuffix $rel ".json" -}}
       {{- $exclude = true -}}
     {{- end -}}
-    {{- if or (eq $rel "/interview/session/") (eq $rel "/interview/review/") (eq $rel "/interview/history/") (eq $rel "/profile/") -}}
+    {{- if or (eq $rel "/admin/") (eq $rel "/solutions/") (eq $rel "/problems-metadata/") (eq $rel "/interview/session/") (eq $rel "/interview/review/") (eq $rel "/interview/history/") (eq $rel "/profile/") -}}
       {{- $exclude = true -}}
     {{- end -}}
 
@@ -46,6 +46,9 @@
       {{- else if strings.HasPrefix $rel "/paths/" -}}
         {{- $priority = "0.8" -}}
         {{- $changefreq = "weekly" -}}
+      {{- else if strings.HasPrefix $rel "/solutions/" -}}
+        {{- $priority = "0.7" -}}
+        {{- $changefreq = "monthly" -}}
       {{- else if strings.HasPrefix $rel "/problems/" -}}
         {{- $priority = "0.8" -}}
         {{- $changefreq = "weekly" -}}

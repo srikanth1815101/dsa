@@ -45,10 +45,8 @@ weight: 43
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-A tree is an undirected graph in which any two vertices are connected by exactly one path. In other words, any connected graph without simple cycles is a tree.
+A tree is an undirected graph that is connected and has no cycles, so any two nodes are joined by exactly one path.
 
-Given a tree of `n` nodes labeled from `0` to `n - 1`, and an array of `n - 1` `edges` where `edges[i] = [ai, bi]` indicates that there is an undirected edge between the two nodes `ai` and `bi` in the tree, you can choose any node of the tree as the root. When you select a node `x` as the root, the result tree has height `h`. Among all possible rooted trees, those with minimum height (i.e. `min(h)`) are called **minimum height trees** (MHTs).
+Here the tree has `n` nodes labelled `0` to `n - 1` and `n - 1` edges, where `edges[i] = [ai, bi]` connects `ai` and `bi`. Any node can be chosen as the root, and different choices produce rooted trees of different heights; the height is the number of edges on the longest path from the root down to a leaf.
 
-Return an array of all MHTs' root labels, sorted in ascending order.
-
-The height of a rooted tree is the number of edges on the longest downward path between the root and a leaf.
+The roots that give the smallest possible height produce the **minimum height trees** (MHTs). Return the labels of all such roots in ascending order.

@@ -1,6 +1,6 @@
 ---
 title: "Platform Guide"
-description: "Master your interview preparation with our Gold Standard tracking system."
+description: "Platform guide to CSRGO DSA: how to browse problems, use hints and the timer, follow learning paths, run interview mode, take notes and track progress."
 type: "page"
 layout: "guide"
 ---

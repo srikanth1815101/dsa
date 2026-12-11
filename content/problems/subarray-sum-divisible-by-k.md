@@ -44,6 +44,6 @@ weight: 84
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an integer array `nums` and an integer `k`, return the total number of non-empty subarrays that have a sum divisible by `k`.
+Count the non-empty contiguous blocks of the integer array `nums` whose sum is a multiple of `k`, and return that count.
 
-A **subarray** is a contiguous part of an array.
+A **subarray** is a block of consecutive elements.

@@ -43,8 +43,8 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Design a Median Priority Queue data structure that supports inserting integers, peeking at the current median, and removing the current median in logarithmic time.
+Build a Median Priority Queue that can insert integers, look at the current median, and remove the current median, each in logarithmic time.
 
-If the number of elements is odd, the median is the unique middle element. If the number of elements is even, the median is defined as the smaller of the two middle elements.
+With an odd number of elements, the median is the middle one. With an even number, the median is the smaller of the two middle elements.
 
-You are given an array of `operations` and an array of corresponding integer `values`. Process the operations and return an array containing the results of all `"peek"` and `"remove"` operations. If the queue is empty during a `"peek"` or `"remove"` operation, return `-1`.
+You receive a list of `operations` and a matching list of integer `values`. Run them in order and return the result of every `"peek"` and `"remove"`, using `-1` when the queue is empty.

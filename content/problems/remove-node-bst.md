@@ -43,6 +43,6 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an array of integers `arr` representing a pre-order binary search tree (BST) serialization with `-1` denoting `null`, and an integer `val` representing the key to delete, remove the node with the given key from the BST while preserving its binary search tree properties.
+A binary search tree is supplied as its pre-order serialization `arr`, with `-1` standing for `null`. Delete the node whose value is `val` and repair the tree so that it is still a valid BST.
 
-Return the pre-order traversal of the updated BST as an array of integers. If the key does not exist in the BST, return the original tree unchanged. If the entire tree becomes empty, return an empty array `[]`.
+Return the pre-order traversal of the updated tree. If `val` is not in the tree, return the tree unchanged; if the deletion empties the tree, return `[]`.

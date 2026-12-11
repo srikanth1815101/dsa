@@ -62,12 +62,12 @@ enableGitInfo = false
 [[menu.footer]]
   name = "Contact"
   url = "/contact/"
-  weight = 2
+  weight = 4
 
 [[menu.footer]]
   name = "Support"
   url = "/support/"
-  weight = 3
+  weight = 2
 
 [[menu.footer]]
   name = "About"
@@ -77,6 +77,7 @@ enableGitInfo = false
 
 # Site parameters
 [params]
+  googleAnalytics = "G-PXZNXG3E2R"
   description = "Master Data Structures and Algorithms with CSRGO DSA - Your comprehensive Java DSA learning platform"
   author = "CSRGO"
   showGuide = true

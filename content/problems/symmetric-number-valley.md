@@ -43,10 +43,10 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an integer `n`, construct a symmetric number valley pattern across `n` rows.
+Print a symmetric "valley" of numbers over `n` rows: two number sequences that start far apart and meet in the middle on the last row.
 
 ### Pattern Rules
-1. In row `i` (from `1` to `n`), the left side contains numbers ascending from `1` up to `i`, separated by tabs (`\t`).
-2. For rows `i < n`, a valley gap of `2 * (n - i)` tab characters separates the left and right sequences. The right side then prints numbers descending from `i` down to `1`, separated by tabs.
-3. For the final row `i = n`, the apex `n` is printed once in the center, followed immediately by numbers descending from `n - 1` down to `1`, separated by tabs.
-4. Each row terminates immediately with a newline character (`\n`) without any trailing tab characters.
+1. In row `i` (from `1` to `n`), the left half counts up from `1` to `i`, with tabs (`\t`) between the numbers.
+2. For rows `i < n`, a gap of `2 * (n - i)` tab characters follows the left half, and then the right half counts down from `i` to `1`, again tab-separated.
+3. In the last row (`i = n`), the peak value `n` is printed only once in the middle, followed directly by the numbers from `n - 1` down to `1`, tab-separated.
+4. End each row with a newline (`\n`), with no trailing tab.

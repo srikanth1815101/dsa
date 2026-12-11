@@ -42,6 +42,6 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given a 2D integer matrix `mat` of dimensions $R \times C$, find and return the **maximum sum of a contiguous rectangular submatrix**.
+Among all non-empty rectangular blocks of the $R \times C$ integer matrix `mat`, find the one whose cells add up to the largest total, and return that **maximum sum**.
 
-The submatrix must be rectangular, non-empty, and bounded by two horizontal rows and two vertical columns.
+A block is any rectangle of cells bounded by two rows and two columns.

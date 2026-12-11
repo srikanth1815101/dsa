@@ -42,4 +42,4 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an array of integers `arr` and a target value `target`, recursively find and return the index of the first occurrence of `target` in `arr`. If the target is not present, return `-1`.
+Using recursion, find the earliest index at which `target` appears in the array `arr`. Return `-1` if it is not there.

@@ -43,6 +43,6 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an array of integers `arr` representing the dimensions of a chain of matrices, where the $i$-th matrix $A_i$ has dimensions `arr[i - 1] x arr[i]` (for $1 \le i < \text{arr.length}$).
+The array `arr` describes a chain of matrices: matrix $A_i$ has size `arr[i - 1] x arr[i]`, for $1 \le i < \text{arr.length}$.
 
-Compute and return the **minimum number of scalar multiplications** needed to multiply the chain of matrices together.
+The product of the chain is the same however the multiplications are grouped, but the amount of work is not. Choose the grouping that needs the **fewest scalar multiplications** and return that number.

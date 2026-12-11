@@ -43,8 +43,8 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given the head of a linked list represented by an array `arr`, reverse the nodes of the list `k` at a time, and return the modified list as an array.
+A linked list is given as the array `arr`. Split it into consecutive groups of `k` nodes and reverse the order of nodes within each full group, then return the result as an array.
 
-`k` is a positive integer and is less than or equal to the length of the linked list. If the number of nodes is not a multiple of `k` then left-out nodes, in the end, should remain as it is.
+`k` is positive and no larger than the list's length. If the final group has fewer than `k` nodes, leave it as it is.
 
-You may not alter the values in the list's nodes, only nodes themselves may be changed. Can you achieve this with $O(1)$ extra memory?
+Move the nodes themselves rather than swapping their values, and try to use only $O(1)$ extra memory.

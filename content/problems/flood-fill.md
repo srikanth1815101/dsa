@@ -42,12 +42,12 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an `n x m` grid `maze` where `0` represents an open cell and `1` represents an obstacle, find and return all possible paths to travel from the top-left cell `(0, 0)` to the bottom-right cell `(n - 1, m - 1)`.
+The `n x m` grid `maze` marks open cells with `0` and blocked cells with `1`. List every route that walks from the top-left cell `(0, 0)` to the bottom-right cell `(n - 1, m - 1)`.
 
-From any cell `(r, c)`, you can move in 4 directions:
+From a cell `(r, c)` there are four possible steps:
 - **Top (`t`)**: `(r - 1, c)`
 - **Left (`l`)**: `(r, c - 1)`
 - **Down (`d`)**: `(r + 1, c)`
 - **Right (`r`)**: `(r, c + 1)`
 
-You cannot step on cells with value `1`, move outside the boundaries, or revisit a cell already on the current path.
+A route may not enter a blocked cell, leave the grid, or visit a cell that is already part of the same route.

@@ -44,8 +44,8 @@ weight: 55
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-You are given `n` balloons, indexed from `0` to `n - 1`. Each balloon is painted with a number on it represented by an array `nums`. You are asked to burst all the balloons.
+A row of `n` balloons is numbered `0` to `n - 1`, and balloon `i` carries the number `nums[i]`. Every balloon must eventually be burst, one at a time.
 
-If you burst the $i^{th}$ balloon, you will get `nums[i - 1] * nums[i] * nums[i + 1]` coins. If `i - 1` or `i + 1` goes out of bounds of the array, then treat it as if there is a balloon with a `1` painted on it.
+Bursting balloon $i$ earns `nums[i - 1] * nums[i] * nums[i + 1]` coins, using its current neighbours, which change as balloons disappear. Where a neighbour would fall outside the row, use the value `1` in its place.
 
-Return the maximum coins you can collect by bursting the balloons wisely.
+Choose the bursting order that earns the most coins and return that maximum.

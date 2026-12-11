@@ -44,6 +44,6 @@ weight: 20
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given the `head` of a linked list and a value `x`, partition it such that all nodes **less than** `x` come before nodes **greater than or equal** to `x`.
+Rearrange the linked list starting at `head` around the value `x`: every node with a value **less than** `x` must come before every node whose value is **greater than or equal to** `x`.
 
-You should **preserve** the original relative order of the nodes in each of the two partitions.
+Within each of the two groups, **keep** the nodes in their original relative order.

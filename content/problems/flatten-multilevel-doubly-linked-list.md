@@ -44,8 +44,8 @@ weight: 21
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-You are given a doubly linked list, where in addition to the next and previous pointers, each node has a child pointer, which may or may not point to a separate doubly linked list. These child lists may also have one or more children of their own, and so on, to produce a multilevel data structure.
+Each node of this doubly linked list has `next` and `prev` pointers, plus a `child` pointer that may lead to a separate doubly linked list. Those child lists can have children of their own, creating several levels.
 
-Flatten the list so that all the nodes appear in a single-level, doubly linked list. The nodes in the child list should appear after the current node and before the next node in the parent list.
+Collapse everything into one single-level doubly linked list. A node's child list must be inserted right after that node and before the node's original `next`.
 
-In the array representation, each node is given as a pair `[val, childIndex]`, where `childIndex` is the index of the child node in the list, or `-1` if there is no child.
+The list is given as an array of pairs `[val, childIndex]`, where `childIndex` is the index of the child node, or `-1` if the node has no child.

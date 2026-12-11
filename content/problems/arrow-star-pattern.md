@@ -44,10 +44,10 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an odd integer `n`, construct a right-pointing arrow star pattern across `n` rows.
+Print an arrow made of stars that points to the right, spread over `n` rows, where `n` is odd.
 
 ### Pattern Rules
-1. The total number of rows `n` is guaranteed to be an odd positive integer. The middle row is `mid = n / 2 + 1`.
-2. The middle row `mid` contains `n` stars (`*`) separated by tabs (`\t`) with zero leading tabs.
-3. For all other rows `i` ($i \ne mid$), each row begins with `mid - 1` leading tabs (`\t`), followed by `k` stars separated by tabs, where `k = (i < mid) ? i : (n - i + 1)`.
-4. Each row terminates immediately with a newline character (`\n`) without trailing tabs.
+1. `n` is always an odd positive integer, and the middle row is `mid = n / 2 + 1`.
+2. Row `mid` is the shaft: `n` stars (`*`) separated by tabs (`\t`), with no leading tabs.
+3. Every other row `i` ($i \ne mid$) starts with `mid - 1` tabs (`\t`) and then prints `k` tab-separated stars, where `k = (i < mid) ? i : (n - i + 1)`.
+4. End each row with a newline (`\n`), with no trailing tabs.

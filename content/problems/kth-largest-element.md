@@ -42,8 +42,8 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an integer array `nums` and an integer `k`, return the $k^{\text{th}}$ largest element in the array.
+Return the $k^{\text{th}}$ largest value in the integer array `nums`.
 
-Note that it is the $k^{\text{th}}$ largest element in sorted order, not the $k^{\text{th}}$ distinct element.
+Count duplicates separately: this is the value that would be in position $k$ if the array were sorted from largest to smallest, not the $k^{\text{th}}$ largest distinct value.
 
-Can you solve it without sorting the entire array?
+Try to solve it without sorting the whole array.

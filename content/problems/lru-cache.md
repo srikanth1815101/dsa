@@ -44,10 +44,8 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Design a data structure that follows the constraints of a Least Recently Used (LRU) cache.
+Build a Least Recently Used (LRU) cache with a positive `capacity` that supports two operations:
+- `"get key"`: return the value stored for `key`, or `-1` if it is absent. A successful lookup makes this key the most recently used.
+- `"put key value"`: store `value` for `key`, updating it if the key already exists, and mark the key as most recently used. If this pushes the number of keys above `capacity`, remove the key that was used longest ago.
 
-The cache is initialized with a positive `capacity` and supports the following operations:
-- `"get key"`: Return the value of the `key` if the key exists, otherwise return `-1`. Accessing a key marks it as most recently used.
-- `"put key value"`: Update the value of the `key` if the `key` exists. Otherwise, add the `key-value` pair to the cache. If the number of keys exceeds the `capacity` from this operation, evict the least recently used key.
-
-Given `capacity` and an array of `operations`, execute each operation and return a list of outputs corresponding to each operation (`null` for put operations, integer value for get operations).
+Given `capacity` and a list of `operations`, run them in order and return one output per operation: `null` for each `put` and the returned integer for each `get`.

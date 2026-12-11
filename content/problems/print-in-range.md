@@ -44,6 +44,6 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an array of integers `arr` representing a pre-order binary search tree (BST) serialization with `-1` denoting `null`, and two integers `low` and `high`, return all node values that fall in the inclusive range `[low, high]` in ascending sorted order.
+A binary search tree is supplied as its pre-order serialization `arr`, with `-1` standing for `null`. Return every node value between `low` and `high`, inclusive, in ascending order.
 
-Return the result as an array of integers. If the tree is empty or no nodes fall within the specified range, return an empty array `[]`.
+Return the values as an array, or `[]` if the tree is empty or no value falls in the range. Use the BST ordering to skip subtrees that cannot contain values in range.

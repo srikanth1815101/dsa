@@ -45,9 +45,7 @@ constraints:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given a directed weighted graph with `vtces` vertices numbered `0` to `vtces - 1`, a list of `edges` where `edges[i] = [u, v, wt]` represents a directed edge from vertex `u` to vertex `v` with weight `wt`, and a source vertex `src`.
-
-Compute the shortest path distance from `src` to all vertices:
-- If a **negative weight cycle** is reachable from `src`, return `[-1]`.
-- For any unreachable vertex, its distance should be `100000000` (`10^8`).
-- Otherwise, return an array of size `vtces` containing the shortest distances from `src` to each vertex.
+A directed weighted graph has `vtces` vertices numbered `0` to `vtces - 1`. Each `edges[i] = [u, v, wt]` is an edge from `u` to `v` of weight `wt`, and weights may be negative. Starting from the vertex `src`, compute shortest-path distances:
+- If a **negative weight cycle** can be reached from `src`, the distances are undefined, so return `[-1]`.
+- Any vertex that `src` cannot reach gets the distance `100000000` (`10^8`).
+- Otherwise, return an array of length `vtces` whose entry `i` is the shortest distance from `src` to vertex `i`.

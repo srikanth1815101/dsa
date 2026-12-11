@@ -42,6 +42,6 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given a stream of integers arriving sequentially as an array `stream`, compute and return the median value after each element is added.
+Integers arrive one at a time, in the order given by the array `stream`. After each new integer arrives, report the median of everything received so far.
 
-If the number of elements processed so far is odd, the median is the middle value. If the number of elements is even, the median is the arithmetic mean of the two middle values.
+With an odd count, the median is the middle value; with an even count, it is the average of the two middle values. Return the medians in arrival order.

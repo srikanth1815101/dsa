@@ -43,8 +43,8 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an array of integers `arr`, sort the array in ascending order using the Counting Sort algorithm.
+Arrange the integers in `arr` in ascending order using Counting Sort.
 
-Counting sort is a non-comparison-based sorting technique that operates in $O(n + k)$ time by counting the occurrences of each distinct key within the array. It computes prefix sums over the frequency array to position each value into a sorted output array while strictly preserving stability.
+Counting Sort does not compare elements. It counts how often each value occurs, turns those counts into running totals (prefix sums) that tell each value where it belongs, and then places the values into the output array, keeping equal values in their original relative order (a stable sort). It runs in $O(n + k)$ time, where `k` is the range of values.
 
 Return the sorted array.

@@ -43,6 +43,6 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an array of integers `arr` representing a pre-order binary tree serialization with `-1` denoting `null`, return the bottom view of the binary tree as an array of integers.
+A binary tree is supplied as its pre-order serialization `arr`, with `-1` standing for `null`. Return its bottom view as an array of integers.
 
-The bottom view of a binary tree is the set of nodes visible when looking at the tree from underneath. If multiple nodes exist at the same horizontal distance (column coordinate), the one positioned at the deepest level (or visited last during level-order traversal) is visible. The output array must be sorted by column coordinate from leftmost to rightmost. If the tree is empty, return an empty array `[]`.
+Give the root horizontal position 0, a left child its parent's position minus one, and a right child its parent's position plus one. The bottom view keeps, for each position, the node you would see looking up from below: the deepest one, or the one visited last in a level-order traversal when there is a tie. List the visible nodes from the leftmost position to the rightmost. An empty tree produces `[]`.

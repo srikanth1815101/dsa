@@ -42,6 +42,6 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given a string `s`, return a list of all **unique permutations** of the string in **lexicographical order**.
+List every **distinct arrangement** of the characters of the string `s`, sorted in **lexicographical order**.
 
-Each character in `s` must be used according to its original frequency in the string.
+Each arrangement uses every character of `s` exactly as many times as it occurs in `s`, so repeated letters do not create duplicate results.

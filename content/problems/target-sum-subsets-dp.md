@@ -43,8 +43,6 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an array of positive integers `arr` and a positive integer `target`, determine whether there exists a subset of the array whose elements sum up exactly to `target`.
+The array `arr` holds positive integers. Decide whether some selection of its elements, each used at most once, adds up to exactly `target`.
 
-You should solve this using Dynamic Programming in $O(n \cdot \text{target})$ time complexity.
-
-Return `true` if such a subset exists, or `false` otherwise.
+Solve it with dynamic programming in $O(n \cdot \text{target})$ time, and return `true` if such a selection exists and `false` otherwise.

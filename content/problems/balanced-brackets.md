@@ -43,11 +43,11 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given a string `s` containing various types of brackets including `'('`, `')'`, `'{'`, `'}'`, `'['`, and `']'` alongside optional characters, determine if the brackets in the expression are balanced.
+The string `s` is an expression that may mix ordinary characters with the brackets `'('`, `')'`, `'{'`, `'}'`, `'['` and `']'`. Check whether its brackets are balanced, ignoring every other character.
 
-An expression is balanced if:
-1. Every open bracket is closed by a matching bracket of the same type.
-2. Open brackets are closed in the correct order of nesting.
-3. Every closing bracket has a preceding corresponding open bracket.
+The brackets are balanced when:
+1. Each opening bracket is eventually closed by a bracket of the same kind.
+2. Brackets close in the reverse order of opening, so nesting is never crossed.
+3. No closing bracket appears without an earlier unmatched opening bracket of its kind.
 
-Return `true` if the brackets are balanced, and `false` otherwise.
+Return `true` for a balanced expression and `false` otherwise.

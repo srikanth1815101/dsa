@@ -43,8 +43,6 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given `n` friends, each person can either remain single or be paired up with exactly one other friend. Each friend can be paired at most once.
+Each of `n` friends either stays single or forms a pair with exactly one other friend, and nobody can be in more than one pair.
 
-Your task is to compute the total number of distinct ways in which `n` friends can remain single or be paired up.
-
-If `n = 0`, return `0`.
+Return the number of different ways the whole group can be split into singles and pairs. For `n = 0`, return `0`.

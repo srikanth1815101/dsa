@@ -44,18 +44,18 @@ weight: 15
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-A message containing letters from `A-Z` can be encoded into numbers using the following mapping:
+Letters `A-Z` are turned into digits with the mapping:
 - `'A' -> "1"`
 - `'B' -> "2"`
 - ...
 - `'Z' -> "26"`
 
-To decode an encoded message, all the digits must be grouped then mapped back into letters using the reverse of the mapping above (there may be multiple ways). For example, `"11106"` can be mapped into:
-- `"AAJF"` with the grouping `(1 1 10 6)`
-- `"KJF"` with the grouping `(11 10 6)`
+Decoding means splitting the digit string into groups and mapping each group back to a letter, and there can be more than one way to do this. For example, `"11106"` can be read as:
+- `"AAJF"` from the split `(1 1 10 6)`
+- `"KJF"` from the split `(11 10 6)`
 
-Note that the grouping `(1 11 06)` is invalid because `"06"` cannot be mapped into `'F'` since `"6"` is different from `"06"`.
+A group such as `"06"` is not allowed, because only `"6"`, without a leading zero, maps to `'F'`.
 
-In addition to the digits `'0'` through `'9'`, the encoded message may contain the `'*'` character, which can represent any digit from `'1'` to `'9'` (`'0'` is excluded).
+The message here may also contain `'*'`, a wildcard that can stand for any digit from `'1'` to `'9'` (never `'0'`).
 
-Given a string `s` consisting of digits and `'*'` characters, return the number of ways to decode it modulo `10^9 + 7`.
+For the string `s` made of digits and `'*'`, return the number of possible decodings modulo `10^9 + 7`.

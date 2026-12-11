@@ -45,12 +45,8 @@ weight: 2
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Suppose an array of length `n` sorted in ascending order is rotated between `1` and `n` times. For example, the array `nums = [0, 1, 2, 4, 5, 6, 7]` might become:
-- `[4, 5, 6, 7, 0, 1, 2]` if it was rotated 4 times.
-- `[0, 1, 2, 4, 5, 6, 7]` if it was rotated 7 times.
+An ascending array of **distinct** values has been rotated: some number of elements were moved from the end to the front, keeping their order. For example, `[0, 1, 2, 4, 5, 6, 7]` rotated 4 times becomes `[4, 5, 6, 7, 0, 1, 2]`, and rotated 7 times returns to `[0, 1, 2, 4, 5, 6, 7]`.
 
-Notice that rotating an array `[a[0], a[1], a[2], ..., a[n-1]]` 1 time results in the array `[a[n-1], a[0], a[1], a[2], ..., a[n-2]]`.
+One rotation turns `[a[0], a[1], a[2], ..., a[n-1]]` into `[a[n-1], a[0], a[1], a[2], ..., a[n-2]]`.
 
-Given the sorted rotated array `nums` of **unique** elements, return the minimum element of this array.
-
-You must write an algorithm that runs in `O(log n)` time.
+Given the rotated array `nums`, return its smallest element. Your algorithm must run in `O(log n)` time.

@@ -42,6 +42,6 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an array of integers `arr`, sort the array in ascending order using the Bubble Sort algorithm.
+Arrange the integers in `arr` in ascending order using Bubble Sort, which repeatedly compares neighbouring elements and swaps any pair that is out of order until a full pass makes no swaps.
 
 Return the sorted array.

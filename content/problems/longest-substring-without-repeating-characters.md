@@ -42,4 +42,4 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given a string `s`, find and return the length of the **longest substring without repeating characters**.
+Return the length of the **longest substring** of `s` (a contiguous block of characters) in which **no character appears more than once**.

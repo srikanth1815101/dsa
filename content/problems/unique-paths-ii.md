@@ -45,10 +45,8 @@ weight: 52
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-You are given an `m x n` integer array `obstacleGrid`. There is a robot initially located at the **top-left corner** (i.e., `grid[0][0]`). The robot tries to move to the **bottom-right corner** (i.e., `grid[m - 1][n - 1]`). The robot can only move either down or right at any point in time.
+A robot starts in the **top-left cell** `grid[0][0]` of the `m x n` grid `obstacleGrid` and wants to reach the **bottom-right cell** `grid[m - 1][n - 1]`. Each move goes either one cell down or one cell right.
 
-An obstacle and space are marked as `1` or `0` respectively in `obstacleGrid`. A path that the robot takes cannot include any square that is an obstacle.
+Cells marked `1` are blocked and cannot be entered; cells marked `0` are free.
 
-Return the number of possible unique paths that the robot can take to reach the bottom-right corner.
-
-The testcases are generated so that the answer will be less than or equal to $2 \times 10^9$.
+Return how many different routes the robot can take to the bottom-right cell. The answer never exceeds $2 \times 10^9$.

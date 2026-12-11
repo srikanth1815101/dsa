@@ -45,8 +45,8 @@ weight: 83
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an integer array `nums` and a sequence of `operations`, each operation is represented by a 3-element array:
-- `[1, index, val]`: Update the element at `nums[index]` to `val`.
-- `[2, left, right]`: Calculate the sum of elements from index `left` to `right` inclusive (`nums[left] + ... + nums[right]`).
+Starting from the integer array `nums`, process a list of `operations`, each written as three numbers:
+- `[1, index, val]`: change `nums[index]` to `val`.
+- `[2, left, right]`: report the sum `nums[left] + ... + nums[right]`, inclusive.
 
-Return an integer array containing the results of all type `2` range sum queries in the order they appear.
+Return an integer array holding the answer of every type `2` operation, in the order they occur.

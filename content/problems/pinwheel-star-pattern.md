@@ -44,15 +44,15 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an odd integer `n`, construct a pinwheel star pattern with 4-fold rotational symmetry across `n` rows.
+Print a star pattern shaped like a pinwheel, `n` rows tall (with `n` odd), that looks the same after a quarter turn.
 
 ### Pattern Rules
-1. The total number of rows `n` is guaranteed to be an odd positive integer. The center coordinate is `mid = n / 2 + 1`.
-2. A central cross of stars spans the entire middle row `mid` and middle column `mid`.
-3. Four rotational arms of stars extend along the boundaries:
-   - **Top-Left**: Row `1` from column `1` to `mid`.
-   - **Top-Right**: Column `n` from row `1` to `mid`.
-   - **Bottom-Left**: Column `1` from row `mid` to `n`.
-   - **Bottom-Right**: Row `n` from column `mid` to `n`.
-4. Columns in each row are separated by a tab character (`\t`).
-5. Each row terminates immediately after its rightmost star with a newline character (`\n`) without trailing tabs.
+1. `n` is always an odd positive integer, and the centre index is `mid = n / 2 + 1`.
+2. A cross of stars fills the whole middle row `mid` and the whole middle column `mid`.
+3. Four arms run along the edges, each attached to one end of the cross:
+   - **Top-Left**: row `1`, from column `1` to `mid`.
+   - **Top-Right**: column `n`, from row `1` to `mid`.
+   - **Bottom-Left**: column `1`, from row `mid` to `n`.
+   - **Bottom-Right**: row `n`, from column `mid` to `n`.
+4. Separate the columns of a row with a tab character (`\t`).
+5. End each row right after its rightmost star with a newline (`\n`), with no trailing tabs.

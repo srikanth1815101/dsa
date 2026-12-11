@@ -41,6 +41,6 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given a non-negative integer `n` representing the number of stairs, find and return all distinct paths to descend from step `n` down to step `0`.
+You stand on step `n` of a staircase and want to get down to step `0`. Each move goes down `1`, `2` or `3` steps.
 
-At any step, a person can take a leap of `1`, `2`, or `3` steps.
+List every distinct sequence of moves that takes you from step `n` to step `0`.

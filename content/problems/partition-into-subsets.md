@@ -43,8 +43,6 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given two integers `n` and `k`, where `n` represents the total number of distinct elements in a set `{1, 2, ..., n}` and `k` represents the number of non-empty subsets to partition them into.
+Count the ways to split the set `{1, 2, ..., n}` of `n` distinct elements into exactly `k` non-empty groups, where the order of the groups does not matter. This count is the Stirling number of the second kind, $S(n, k)$.
 
-Your task is to compute the total number of distinct ways to partition the `n` elements into exactly `k` non-empty subsets (Stirling numbers of the second kind, $S(n, k)$).
-
-If `n = 0`, `k = 0`, or `k > n`, return `0`.
+Return `0` when `n = 0`, `k = 0` or `k > n`.

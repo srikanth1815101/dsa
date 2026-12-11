@@ -41,6 +41,6 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given a non-negative integer `n`, calculate its factorial using recursion.
+Write a recursive function that returns the factorial of the non-negative integer `n`.
 
-The factorial of a non-negative integer `n`, denoted as `n!`, is the product of all positive integers less than or equal to `n`. By definition, `0! = 1`.
+The factorial `n!` is the product of all positive integers from `1` up to `n`, and `0!` is defined as `1`.

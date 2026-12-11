@@ -42,9 +42,9 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an integer `n` representing the size of an `n x n` chessboard and a starting position `(r, c)`, find a knight's tour that visits every square of the board exactly once.
+On an `n x n` chessboard, a knight starts at `(r, c)`. Find a sequence of knight moves that lands on every square exactly once (a knight's tour).
 
-A knight can make 8 standard L-shaped moves:
+From `(r, c)` a knight has these 8 L-shaped moves:
 - `(r - 2, c + 1)`
 - `(r - 1, c + 2)`
 - `(r + 1, c + 2)`
@@ -54,4 +54,4 @@ A knight can make 8 standard L-shaped moves:
 - `(r - 1, c - 2)`
 - `(r - 2, c - 1)`
 
-Return an `n x n` grid where cell `[i][j]` contains the 1-based move number (`1` to `n * n`). If no tour is possible, return an empty 2D array.
+Return an `n x n` grid in which cell `[i][j]` holds the move number (`1` to `n * n`) on which the knight reached that square. If no tour exists, return an empty 2D array.

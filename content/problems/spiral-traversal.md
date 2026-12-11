@@ -43,11 +43,11 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an $m \times n$ matrix `mat`, return an array of all elements traversed in **clockwise spiral order**.
+Read every element of the $m \times n$ matrix `mat` in a **clockwise spiral** and return them as one array.
 
-Starting from the top-left corner, the traversal proceeds:
-1. Left to right along the top remaining row.
-2. Top to bottom down the rightmost remaining column.
-3. Right to left across the bottom remaining row.
-4. Bottom to top up the leftmost remaining column.
-5. Repeat for inner concentric layers until all cells are visited.
+Begin at the top-left corner and repeat:
+1. Go right along the top row that has not been read yet.
+2. Go down the rightmost unread column.
+3. Go left along the bottom unread row.
+4. Go up the leftmost unread column.
+5. Move one layer inward and continue until every cell has been read.

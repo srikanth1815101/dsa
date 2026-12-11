@@ -43,8 +43,8 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an array of integers `arr` representing a singly linked list and an integer `k`, reverse the nodes of the list `k` at a time and return the modified list as an array.
+A singly linked list is given as the array `arr`. Split it into consecutive groups of `k` nodes and reverse the order of nodes within each full group, then return the resulting list as an array.
 
-`k` is a positive integer and is less than or equal to the length of the linked list. If the number of nodes is not a multiple of `k`, then the remaining nodes at the end should stay in their original order.
+`k` is positive and no larger than the list's length. If the final group has fewer than `k` nodes, leave that group in its original order.
 
-You may not alter the values in the list's nodes; only nodes themselves may be changed.
+Rearrange the nodes themselves; do not just swap the values stored in them.

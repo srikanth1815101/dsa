@@ -44,6 +44,6 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an array of integers `arr` representing a pre-order binary search tree (BST) serialization with `-1` denoting `null`, and two values `d1` and `d2` that exist in the tree, find the Lowest Common Ancestor (LCA) node's value.
+A binary search tree is supplied as its pre-order serialization `arr`, with `-1` standing for `null`. The values `d1` and `d2` are both in the tree. Return the value of their Lowest Common Ancestor (LCA).
 
-The lowest common ancestor between two nodes `d1` and `d2` is defined as the lowest node in the tree that has both `d1` and `d2` as descendants (where a node is allowed to be a descendant of itself).
+The LCA is the lowest node whose subtree contains both `d1` and `d2`, where a node counts as being in its own subtree. Use the BST ordering to find it efficiently.

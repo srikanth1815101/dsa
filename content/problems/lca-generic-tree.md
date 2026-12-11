@@ -43,6 +43,6 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an array of integers `arr` representing the Euler tour traversal of a generic tree, and two node values `d1` and `d2`, find and return the Lowest Common Ancestor (LCA) of `d1` and `d2`.
+A generic tree is supplied as the Euler tour array `arr`, together with two node values `d1` and `d2`. Return their Lowest Common Ancestor (LCA).
 
-The Lowest Common Ancestor is the deepest node in the tree that is an ancestor to both `d1` and `d2` (where a node can be an ancestor of itself).
+The LCA is the deepest node that has both `d1` and `d2` in its subtree, where a node counts as being in its own subtree.

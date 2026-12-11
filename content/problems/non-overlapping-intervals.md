@@ -43,6 +43,6 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an array of intervals `intervals` where `intervals[i] = [start_i, end_i]`, return the minimum number of intervals you need to remove to make the rest of the intervals non-overlapping.
+Each `intervals[i] = [start_i, end_i]` is a range. Remove as few ranges as possible so that none of the remaining ones overlap, and return how many you removed.
 
-Note that intervals which touch at a single point (such as `[1, 2]` and `[2, 3]`) are non-overlapping.
+Ranges that only meet at an endpoint, such as `[1, 2]` and `[2, 3]`, do not count as overlapping.

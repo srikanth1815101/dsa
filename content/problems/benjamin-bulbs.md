@@ -43,10 +43,10 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-You are given `n` bulbs which are initially all OFF. There are `n` persons who perform the following actions:
-- Person 1 toggles every 1st bulb (1, 2, 3...).
-- Person 2 toggles every 2nd bulb (2, 4, 6...).
-- Person 3 toggles every 3rd bulb (3, 6, 9...).
-... and so on up to Person `n`.
+A row of `n` bulbs starts with every bulb OFF, and `n` people walk past it in turn:
+- Person 1 flips every bulb (1, 2, 3...).
+- Person 2 flips every 2nd bulb (2, 4, 6...).
+- Person 3 flips every 3rd bulb (3, 6, 9...).
+... and so on until person `n` has flipped every `n`-th bulb.
 
-Your task is to find which bulbs remain ON after all `n` persons have performed their actions.
+Determine which bulbs are ON once all `n` people have passed.

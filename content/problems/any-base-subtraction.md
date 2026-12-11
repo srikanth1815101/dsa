@@ -43,4 +43,4 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given two numbers `n1` and `n2` represented in base `b` ($2 \le b \le 10$) where `n1 >= n2`, subtract `n2` from `n1` and return the resulting difference in the same base `b`.
+Two numbers `n1` and `n2` are written in base `b`, where $2 \le b \le 10$, and `n1 >= n2`. Compute `n1 - n2` using base-`b` arithmetic, borrowing where needed, and return the difference written in base `b`.

@@ -43,8 +43,8 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an array of integers `arr`, sort the array in ascending order using the Merge Sort algorithm.
+Arrange the integers in `arr` in ascending order using Merge Sort.
 
-Merge Sort is an archetypal divide-and-conquer algorithm. It recursively splits the input array into two halves, recursively sorts each half, and then merges the two sorted subarrays into a single consolidated, sorted array.
+Merge Sort is the classic divide-and-conquer sort: it splits the array in half, sorts each half recursively, and then merges the two sorted halves into one sorted array by repeatedly taking the smaller front element.
 
 Return the sorted array.

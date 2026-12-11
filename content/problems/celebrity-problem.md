@@ -43,8 +43,8 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-In a party of `n` people numbered from `0` to `n - 1`, a celebrity is defined as someone who is known by all other `n - 1` people, but does not know anyone in return.
+At a party, `n` guests are numbered `0` to `n - 1`. A guest is the celebrity when all `n - 1` other guests know them, while they know nobody else.
 
-You are given an `n x n` binary matrix `mat` where `mat[i][j] == 1` indicates that person `i` knows person `j`, and `mat[i][j] == 0` indicates that person `i` does not know person `j`.
+The `n x n` binary matrix `mat` describes who knows whom: `mat[i][j] == 1` means guest `i` knows guest `j`, and `mat[i][j] == 0` means they do not.
 
-Determine the index of the celebrity if one exists, or return `-1` if there is no celebrity at the party.
+Return the celebrity's number, or `-1` if nobody at the party qualifies.

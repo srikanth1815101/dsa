@@ -43,11 +43,11 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given a 2D grid `grid` of size `m x n` representing a goldmine where each cell contains a non-negative amount of gold, a miner starts at any cell in the first column (`j = 0`) and moves toward the last column (`j = n - 1`).
+The `m x n` grid `grid` is a gold mine, and each cell holds a non-negative amount of gold. A miner may begin in any cell of the first column (`j = 0`) and must travel to the last column (`j = n - 1`).
 
-From cell `(i, j)`, the miner can only move to:
-1. `(i - 1, j + 1)`: diagonally up-right
-2. `(i, j + 1)`: directly right
-3. `(i + 1, j + 1)`: diagonally down-right
+From cell `(i, j)` the miner can step only to:
+1. `(i - 1, j + 1)`: up and to the right
+2. `(i, j + 1)`: straight to the right
+3. `(i + 1, j + 1)`: down and to the right
 
-Return the maximum amount of gold the miner can collect upon reaching the last column.
+Return the largest amount of gold the miner can collect on the way to the last column.

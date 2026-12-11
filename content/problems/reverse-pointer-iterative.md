@@ -43,8 +43,8 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Implement the `reversePointerIterative` operation for a singly linked list.
+Build the `reversePointerIterative` operation of a singly linked list.
 
-Given an array of integers `arr` representing the initial nodes of a linked list in order, reverse the linked list by iteratively redirecting each node's `next` pointer in place in $O(n)$ time using three pointer references (`prev`, `curr`, and `next`).
+The list holds the values of `arr` from head to tail. Reverse it in place by turning every node's `next` pointer around, walking the list once in $O(n)$ time with three references: `prev`, `curr` and `next`.
 
-Return an array representing the sequence of elements in the linked list starting from the new head.
+Return the values starting from the new head as an array.

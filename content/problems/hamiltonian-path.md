@@ -44,11 +44,11 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an undirected graph with `vtces` vertices (labeled from `0` to `vtces - 1`) and a 2D integer array `edges` where each edge is represented as `[u, v, wt]`.
+An undirected graph has `vtces` vertices labelled `0` to `vtces - 1`, with its edges listed in the 2D array `edges` as `[u, v, wt]`.
 
-Given a starting vertex `src`, find and return all **Hamiltonian Paths** and **Hamiltonian Cycles** starting from `src`.
+Starting at vertex `src`, find every **Hamiltonian Path** and **Hamiltonian Cycle**:
 
-- A **Hamiltonian Path** visits every vertex in the graph exactly once. Append `.` to the path representation (e.g., `0123.`).
-- A **Hamiltonian Cycle** is a Hamiltonian Path where the last vertex also shares an edge back to the starting vertex `src`. Append `*` to the path representation (e.g., `0123*`).
+- A **Hamiltonian Path** visits each vertex exactly once. Write it as its vertices followed by `.` (for example, `0123.`).
+- A **Hamiltonian Cycle** is a Hamiltonian Path whose final vertex also has an edge back to `src`. Write it with `*` at the end instead (for example, `0123*`).
 
-Return all valid paths sorted in ascending lexicographical order.
+Return all of them sorted in ascending lexicographical order.

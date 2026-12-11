@@ -43,8 +43,6 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an array of integers `arr` representing the Euler tour traversal of a generic tree, linearize the generic tree in place such that every node has at most one child (transforming the tree into a single vertical chain).
+A generic tree is supplied as the Euler tour array `arr`. Rearrange it in place so that every node has at most one child, turning the tree into a single downward chain.
 
-The linearized chain must preserve pre-order traversal order: for any node, all nodes in its first child's subtree must precede all nodes in its second child's subtree, and so on.
-
-Return the sequence of node values in the linearized chain as an array. If the tree is empty, return an empty array.
+The chain must follow pre-order: a node's first child's entire subtree comes before its second child's subtree, and so on. Return the chain's values from top to bottom, or an empty array if the tree is empty.

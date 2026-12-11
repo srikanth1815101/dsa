@@ -42,9 +42,9 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given a string `s` containing just the characters `'('`, `')'`, `'{'`, `'}'`, `'['` and `']'`, determine if the input string is valid.
+The string `s` consists only of the bracket characters `'('`, `')'`, `'{'`, `'}'`, `'['` and `']'`. Decide whether it is a valid bracket sequence.
 
-An input string is valid if:
-1. Open brackets must be closed by the same type of brackets.
-2. Open brackets must be closed in the correct order.
-3. Every close bracket has a corresponding open bracket of the same type.
+It is valid when:
+1. Every opening bracket is closed by a bracket of the same kind.
+2. Brackets are closed in the reverse order of opening, so the innermost open bracket closes first.
+3. No closing bracket appears without a matching unclosed opening bracket before it.

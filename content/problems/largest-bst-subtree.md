@@ -43,6 +43,6 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an array of integers `arr` representing a pre-order binary tree serialization with `-1` denoting `null`, find the size (number of nodes) of the largest subtree that is a valid Binary Search Tree (BST).
+A binary tree is supplied as its pre-order serialization `arr`, with `-1` standing for `null`. Find the largest subtree that is a valid Binary Search Tree and return how many nodes it has.
 
-A subtree of a binary tree refers to any node along with all of its descendants. A valid BST requires that for every node, all values in its left subtree are strictly less than the node's value, and all values in its right subtree are strictly greater than the node's value. If the tree is empty, return `0`.
+A subtree means a node together with all of its descendants. It is a valid BST when, at every node in it, all values in the left subtree are strictly smaller and all values in the right subtree are strictly larger than the node's value. Return `0` for an empty tree.

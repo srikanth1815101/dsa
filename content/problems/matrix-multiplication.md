@@ -43,9 +43,9 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given two 2D integer matrices `mat1` of dimensions $r_1 \times c_1$ and `mat2` of dimensions $r_2 \times c_2$, return their matrix product.
+Multiply the matrices `mat1`, of size $r_1 \times c_1$, and `mat2`, of size $r_2 \times c_2$, and return the product.
 
-Matrix multiplication is defined if and only if the number of columns in `mat1` equals the number of rows in `mat2` ($c_1 == r_2$). The resulting product matrix $C$ has dimensions $r_1 \times c_2$, where each cell is calculated as:
+The product exists only when `mat1` has as many columns as `mat2` has rows ($c_1 == r_2$). It is then an $r_1 \times c_2$ matrix $C$ whose cells are:
 $$C[i][j] = \sum_{k=0}^{c_1-1} \text{mat1}[i][k] \times \text{mat2}[k][j]$$
 
-If the matrices cannot be multiplied ($c_1 \ne r_2$), return an empty 2D array `new int[0][0]`.
+When the sizes do not match ($c_1 \ne r_2$), return an empty 2D array, `new int[0][0]`.

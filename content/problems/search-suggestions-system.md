@@ -45,8 +45,8 @@ weight: 93
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-You are given an array of strings `products` and a string `searchWord`.
+You have a catalogue `products` of product names and a word `searchWord` that a user types one character at a time.
 
-Design a system that suggests at most three product names from `products` after each character of `searchWord` is typed. Suggested products should have common prefix with `searchWord`. If there are more than three products with a common prefix, return the three lexicographically minimums products.
+After each character is typed, suggest up to three products whose names begin with the letters typed so far. If more than three match, suggest the three that come first alphabetically.
 
-Return a list of lists of the suggested products after each character of `searchWord` is typed.
+Return a list with one list of suggestions per typed character.

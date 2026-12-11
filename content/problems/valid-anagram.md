@@ -42,6 +42,6 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given two strings `s` and `t`, return `true` if `t` is an **anagram** of `s`, and `false` otherwise.
+Return `true` if the string `t` is an **anagram** of the string `s`, and `false` otherwise.
 
-An **anagram** is a word or phrase formed by rearranging the letters of a different word or phrase, using all the original letters exactly once.
+Two strings are anagrams when one can be formed by rearranging all the letters of the other, using each letter exactly as many times as it appears.

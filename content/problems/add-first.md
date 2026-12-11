@@ -43,8 +43,8 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Implement the `addFirst` operation for a singly linked list.
+Build the `addFirst` operation of a singly linked list.
 
-Given an array of integers `arr` representing the initial nodes of a linked list in order and an integer `val`, insert a new node containing `val` at the beginning (head) of the linked list.
+The list initially holds the values of `arr` from head to tail. Place a new node containing `val` in front of the current head so that it becomes the new first node.
 
-Return an array representing the sequence of elements in the linked list after inserting `val` at the front.
+Return the list's values from head to tail as an array once the insertion is done.

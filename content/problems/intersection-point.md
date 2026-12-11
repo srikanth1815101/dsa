@@ -44,8 +44,8 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given the heads of two singly linked lists `l1` and `l2`, return the value of the node at which the two lists intersect. If the two linked lists have no intersection at all, return `-1`.
+Two singly linked lists, `l1` and `l2`, may merge at some node and share all nodes from there to the end. Return the value of the first shared node, or `-1` if the lists never meet.
 
-The inputs are represented by arrays `l1` and `l2`, along with `skip1` and `skip2` denoting the number of nodes to skip before the shared intersection segment begins.
+The input gives the lists as arrays `l1` and `l2`, along with `skip1` and `skip2`: how many nodes of each list come before the shared section begins.
 
-Your solution must achieve $O(n + m)$ time complexity and $O(1)$ auxiliary space complexity.
+Solve it in $O(n + m)$ time using only $O(1)$ extra space.

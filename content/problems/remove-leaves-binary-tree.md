@@ -43,6 +43,6 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an array of integers `arr` representing a pre-order binary tree serialization with `-1` denoting `null`, remove all leaf nodes (nodes with neither left nor right children) from the binary tree.
+A binary tree is supplied as its pre-order serialization `arr`, with `-1` standing for `null`. Delete every leaf, meaning every node that has no children.
 
-Return the pre-order traversal of the modified tree as an array of integers. If the root node itself is a leaf and gets removed, return an empty array `[]`.
+Return the pre-order traversal of what remains. If the root is itself a leaf, nothing is left, so return `[]`.

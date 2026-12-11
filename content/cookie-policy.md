@@ -1,9 +1,10 @@
 ---
 title: "Cookie Policy"
+description: "Cookie Policy for CSRGO DSA: which cookies and local storage the site uses, how Google AdSense advertising cookies work, and how to manage your choices."
 date: 2026-03-06
 layout: "legal"
 ---
-Last Updated: March 2026
+Last Updated: December 11, 2026
 
 This Cookie Policy explains how CSRGO DSA uses cookies and similar technologies.
 
@@ -25,9 +26,9 @@ This data remains on your device.
 
 ## 3. Third-Party Cookies
 
-If third-party services such as analytics tools or advertising networks are used, those services may place cookies on your device.
+Third-party services we use, Google Analytics and Google AdSense, place cookies on your device.
 
-For example, Google AdSense may use cookies to display relevant advertisements.
+Google AdSense uses cookies to display and measure advertisements, including ads based on your visits to this and other websites. You can opt out of personalised advertising at [Google Ads Settings](https://adssettings.google.com).
 
 ## 4. Managing Cookies
 

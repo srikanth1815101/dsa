@@ -43,6 +43,4 @@ weight: 71
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an integer `n`, return `true` if it is a power of two. Otherwise, return `false`.
-
-An integer `n` is a power of two if there exists an integer `x` such that `n == 2^x`.
+Return `true` if the integer `n` equals `2^x` for some integer `x`, and `false` otherwise.

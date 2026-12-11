@@ -43,9 +43,6 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an array of integers `arr` representing the Euler tour traversal of a generic tree, compute the size, sum of values, maximum node value, and height (in terms of edges) of the tree in a single traversal.
+A generic tree is supplied as the Euler tour array `arr`. In one traversal, work out four facts about it: how many nodes it has, the sum of their values, the largest value, and its height in edges.
 
-Return the results as an array of 4 integers:
-`[size, sum, max, height]`
-
-If the tree is empty, return `[0, 0, 0, -1]`.
+Return them as the four-element array `[size, sum, max, height]`, or `[0, 0, 0, -1]` for an empty tree.

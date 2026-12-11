@@ -43,6 +43,6 @@ constraints:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an undirected weighted connected graph with `vtces` vertices numbered `0` to `vtces - 1` and a list of `edges` where `edges[i] = [u, v, wt]` represents an undirected edge between vertex `u` and vertex `v` with weight `wt`.
+A connected, weighted, undirected graph has `vtces` vertices numbered `0` to `vtces - 1`. Each `edges[i] = [u, v, wt]` joins `u` and `v` with weight `wt`.
 
-Find the sum of the weights of the edges in a **Minimum Spanning Tree (MST)** of the graph using **Kruskal's Algorithm**.
+Use **Kruskal's Algorithm** to build a **Minimum Spanning Tree (MST)**, a set of edges that connects every vertex with the smallest possible total weight, and return that total weight.

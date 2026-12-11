@@ -43,6 +43,6 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an array of integers `arr` representing a pre-order binary tree serialization with `-1` denoting `null`, compute the level-order traversal of the binary tree.
+A binary tree is supplied as its pre-order serialization `arr`, with `-1` standing for `null`.
 
-Return the sequence of node values in level-order (breadth-first search) as an array. If the tree is empty, return an empty array.
+Return its node values in level order (breadth-first): the root, then every node on the next level from left to right, and so on. Return an empty array for an empty tree.

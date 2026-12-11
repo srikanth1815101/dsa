@@ -43,8 +43,8 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Implement the `removeAtIndex` operation for a singly linked list.
+Build the `removeAtIndex` operation of a singly linked list.
 
-Given an array of integers `arr` representing the initial nodes of a linked list and a 0-based integer index `idx`, remove the node at index `idx` from the linked list.
+The list holds the values of `arr` from head to tail. Delete the node at 0-based position `idx`.
 
-Return an array representing the sequence of remaining elements in the linked list after the deletion.
+Return the values that remain, from head to tail, as an array.

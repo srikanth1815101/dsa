@@ -43,8 +43,6 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Implement the `getValue` operation for a singly linked list.
+Build the `getValue` operation of a singly linked list.
 
-Given an array of integers `arr` representing the initial nodes of a linked list and a 0-based integer index `idx`, retrieve and return the integer value stored at index `idx` in the linked list.
-
-If the index is out of bounds, return `-1`.
+The list holds the values of `arr` from head to tail. Return the value stored at the 0-based position `idx`, or `-1` when `idx` is outside the list.

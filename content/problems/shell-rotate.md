@@ -43,18 +43,16 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given a 2D integer matrix `mat` of dimensions $n \times m$, a 1-indexed shell number `s`, and an integer `r` representing rotation steps.
+The integer matrix `mat` has $n$ rows and $m$ columns. You also receive a shell number `s` (counting from `1` at the outermost ring) and a rotation amount `r`.
 
-A **shell** $s$ is a concentric rectangular ring within the matrix defined by:
+**Shell** $s$ is the rectangular ring bounded by:
 - `minRow = s - 1`, `minCol = s - 1`
 - `maxRow = n - s`, `maxCol = m - s`
 
-Traversing shell $s$ in perimeter order:
-1. **Left wall**: top to bottom, from `(minRow, minCol)` to `(maxRow, minCol)`
-2. **Bottom wall**: left to right, from `(maxRow, minCol + 1)` to `(maxRow, maxCol)`
-3. **Right wall**: bottom to top, from `(maxRow - 1, maxCol)` to `(minRow, maxCol)`
-4. **Top wall**: right to left, from `(minRow, maxCol - 1)` to `(minRow, minCol + 1)`
+Read the ring's cells in this order:
+1. **Left side**, downward, from `(minRow, minCol)` to `(maxRow, minCol)`
+2. **Bottom side**, rightward, from `(maxRow, minCol + 1)` to `(maxRow, maxCol)`
+3. **Right side**, upward, from `(maxRow - 1, maxCol)` to `(minRow, maxCol)`
+4. **Top side**, leftward, from `(minRow, maxCol - 1)` to `(minRow, minCol + 1)`
 
-Rotate the elements of shell `s` by `r` positions along this perimeter path (positive `r` shifts elements forward/to the right by `r` steps), and write the rotated elements back into `mat`.
-
-Return the modified matrix `mat`.
+Shift the ring's values `r` positions along that path (a positive `r` moves each value `r` steps forward), write them back into `mat`, and return the matrix.

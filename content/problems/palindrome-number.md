@@ -43,4 +43,4 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an integer `n`, return `true` if `n` is a palindrome, and `false` otherwise. An integer is a palindrome when it reads the same forward and backward.
+Return `true` if the integer `n` reads the same from left to right as from right to left, and `false` otherwise. A negative number cannot be a palindrome, since the minus sign appears only at the front.

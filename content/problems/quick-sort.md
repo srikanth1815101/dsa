@@ -43,8 +43,8 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an array of integers `arr`, sort the array in ascending order using the Quick Sort algorithm.
+Arrange the integers in `arr` in ascending order using Quick Sort.
 
-Quick Sort is an efficient, comparison-based divide-and-conquer algorithm. It selects an element as a pivot, partitions the surrounding array such that elements smaller than the pivot move to the left and larger elements move to the right, and then recursively sorts the resulting sub-segments.
+Quick Sort is a divide-and-conquer comparison sort. It picks a pivot, rearranges the array so that smaller values sit to the pivot's left and larger values to its right, and then sorts the two sides recursively.
 
 Return the sorted array.

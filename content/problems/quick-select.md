@@ -43,8 +43,8 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an array of integers `arr` and an integer `k`, find and return the $k^{\text{th}}$ smallest element in the array using the Quick Select algorithm.
+Find the $k^{\text{th}}$ smallest value in the integer array `arr` using Quick Select.
 
-Quick Select is a selection algorithm related to Quick Sort. Instead of recursing into both partitioned halves, it inspects the pivot index and recurses exclusively into the single partition guaranteed to contain the $k^{\text{th}}$ smallest element, achieving an expected linear $O(n)$ time complexity.
+Quick Select borrows the partitioning step of Quick Sort. After partitioning around a pivot, it checks where the pivot landed and continues into only the one side that must contain the $k^{\text{th}}$ smallest value, ignoring the other side. On average this takes linear $O(n)$ time.
 
-Return the $k^{\text{th}}$ smallest element.
+Return the $k^{\text{th}}$ smallest value.

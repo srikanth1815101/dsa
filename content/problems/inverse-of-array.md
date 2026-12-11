@@ -43,4 +43,4 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an array of integers `arr` of size `n` containing a valid permutation of numbers from `0` to `n - 1`, compute and return the **inverse** of the array. The inverse of an array is defined such that if value `v` is present at index `i` in `arr`, then in the inverted array `inv`, value `i` is stored at index `v` (`inv[v] = i`).
+The array `arr` of size `n` is a permutation of the numbers `0` to `n - 1`. Return its **inverse** `inv`, in which positions and values swap roles: whenever `arr[i] = v`, set `inv[v] = i`.

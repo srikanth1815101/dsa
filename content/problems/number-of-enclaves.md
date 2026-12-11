@@ -44,8 +44,8 @@ weight: 103
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-You are given an `m x n` binary matrix `grid`, where `0` represents a sea cell and `1` represents a land cell.
+In the `m x n` binary matrix `grid`, `0` is sea and `1` is land.
 
-A **move** consists of walking from one land cell to another adjacent (**4-directionally**) land cell or walking off the boundary of the grid.
+You can walk from a land cell to a neighbouring land cell (up, down, left or right), and you can step off the grid from any land cell on its border.
 
-Return *the number of land cells in `grid` for which we cannot walk off the boundary of the grid in any number of moves*.
+Return *how many land cells are trapped: cells from which no sequence of moves ever lets you leave the grid*.

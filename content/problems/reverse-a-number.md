@@ -43,4 +43,4 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given a non-negative integer `n`, your task is to reverse its digits and return the resulting number. For example, if the input is `1234`, the output should be `4321`. If the input is `500`, the output should be `5`.
+Write the digits of the non-negative integer `n` in reverse order and return the resulting number. For example, `1234` becomes `4321`, and `500` becomes `5` because the leading zeros disappear.

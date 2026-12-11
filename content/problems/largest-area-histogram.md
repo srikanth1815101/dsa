@@ -43,6 +43,4 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an array of integers `heights` representing the heights of adjacent histogram bars where the width of each bar is `1`, find the area of the largest rectangle that can be formed within the histogram.
-
-Return the maximum rectangular area possible.
+The array `heights` describes a histogram of side-by-side bars, each `1` unit wide. Find the rectangle with the largest area that fits completely inside the histogram, and return that area.

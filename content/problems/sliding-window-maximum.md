@@ -43,6 +43,6 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an array of integers `nums` and a sliding window of size `k` that moves from the leftmost element to the rightmost element one step at a time, find the maximum value in each sliding window.
+A window of width `k` slides over the integer array `nums`, starting at the left end and moving one position to the right at a time.
 
-Return an array containing the maximum value for each contiguous sliding window of size `k`.
+Return an array holding the largest value inside the window at each position.

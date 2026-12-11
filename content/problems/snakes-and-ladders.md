@@ -45,16 +45,16 @@ weight: 44
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-You are given an `n x n` integer matrix `board` where the cells are labeled from `1` to `n^2` in a Boustrophedon style starting from the bottom left of the board (i.e. `board[n - 1][0]`) and alternating direction each row:
-- The bottom row is numbered from left to right.
-- The next row up is numbered from right to left.
-- This pattern alternates all the way to the top row.
+The `n x n` board `board` has its squares numbered `1` to `n^2` in a snaking (boustrophedon) order, starting at the bottom-left cell `board[n - 1][0]`:
+- The bottom row is numbered left to right.
+- The row above it is numbered right to left.
+- The direction keeps alternating up to the top row.
 
-You start on square `1` of the board. In each move, from square `curr`, do the following:
-- Choose a destination square `next` with a label in the range `[curr + 1, min(curr + 6, n^2)]`.
-- If `next` has a snake or ladder, you must move to the destination of that snake or ladder. Otherwise, you move to `next`.
+You start on square `1`. Each turn, from square `curr`:
+- Pick a target square `next` numbered between `curr + 1` and `min(curr + 6, n^2)`, as if rolling a die.
+- If `next` holds a snake or ladder, you must move to where it leads; otherwise you stay on `next`.
 - The game ends when you reach square `n^2`.
 
-A square has a snake or ladder if `board[r][c] != -1`. The destination is `board[r][c]`. You only take a snake or ladder at most once per dice roll.
+A square holds a snake or ladder when `board[r][c] != -1`, and `board[r][c]` is where it leads. You follow at most one snake or ladder per roll, even if you land on another.
 
-Return the least number of dice rolls required to reach square `n^2`, or `-1` if it is not possible.
+Return the fewest rolls needed to reach square `n^2`, or `-1` if it cannot be reached.

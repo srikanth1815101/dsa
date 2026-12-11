@@ -44,4 +44,4 @@ weight: 79
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an array of integers `nums` and an integer `k`, return the *number of contiguous subarrays where the product of all the elements in the subarray is strictly less than* `k`.
+Count the contiguous blocks of the integer array `nums` whose elements multiply to a product *strictly below* `k`, and return *that count*.

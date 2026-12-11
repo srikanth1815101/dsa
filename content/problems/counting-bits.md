@@ -43,4 +43,4 @@ weight: 70
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an integer `n`, return an array `ans` of length `n + 1` such that for each `i` (`0 <= i <= n`), `ans[i]` is the **number of 1's** in the binary representation of `i`.
+For every integer `i` from `0` to `n`, count the **1 bits** in the binary form of `i`. Return the results as an array `ans` of length `n + 1`, where `ans[i]` is the count for `i`.

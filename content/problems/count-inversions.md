@@ -44,8 +44,6 @@ weight: 7
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an array of integers `arr`, find the **inversion count** of the array.
+Compute the **inversion count** of the integer array `arr`.
 
-**Inversion Count**: For an array, inversion count indicates how far (or close) the array is from being sorted. If the array is already sorted, then the inversion count is `0`. If an array is sorted in the reverse order, the inversion count is maximum.
-
-Formally, two elements `arr[i]` and `arr[j]` form an inversion if `arr[i] > arr[j]` and `i < j`.
+A pair of positions `i < j` is an inversion when `arr[i] > arr[j]`, meaning the two values appear in the wrong order. The inversion count measures how far the array is from sorted: a sorted array has `0` inversions, and an array sorted in reverse has the largest possible number.

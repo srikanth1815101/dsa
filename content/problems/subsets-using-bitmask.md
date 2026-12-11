@@ -44,6 +44,6 @@ weight: 73
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an integer array `nums` of **unique** elements, return *all possible subsets (the power set)*.
+Every element of the integer array `nums` is **distinct**. Return *every possible subset (the power set)*.
 
-The solution set **must not** contain duplicate subsets. Return the solution in any order. In bitmask generation, subsets correspond to integers from `0` to `2^n - 1`.
+No subset may appear twice, and any order is accepted. Generate them with bitmasks: each integer from `0` to `2^n - 1` describes one subset, where bit `i` says whether `nums[i]` is included.

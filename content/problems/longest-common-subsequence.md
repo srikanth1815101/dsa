@@ -43,8 +43,6 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given two strings `text1` and `text2`, return the length of their **longest common subsequence**. If there is no common subsequence, return `0`.
+For the strings `text1` and `text2`, return the length of their **longest common subsequence**, or `0` if they share no characters at all.
 
-A **subsequence** of a string is a new string generated from the original string with some characters (can be none) deleted without changing the relative order of the remaining characters.
-
-For example, `"ace"` is a subsequence of `"abcde"`. A **common subsequence** of two strings is a subsequence that is common to both strings.
+A **subsequence** is what is left after deleting any characters (possibly none) from a string without changing the order of the rest; `"ace"`, for example, is a subsequence of `"abcde"`. A **common subsequence** is one that can be obtained from both strings.

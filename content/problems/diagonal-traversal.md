@@ -44,8 +44,8 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an $m \times n$ matrix `mat`, return an array of all the elements of the matrix traversed in **diagonal zigzag order**.
+Read every element of the $m \times n$ matrix `mat` diagonal by diagonal, changing direction each time, and return them as one array (**diagonal zigzag order**).
 
-In diagonal traversal, diagonals run from bottom-left to top-right and vice versa:
-- Diagonals with **even index sum** ($r + c = 0, 2, 4, \dots$) are traversed **upwards** (bottom-left to top-right).
-- Diagonals with **odd index sum** ($r + c = 1, 3, 5, \dots$) are traversed **downwards** (top-right to bottom-left).
+A diagonal is the set of cells with the same index sum $r + c$:
+- For an **even** sum ($r + c = 0, 2, 4, \dots$), read the diagonal **upwards**, from bottom-left to top-right.
+- For an **odd** sum ($r + c = 1, 3, 5, \dots$), read it **downwards**, from top-right to bottom-left.

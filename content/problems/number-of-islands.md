@@ -43,6 +43,6 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an `m x n` 2D binary grid `grid` which represents a map of `1`s (land) and `0`s (water), return the total **number of islands**.
+The `m x n` grid `grid` is a map in which `1` marks land and `0` marks water.
 
-An **island** is surrounded by water and is formed by connecting adjacent lands horizontally or vertically (4 directions). You may assume all four edges of the grid are completely surrounded by water.
+Land cells that touch horizontally or vertically (not diagonally) belong to the same island, and everything beyond the edges of the map is water. Count the separate islands and return that **number**.

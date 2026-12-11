@@ -43,6 +43,6 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an array of integers `arr` representing a pre-order binary tree serialization with `-1` denoting `null`, return the top view of the binary tree as an array of integers.
+A binary tree is supplied as its pre-order serialization `arr`, with `-1` standing for `null`. Return its top view as an array of integers.
 
-The top view of a binary tree is the set of nodes visible when the tree is viewed from above. A node `X` is visible in the top view if it is the topmost node at its horizontal distance (column coordinate). The columns must be sorted from leftmost to rightmost. If the tree is empty, return an empty array `[]`.
+Give the root horizontal position 0, a left child its parent's position minus one, and a right child its parent's position plus one. Looking down from above, at each position you see only the highest node there. List those nodes from the leftmost position to the rightmost, or return `[]` for an empty tree.

@@ -43,8 +43,8 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an encoded string `s`, return its decoded string.
+The string `s` has been compressed with the rule `k[encoded_string]`, which stands for `encoded_string` written out exactly `k` times. These groups can be nested inside each other.
 
-The encoding rule is: `k[encoded_string]`, where the `encoded_string` inside the square brackets is repeated exactly `k` times. You may assume that the input string is always valid without stray brackets or malformed numbers. Furthermore, digits are only for repeating numbers `k` and not within the content itself.
+The input is always well formed: brackets are balanced, and digits only ever appear as repeat counts, never as part of the text itself.
 
-Return the fully expanded decoded string.
+Expand every group and return the fully decoded string.

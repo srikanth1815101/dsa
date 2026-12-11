@@ -43,8 +43,8 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given a string `exp` representing an infix mathematical expression consisting of single-character operands (lowercase letters), operators `+`, `-`, `*`, `/`, parentheses `(`, `)`, and optional spaces, convert the expression into both postfix and prefix notations.
+The string `exp` is an infix expression built from single lowercase-letter operands, the operators `+`, `-`, `*` and `/`, parentheses `(` and `)`, and optional spaces. Rewrite it in postfix and in prefix notation.
 
-Return a `String[]` of length 2 containing:
-- At index `0`: the postfix expression.
-- At index `1`: the prefix expression.
+Return a `String[]` of length 2:
+- Index `0` holds the postfix form.
+- Index `1` holds the prefix form.

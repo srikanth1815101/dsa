@@ -42,8 +42,8 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given the source row `sr`, source column `sc`, destination row `dr`, and destination column `dc` of a grid, find and return all possible paths to travel from `(sr, sc)` to `(dr, dc)`.
+On a grid you start at row `sr`, column `sc` and must reach row `dr`, column `dc`. List every route you can take.
 
-From any cell `(r, c)`, you can only move:
-1. **Horizontal (`h`)**: to `(r, c + 1)`
-2. **Vertical (`v`)**: to `(r + 1, c)`
+Only two moves are allowed from `(r, c)`:
+1. **Horizontal (`h`)**: one cell right, to `(r, c + 1)`
+2. **Vertical (`v`)**: one cell down, to `(r + 1, c)`

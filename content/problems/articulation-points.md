@@ -43,8 +43,8 @@ constraints:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an undirected connected graph with `vtces` vertices numbered `0` to `vtces - 1` and an array `edges` where `edges[i] = [u, v]` represents an undirected edge between `u` and `v`.
+A connected undirected graph has `vtces` vertices numbered `0` to `vtces - 1`; each `edges[i] = [u, v]` joins `u` and `v`.
 
-Find all **articulation points** (or cut vertices) in the graph. An articulation point is a vertex whose removal (along with all its incident edges) increases the number of connected components.
+A vertex is an **articulation point** (cut vertex) when deleting it, together with its edges, splits the graph into more connected components than before.
 
-Return a list of all articulation points sorted in ascending numerical order. If the graph contains no articulation points, return an empty list `[]`.
+Return every articulation point in ascending numerical order, or an empty list `[]` if the graph has none.

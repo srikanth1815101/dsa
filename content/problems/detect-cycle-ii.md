@@ -43,8 +43,8 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an array of integers `arr` representing a singly linked list and an integer `pos` representing the index of the node where the tail links back, find and return the value of the node where the cycle begins.
+A singly linked list is given as the array `arr`, together with `pos`, the index of the node that the tail's `next` pointer links back to.
 
-If there is no cycle in the linked list (`pos = -1`), return `-1`.
+If the list contains a cycle, return the value stored in the node where the cycle starts. If it has no cycle (`pos = -1`), return `-1`.
 
-You must solve the problem using $O(1)$ memory without modifying the linked list.
+Solve it with $O(1)$ extra memory and without changing the list.

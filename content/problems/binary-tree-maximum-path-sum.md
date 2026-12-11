@@ -43,6 +43,6 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an array of integers `arr` representing a pre-order binary tree serialization with `-1` denoting `null`, find the maximum path sum of any non-empty path in the tree.
+A binary tree is supplied as its pre-order serialization `arr`, with `-1` standing for `null`.
 
-A path is a sequence of nodes where each pair of adjacent nodes has an edge connecting them, and each node appears in the sequence at most once. The path does not necessarily need to pass through the root. Return the maximum sum of values along any valid path.
+A path is any sequence of nodes in which consecutive nodes are joined by an edge and no node is repeated; it must contain at least one node and does not have to pass through the root. Return the largest possible sum of node values over all such paths.

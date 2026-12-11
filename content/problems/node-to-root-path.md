@@ -43,6 +43,6 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an array of integers `arr` representing the Euler tour traversal of a generic tree and an integer `data`, find the path from the node with value `data` to the root of the tree.
+A generic tree is supplied as the Euler tour array `arr`. Find the path from the node whose value is `data` up to the root.
 
-Return the sequence of node values starting with `data` and ending at the root as an array. If `data` is not present in the tree, return an empty array `[]`.
+Return the values along that path, starting with `data` and ending with the root. If `data` is not in the tree, return `[]`.

@@ -43,6 +43,6 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an integer array `nums` of unique elements, return all possible subsets (the power set).
+Every element of the integer array `nums` is distinct. Return every possible subset of it (its power set).
 
-The solution set must not contain duplicate subsets. Return the solution in any order.
+No subset may appear twice, and any order of the result is accepted.

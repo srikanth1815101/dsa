@@ -44,6 +44,6 @@ weight: 78
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an integer array `nums` and an integer `k`, return the **length of the longest contiguous subarray** of `nums` such that the frequency of each element in this subarray is greater than or equal to `k`.
+Find the **longest contiguous subarray** of `nums` in which every value that appears does so at least `k` times, and return its length.
 
-If no such subarray exists, return `0`.
+Return `0` if no such subarray exists.

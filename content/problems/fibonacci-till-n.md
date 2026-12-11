@@ -43,6 +43,6 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an integer `n`, write a program to return a list of the first `n` numbers of the Fibonacci sequence.
+Return a list containing the first `n` terms of the Fibonacci sequence.
 
-The Fibonacci sequence is a mathematical series in which every number after the first two is the sum of the two preceding ones. By convention, the sequence typically starts with `0` and `1`.
+The sequence starts with `0` and `1`, and every later term is the sum of the two terms just before it.

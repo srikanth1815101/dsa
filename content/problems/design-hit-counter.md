@@ -45,6 +45,6 @@ weight: 109
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Design a hit counter which counts the number of hits received in the past **5 minutes** (i.e., the past **300 seconds**).
+Build a hit counter that reports how many hits arrived during the most recent **5 minutes** (the last **300 seconds**).
 
-Implement the `solve` function that processes a sequence of `operations` (`"hit"` or `"getHits"`) with corresponding `timestamps` (in seconds in chronological order), and returns an integer array containing the results of all `getHits` operations.
+Write the `solve` function. It receives a list of `operations`, each either `"hit"` or `"getHits"`, along with their `timestamps` in seconds (in chronological order). Return an integer array containing the answer of every `getHits` call, in order.

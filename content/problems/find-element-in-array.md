@@ -43,4 +43,4 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an array of integers `arr` and a target value `d`, find and return the 0-based index of the **first occurrence** of `d` in `arr`. If `d` is not present in the array, return `-1`.
+Search the integer array `arr` for the value `d` and return the 0-based position where it **first appears**, or `-1` if it does not appear at all.

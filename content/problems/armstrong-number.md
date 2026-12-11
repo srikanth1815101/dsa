@@ -43,6 +43,6 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-An Armstrong number is a number that is equal to the sum of its own digits each raised to the power of the number of digits. For example, `153` is an Armstrong number because $1^3 + 5^3 + 3^3 = 153$. 
+Take the digits of a number, raise each one to the power of how many digits the number has, and add the results. If that total equals the original number, it is called an Armstrong number. For instance, `153` qualifies because $1^3 + 5^3 + 3^3 = 153$.
 
-Given a non-negative integer `n`, determine if it is an Armstrong number.
+For a non-negative integer `n`, decide whether `n` is an Armstrong number.

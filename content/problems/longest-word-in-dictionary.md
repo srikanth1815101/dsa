@@ -44,6 +44,6 @@ weight: 95
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an array of strings `words` representing an English Dictionary, return the longest word in `words` that can be built one character at a time by other words in `words`.
+The array `words` is a dictionary. Find the longest word that can be built up one letter at a time, where every prefix produced along the way (its first letter, first two letters, and so on) is also a word in `words`.
 
-If there is more than one possible answer, return the longest word with the smallest lexicographical order. If there is no answer, return the empty string `""`.
+If several words tie for the longest, return the lexicographically smallest one. If none can be built this way, return the empty string `""`.

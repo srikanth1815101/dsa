@@ -45,6 +45,6 @@ weight: 31
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given the root of a binary tree represented by its pre-order serialized array (where `-1` denotes a null node), the value of a target node `target`, and an integer `k`, return an array of the values of all nodes that have a distance `k` from the target node, sorted in ascending order.
+A binary tree is given by its pre-order serialization (with `-1` for a null node), along with the value `target` of one node in that tree and an integer `k`.
 
-The distance between two nodes in a tree is the number of edges on the path connecting them.
+Measure the distance between two nodes as the number of edges on the path joining them. Return the values of every node exactly `k` edges away from the target node, sorted in ascending order. Remember that the path may travel upward through parents as well as downward.

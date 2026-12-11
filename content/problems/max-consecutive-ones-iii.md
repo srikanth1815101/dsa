@@ -44,4 +44,4 @@ weight: 81
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given a binary array `nums` and an integer `k`, return the maximum number of consecutive `1`s in the array if you can flip at most `k` `0`s to `1`s.
+The array `nums` contains only `0`s and `1`s. You may turn up to `k` of the `0`s into `1`s. Return the length of the longest unbroken run of `1`s you can create.

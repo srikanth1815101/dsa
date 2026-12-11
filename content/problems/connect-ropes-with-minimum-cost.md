@@ -43,8 +43,8 @@ weight: 33
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an array `arr` representing the lengths of `n` different ropes, connect all the ropes into one rope.
+The array `arr` holds the lengths of `n` ropes, and all of them must end up joined into a single rope.
 
-The cost to connect two ropes of lengths `x` and `y` is `x + y`. The new rope formed has length `x + y`, and it can subsequently be connected with other ropes.
+Joining two ropes of lengths `x` and `y` costs `x + y` and produces one rope of length `x + y`, which can be joined again later.
 
-Find the minimum total cost to connect all ropes into one.
+Return the lowest possible total cost of joining every rope into one.

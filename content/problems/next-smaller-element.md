@@ -44,8 +44,6 @@ weight: 97
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an array of integers `nums`, find the next smaller element for each element in the array.
+For every position `i` of the integer array `nums`, look to the right and find the first value that is strictly smaller than `nums[i]`. That value is the **next smaller element**; if there is none, use `-1`.
 
-The **next smaller element** of an element `nums[i]` is the first element to its right that is strictly smaller than `nums[i]`. If no smaller element exists to the right of `nums[i]`, output `-1` for that element.
-
-Return an array containing the next smaller element for each position.
+Return an array holding the next smaller element for each position.

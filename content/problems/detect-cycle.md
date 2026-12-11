@@ -43,8 +43,6 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an array of integers `arr` representing a linked list and an integer `pos` representing the index of the node that the tail's `next` pointer connects to, determine whether the linked list has a cycle.
+A linked list is given as the array `arr`, together with `pos`, the index of the node that the tail's `next` pointer links back to; `pos = -1` means the tail points to nothing.
 
-If `pos = -1`, then there is no cycle in the linked list.
-
-Return `true` if there is a cycle in the linked list. Otherwise, return `false`. Can you solve it using $O(1)$ memory?
+Return `true` if following `next` pointers would loop forever (the list has a cycle), and `false` otherwise. Aim for an $O(1)$ memory solution.

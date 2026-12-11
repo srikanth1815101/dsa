@@ -45,8 +45,8 @@ weight: 57
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given a boolean expression `s` with symbols `'T'` (true) and `'F'` (false), and boolean operators `'&'` (AND), `'|'` (OR), and `'^'` (XOR).
+The string `s` is a boolean expression made of the symbols `'T'` (true) and `'F'` (false) joined by the operators `'&'` (AND), `'|'` (OR) and `'^'` (XOR).
 
-Count the number of ways we can parenthesize the expression so that the entire expression evaluates to **true**.
+Count the different ways of adding parentheses to the expression so that the whole thing evaluates to **true**.
 
-Since the answer can be large, return the result modulo **1003**.
+The count can be very large, so return it modulo **1003**.

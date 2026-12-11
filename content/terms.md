@@ -1,5 +1,6 @@
 ---
 title: "Terms and Conditions"
+description: "Terms and Conditions for using CSRGO DSA, including acceptable use, intellectual property of problems and solutions, advertising and limits of liability."
 date: 2026-03-06
 layout: "legal"
 ---

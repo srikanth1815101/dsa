@@ -43,8 +43,8 @@ weight: 60
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an array of `points` where `points[i] = [xi, yi]` represents a point on the **X-Y** plane and an integer `k`, return the `k` closest points to the origin `(0, 0)`.
+Each `points[i] = [xi, yi]` is a point on the **X-Y** plane. Return the `k` points that lie closest to the origin `(0, 0)`.
 
-The distance between two points on the **X-Y** plane is the Euclidean distance (i.e., $\sqrt{(x_1 - x_2)^2 + (y_1 - y_2)^2}$).
+Measure closeness with ordinary straight-line (Euclidean) distance, $\sqrt{(x_1 - x_2)^2 + (y_1 - y_2)^2}$.
 
-You may return the answer in **any order**. The answer is **guaranteed** to be **unique** (except for the order that it is in).
+The `k` closest points are **guaranteed** to be **uniquely** determined, and you may list them in **any order**.

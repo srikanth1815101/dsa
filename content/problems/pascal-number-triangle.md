@@ -43,11 +43,11 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an integer `n`, construct Pascal's triangle pattern containing `n` rows.
+Print the first `n` rows of Pascal's triangle.
 
 ### Pattern Rules
-1. Each row `i` (0-indexed, from `0` to `n - 1`) contains `i + 1` numbers.
-2. The first and last numbers of every row are always `1`.
-3. Every interior number is the sum of the two numbers directly above it in the preceding row, corresponding to the binomial coefficient $\binom{i}{k}$.
-4. Numbers in each row are separated by a tab character (`\t`).
-5. Each row terminates immediately with a newline character (`\n`) without trailing tabs.
+1. Row `i` (counting from `0` to `n - 1`) holds `i + 1` numbers.
+2. Every row starts and ends with `1`.
+3. Each number inside a row is the sum of the two numbers just above it in the previous row, which makes it the binomial coefficient $\binom{i}{k}$.
+4. Separate the numbers in a row with a tab character (`\t`).
+5. End each row with a newline (`\n`), with no trailing tabs.

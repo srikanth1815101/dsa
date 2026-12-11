@@ -43,6 +43,8 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-You are given two non-empty linked lists represented as integer arrays `l1` and `l2`, each representing a non-negative integer. The digits are stored in reverse order, and each of their nodes contains a single digit. Add the two numbers and return the sum as a linked list (in the same reverse order array format).
+Two non-negative integers are stored as linked lists, given here as arrays `l1` and `l2`. Each node holds one digit, and the digits run from the least significant to the most significant (reverse order). Neither list is empty.
 
-You may assume the two numbers do not contain any leading zero, except the number 0 itself.
+Compute the sum of the two integers and return it in the same reverse-order, one-digit-per-node array format.
+
+Apart from the number 0 itself, neither input has leading zeros.

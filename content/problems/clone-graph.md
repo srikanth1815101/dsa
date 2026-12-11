@@ -45,10 +45,8 @@ weight: 40
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given a reference of a node in a **connected** undirected graph, return a **deep copy** (clone) of the graph.
+You hold a reference to one node of a **connected** undirected graph. Produce a **deep copy** of the entire graph: new node objects with the same values and the same connections, sharing nothing with the original.
 
-Each node in the graph contains a value `val` (an integer from `1` to `n`) and a list of its neighbors.
+Every node stores an integer `val` between `1` and `n` and a list of its neighbours. In the array form used here, the graph is an adjacency list: `adjList[i]` holds the 1-based labels of the neighbours of node `i + 1`.
 
-In the array representation, the graph is represented as an adjacency list where each sub-array `adjList[i]` contains the 1-based indices of the neighbors of node `i + 1`.
-
-Return the adjacency list of the deep-cloned graph.
+Return the adjacency list of your cloned graph.

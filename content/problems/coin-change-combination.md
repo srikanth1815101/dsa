@@ -43,8 +43,8 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-You are given an integer array `coins` representing coins of different denominations and an integer `amount` representing a total amount of money. You have an infinite supply of each coin denomination.
+The array `coins` lists the available coin denominations, and you may use each denomination as many times as you like. You need to make the total `amount`.
 
-Find the number of distinct combinations that make up that amount. Order of coins does not matter (e.g., `{2, 3}` and `{3, 2}` represent the exact same combination).
+Count the distinct combinations of coins that add up to `amount`, where order does not matter, so `{2, 3}` and `{3, 2}` count as the same combination.
 
-Return the total number of distinct combinations.
+Return that count.

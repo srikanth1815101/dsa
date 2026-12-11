@@ -44,10 +44,8 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an undirected graph with `vtces` vertices (labeled from `0` to `vtces - 1`) and a 2D integer array `edges` where each edge is represented as `[u, v, wt]`.
+An undirected graph has `vtces` vertices labelled `0` to `vtces - 1`, with its edges listed in the 2D array `edges` as `[u, v, wt]`.
 
-Given a starting vertex `src`, perform **Breadth-First Search (BFS)** traversal on the component reachable from `src`.
+Run a **Breadth-First Search (BFS)** from vertex `src` over everything reachable from it. Record each vertex when it is visited in the form `vertex@pathSoFar`, for example `"0@0"` or `"1@01"`, where the path is the sequence of vertices used to reach it. Explore unvisited neighbours in ascending numerical order so the output is deterministic.
 
-Each visited node must be formatted as `vertex@pathSoFar` (for example, `"0@0"`, `"1@01"`). To ensure deterministic results, unvisited neighbors of any node must be explored in ascending numerical order.
-
-Return the list of formatted strings in the exact order they are visited.
+Return the recorded strings in visiting order.

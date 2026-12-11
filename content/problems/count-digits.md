@@ -43,4 +43,4 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given a whole number `n`, your task is to determine the total number of digits it contains. For instance, if the input is `7542`, the output should be `4`. If the input is `0`, the output should be `1`.
+Return how many digits the whole number `n` has when written in decimal. For example, `7542` has `4` digits, and `0` is considered to have `1` digit.

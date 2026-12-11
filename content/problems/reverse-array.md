@@ -43,4 +43,4 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an array of integers `arr`, reverse its elements in-place and return the reversed array.
+Reverse the order of the elements of the integer array `arr` in place, then return it.

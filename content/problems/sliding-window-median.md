@@ -43,11 +43,9 @@ weight: 58
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-The **median** is the middle value in an ordered integer list. If the size of the list is even, there is no single middle value, so the median is the mean of the two middle values.
+The **median** of a sorted list is its middle value. When the list has an even length there are two middle values, and the median is their average.
 
-- For example, for `arr = [2, 3, 4]`, the median is `3.0`.
-- For example, for `arr = [1, 2, 3, 4]`, the median is `(2 + 3) / 2 = 2.5`.
+- For `arr = [2, 3, 4]`, the median is `3.0`.
+- For `arr = [1, 2, 3, 4]`, the median is `(2 + 3) / 2 = 2.5`.
 
-You are given an integer array `nums` and an integer `k`. There is a sliding window of size `k` which is moving from the very left of the array to the very right. You can only see the `k` numbers in the window. Each time the sliding window moves right by one position.
-
-Return the median array for each window in the original array. Answers within $10^{-5}$ of the actual value will be accepted.
+A window covering `k` consecutive elements of the integer array `nums` starts at the left end and moves one position to the right at a time. Return the median of the window at every position. Answers within $10^{-5}$ of the exact value are accepted.

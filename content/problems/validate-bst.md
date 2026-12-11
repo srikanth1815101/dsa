@@ -43,11 +43,11 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an array of integers `arr` representing a pre-order binary tree serialization with `-1` denoting `null`, determine if it is a valid binary search tree (BST).
+A binary tree is supplied as its pre-order serialization `arr`, with `-1` standing for `null`. Decide whether it is a valid binary search tree (BST).
 
-A valid BST is defined as follows:
-- The left subtree of a node contains only nodes with keys strictly less than the node's key.
-- The right subtree of a node contains only nodes with keys strictly greater than the node's key.
-- Both the left and right subtrees must also be binary search trees.
+It is a valid BST when, for every node:
+- every value in its left subtree is strictly smaller than the node's value,
+- every value in its right subtree is strictly larger than the node's value, and
+- both subtrees are themselves valid BSTs.
 
-An empty tree is considered a valid BST. Return `true` if the tree is a valid BST, and `false` otherwise.
+An empty tree counts as a valid BST. Return `true` or `false`.

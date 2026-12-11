@@ -43,6 +43,6 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an array of integers `arr` representing a pre-order binary tree serialization with `-1` denoting `null`, find the total tilt of the binary tree.
+A binary tree is supplied as its pre-order serialization `arr`, with `-1` standing for `null`. Compute its total tilt.
 
-The tilt of a tree node is the absolute difference between the sum of all values in its left subtree and the sum of all values in its right subtree. Null nodes have a tilt of `0`. The tilt of the whole tree is defined as the sum of all nodes' tilts.
+A node's tilt is the absolute difference between the sum of all values in its left subtree and the sum of all values in its right subtree; a missing subtree counts as `0`. The tree's total tilt is the sum of the tilts of all its nodes.

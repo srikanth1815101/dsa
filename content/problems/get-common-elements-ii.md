@@ -42,6 +42,6 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given two integer arrays `a1` and `a2`, find the intersection of both arrays preserving duplicate frequencies.
+Find the common elements of `a1` and `a2`, keeping repeats.
 
-For each common element, the number of occurrences in the output should equal the minimum of its count in `a1` and its count in `a2`. The elements in the output must appear in the order they are encountered in `a2`.
+A value that appears `x` times in `a1` and `y` times in `a2` should appear `min(x, y)` times in the output. List the output in the order the values are met while scanning `a2`.

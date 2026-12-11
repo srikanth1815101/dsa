@@ -43,8 +43,8 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an array of integers `arr`, sort the array in ascending order using the Insertion Sort algorithm.
+Arrange the integers in `arr` in ascending order using Insertion Sort.
 
-Insertion sort operates similarly to sorting playing cards in your hand. The array is conceptually split into a sorted section and an unsorted section. Values from the unsorted portion are picked one by one and inserted at the appropriate position within the sorted subarray by shifting greater elements to the right.
+Insertion Sort works the way many people sort a hand of cards. The front of the array is kept sorted; each new value from the unsorted part is taken in turn, larger sorted values are shifted one place to the right, and the value is dropped into the gap that opens up.
 
 Return the sorted array.

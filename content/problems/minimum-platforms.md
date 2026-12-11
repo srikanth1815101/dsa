@@ -44,6 +44,6 @@ weight: 37
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given the arrival and departure times of all trains that reach a railway station, find the minimum number of platforms required for the railway station so that no train is kept waiting.
+You are given the arrival and departure times of every train that stops at a station on one day. Work out the fewest platforms the station needs so that no train ever has to wait for a free platform.
 
-Consider that all trains arrive and depart on the same day. At any given instance of time, the same platform cannot be used for both departure and arrival simultaneously. If a train arrives at the same time another train departs, an additional platform is required.
+A platform cannot serve a departing train and an arriving train at the same instant: if one train arrives at exactly the time another departs, they need separate platforms.

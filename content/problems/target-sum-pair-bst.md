@@ -43,6 +43,6 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an array of integers `arr` representing a pre-order binary search tree (BST) serialization with `-1` denoting `null`, and an integer `target`, determine whether there exist two distinct elements in the BST whose values sum up to `target`.
+A binary search tree is supplied as its pre-order serialization `arr`, with `-1` standing for `null`. Decide whether two different nodes in it have values that add up to `target`.
 
-Return `true` if such a pair exists, and `false` otherwise. If the tree contains fewer than two nodes, return `false`.
+Return `true` if such a pair exists and `false` otherwise; a tree with fewer than two nodes always gives `false`.

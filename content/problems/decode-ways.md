@@ -43,9 +43,8 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-A message containing letters from `A-Z` is encoded to numbers using the mapping:
-`'A' -> "1"`, `'B' -> "2"`, ..., `'Z' -> "26"`.
+Letters `A-Z` are encoded as digits using `'A' -> "1"`, `'B' -> "2"`, ..., `'Z' -> "26"`.
 
-Given a string `s` containing only digits, determine the total number of ways to decode it. Any grouping with leading zeroes like `"06"` is invalid.
+The digit string `s` may be split back into letters in several ways. A group with a leading zero, such as `"06"`, is not a valid code.
 
-Return the number of valid decodings.
+Return how many valid ways there are to decode `s`.

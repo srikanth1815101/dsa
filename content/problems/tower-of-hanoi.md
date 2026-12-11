@@ -43,13 +43,11 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-The Tower of Hanoi is a classic mathematical puzzle consisting of three towers and `n` disks of different diameters.
+The Tower of Hanoi puzzle has three towers and `n` disks of different sizes, all starting stacked on tower `src` with the largest disk at the bottom.
 
-The objective is to move the entire stack of `n` disks from the source tower `src` to the destination tower `dest` using an auxiliary helper tower `helper`, adhering to these rules:
-1. Only one disk can be moved at a time.
-2. Each move consists of taking the upper disk from one of the stacks and placing it on top of another stack or on an empty tower.
-3. No larger disk may be placed on top of a smaller disk.
+Move the whole stack to tower `dest`, using tower `helper` as spare space, while following these rules:
+1. Move only one disk at a time.
+2. Each move takes the top disk from one tower and places it on another tower, either on top of its stack or on the empty base.
+3. Never place a larger disk on a smaller one.
 
-Format each move as `"<disk>[<src> -> <dest>]"`.
-
-Return a list of strings representing the sequence of moves.
+Write each move as `"<disk>[<src> -> <dest>]"` and return the list of moves in order.

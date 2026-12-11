@@ -43,4 +43,4 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given a non-negative integer `n`, your task is to count the number of '1's (set bits) in its binary representation.
+Write the non-negative integer `n` in binary and return how many of its bits are `1` (its set bits).

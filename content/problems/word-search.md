@@ -45,6 +45,6 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an `m x n` grid of characters `board` and a string `word`, return `true` if `word` exists in the grid.
+The `m x n` grid `board` is filled with letters. Return `true` if the string `word` can be traced on the grid.
 
-The word can be constructed from letters of sequentially adjacent cells, where adjacent cells are horizontally or vertically neighboring. The same letter cell may not be used more than once.
+A word is traced by moving from letter to letter through cells that touch horizontally or vertically, and a single cell may be used at most once.

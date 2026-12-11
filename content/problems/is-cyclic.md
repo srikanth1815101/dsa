@@ -44,8 +44,6 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an undirected graph with `vtces` vertices (labeled from `0` to `vtces - 1`) and a 2D integer array `edges` where each edge is represented as `[u, v, wt]`.
+An undirected graph has `vtces` vertices labelled `0` to `vtces - 1`, with its edges listed in the 2D array `edges` as `[u, v, wt]`. The graph may be split into several components.
 
-Determine whether the graph contains any **cycle**.
-
-Return `true` if at least one cycle exists in any connected component, otherwise return `false`.
+Return `true` if any component contains a **cycle**, and `false` if the whole graph is acyclic.

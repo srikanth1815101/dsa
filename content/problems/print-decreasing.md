@@ -41,4 +41,4 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given a positive integer `n`, generate and print the numbers from `n` down to `1` in decreasing order using recursion.
+Using recursion, print the numbers from `n` down to `1`, one per step, for the positive integer `n`.

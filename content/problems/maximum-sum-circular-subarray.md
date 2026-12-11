@@ -44,8 +44,8 @@ weight: 6
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given a **circular integer array** `nums` of length `n`, return the maximum possible sum of a non-empty **subarray** of `nums`.
+The integer array `nums` of length `n` is **circular**: after the last element it wraps around to the first. Formally, `nums[i]` is followed by `nums[(i + 1) % n]` and preceded by `nums[(i - 1 + n) % n]`.
 
-A **circular array** means the end of the array connects to the beginning of the array. Formally, the next element of `nums[i]` is `nums[(i + 1) % n]` and the previous element of `nums[i]` is `nums[(i - 1 + n) % n]`.
+Return the largest sum of a non-empty **subarray**, which may wrap around the end.
 
-A **subarray** may only include each element of the fixed buffer `nums` at most once. (Formally, for a subarray `nums[i], nums[i+1], ..., nums[j]`, there does not exist `k1, k2` such that `k1 % n == k2 % n`).
+A subarray may use each position of `nums` at most once, so it can never be longer than `n`. Formally, a subarray `nums[i], nums[i+1], ..., nums[j]` never contains two indices `k1` and `k2` with `k1 % n == k2 % n`.

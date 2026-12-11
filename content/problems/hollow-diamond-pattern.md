@@ -43,13 +43,13 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an odd integer `n`, generate a hollow diamond pattern of asterisks (`*`) having `n` rows.
+Print an `n`-row star pattern (with `n` odd) in which the stars form two outer blocks and the space between them is a diamond-shaped hole.
 
-In this pattern:
-- The pattern consists of `n` rows where `n` is guaranteed to be an odd positive integer.
-- Each row contains left stars, a central hollow gap of tab spaces, and right stars.
-- The initial row starts with `n / 2 + 1` stars on both the left and right, separated by `1` tab space.
-- In the upper half (up to row `n / 2`), each row decreases outer stars by `1` and increases the central tab gap by `2`.
-- In the lower half, each row increases outer stars by `1` and decreases the central tab gap by `2`.
-- Every row (including the final row) must end with a newline character (`\n`).
-- There must be no trailing tab or whitespace after the last star of any row.
+Formatting rules:
+- `n` is always an odd positive integer.
+- Each row consists of a block of stars on the left, a gap made of tabs, and a block of stars on the right.
+- The first row has `n / 2 + 1` stars on each side, with a gap of `1` tab between them.
+- Through the upper half (up to row `n / 2`), each row has one star fewer on each side and a gap that is `2` tabs wider.
+- Through the lower half, each row has one star more on each side and a gap that is `2` tabs narrower.
+- End every row, including the last, with a newline (`\n`).
+- Nothing may follow the last star of a row: no trailing tabs or spaces.

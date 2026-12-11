@@ -42,6 +42,4 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given a string `s`, return the **longest palindromic substring** in `s`.
-
-A string is called **palindromic** if it reads the same backward as forward.
+Return the longest contiguous piece of the string `s` that is a **palindrome**, meaning it reads the same from left to right as from right to left.

@@ -45,8 +45,8 @@ weight: 96
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-In English, we have what we call a **root**, which can be followed by some other word to form another longer word &mdash; let's call this word a **derivative**. For example, when the root `"help"` is followed by the word `"ful"`, we can form the derivative `"helpful"`.
+Many longer English words are built from a shorter **root** plus extra letters; call the longer word a **derivative**. For example, the root `"help"` followed by `"ful"` gives the derivative `"helpful"`.
 
-Given a dictionary consisting of many roots and a sentence consisting of words separated by spaces, replace all the derivatives in the sentence with the root forming it. If a derivative can be replaced by more than one root, replace it with the root that has the **shortest length**.
+You receive a dictionary of roots and a sentence of space-separated words. Replace every word that starts with one of the roots by that root. When more than one root fits, use the **shortest** one.
 
-Return *the sentence after the replacement*.
+Return *the sentence after all replacements*.

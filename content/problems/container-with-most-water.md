@@ -43,10 +43,8 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-You are given an integer array `height` of length `n`. There are `n` vertical lines drawn such that the two endpoints of the $i^{\text{th}}$ line are `(i, 0)` and `(i, height[i])`.
+Picture `n` vertical walls standing on the x-axis, where the wall at position `i` reaches from `(i, 0)` up to `(i, height[i])`.
 
-Find two lines that together with the x-axis form a container, such that the container contains the most water.
+Choose any two walls. Together with the x-axis they form an open tank, whose water level cannot rise above the shorter of the two walls, and the container cannot be tilted.
 
-Return the maximum amount of water a container can store.
-
-Notice that you may not slant the container.
+Return the greatest amount of water any such pair of walls can hold.

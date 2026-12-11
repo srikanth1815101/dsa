@@ -44,6 +44,6 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an array of integers `arr` representing a pre-order binary tree serialization with `-1` denoting `null`, and two integers `low` and `high`, find all root-to-leaf paths whose sum of node values lies in the range `[low, high]` (inclusive).
+A binary tree is supplied as its pre-order serialization `arr`, with `-1` standing for `null`. Find every path from the root down to a leaf whose node values add up to a total between `low` and `high`, inclusive.
 
-Each path should be formatted as a string of space-separated node values from root to leaf (e.g., `"50 25 12"`). Return all qualifying paths in an array in left-to-right (depth-first) order. If no path satisfies the condition or the tree is empty, return an empty array `[]`.
+Write each path as the node values from root to leaf separated by spaces, such as `"50 25 12"`, and return the qualifying paths in left-to-right (depth-first) order. Return `[]` if there are none or the tree is empty.

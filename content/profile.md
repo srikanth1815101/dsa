@@ -1,6 +1,6 @@
 ---
 title: "Your Profile"
-description: "Track your progress and manage your learning journey."
+description: "Your CSRGO DSA profile: track solved problems, saved and revise lists, learning path progress and interview history, all stored locally in your browser."
 type: "profile"
 layout: "single"
 ---

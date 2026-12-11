@@ -42,6 +42,6 @@ constraints:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-You are given an array of $k$ sorted integer arrays `lists`, where each individual array is sorted in ascending order.
+The input `lists` holds $k$ integer arrays, and each one is sorted in ascending order on its own.
 
-Merge all $k$ sorted arrays into a single sorted array and return it.
+Combine all $k$ arrays into one array sorted in ascending order and return it.

@@ -43,12 +43,12 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Design a stack that supports push, pop, top, and retrieving the minimum element in constant $O(1)$ time.
+Build a stack that, besides the usual operations, can report its smallest element, with every operation taking constant $O(1)$ time.
 
-Given an array of strings `operations` where each operation is one of:
-- `"push X"`: Pushes integer `X` onto the stack (returns `null`).
-- `"pop"`: Removes the element on top of the stack (returns `null`).
-- `"top"`: Gets the top element of the stack (returns the integer value).
-- `"getMin"`: Retrieves the minimum element in the stack (returns the integer value).
+The array `operations` contains commands of four kinds:
+- `"push X"`: put the integer `X` on top of the stack (output `null`).
+- `"pop"`: remove the top element (output `null`).
+- `"top"`: output the value of the top element.
+- `"getMin"`: output the smallest value currently in the stack.
 
-Execute all operations sequentially and return a list of results corresponding to each operation.
+Run the commands in order and return the list of their outputs.

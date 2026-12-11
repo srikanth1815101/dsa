@@ -42,6 +42,6 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given a string `str`, find and return all subsequences of `str` using recursion.
+Using recursion, generate every subsequence of the string `str` and return them all.
 
-A subsequence is a sequence that can be derived from another sequence by deleting zero or more elements without changing the order of the remaining elements.
+A subsequence is what remains after deleting any number of characters (possibly none) from `str` while keeping the remaining characters in their original order.

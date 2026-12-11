@@ -43,6 +43,6 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given a number `n` and an integer `k`, your task is to rotate `n` by `k` digits. A positive `k` implies a right rotation (moving digits from the end to the front), while a negative `k` implies a left rotation. 
+Rotate the digits of the number `n` by `k` places. A positive `k` rotates right, moving digits from the end to the front; a negative `k` rotates left.
 
-For example, rotating `56298` by `2` gives `98562`. Rotating it by `-1` (left by 1) gives `62985`.
+For example, `56298` rotated by `2` becomes `98562`, and rotated by `-1` (one place left) becomes `62985`.

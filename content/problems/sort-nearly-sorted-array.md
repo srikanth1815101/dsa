@@ -43,6 +43,6 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an array of $n$ elements where each element is at most $k$ positions away from its target position in the sorted array, sort the array completely.
+In this array of $n$ elements, every element is at most $k$ positions away from where it belongs in sorted order. Sort it completely.
 
-Your algorithm should run in $O(n \log k)$ time and use $O(k)$ auxiliary space.
+Your solution should take $O(n \log k)$ time and $O(k)$ extra space.

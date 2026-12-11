@@ -43,4 +43,4 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given two numbers `n1` and `n2` represented in base `b` ($2 \le b \le 10$), add the two numbers and return their sum represented in the same base `b`.
+Two numbers `n1` and `n2` are written in base `b`, where $2 \le b \le 10$. Add them using base-`b` arithmetic, carrying whenever a column reaches `b`, and return the sum written in base `b`.

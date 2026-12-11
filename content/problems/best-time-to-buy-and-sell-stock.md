@@ -42,8 +42,6 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-You are given an array `prices` where `prices[i]` is the price of a given stock on the $i^{\text{th}}$ day.
+The array `prices` records a stock's price on each day, so `prices[i]` is the price on day $i$.
 
-You want to maximize your profit by choosing a single day to buy one stock and choosing a different day in the future to sell that stock.
-
-Return the maximum profit you can achieve from this transaction. If you cannot achieve any profit, return `0`.
+You may make one trade: buy a single share on some day and sell it on a strictly later day. Find the largest profit such a trade can produce, or `0` if every possible trade would lose money or break even.

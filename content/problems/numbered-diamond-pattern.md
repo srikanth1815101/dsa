@@ -44,12 +44,12 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an odd integer `n`, construct a diamond pattern consisting of numbers arranged symmetrically across `n` rows.
+Print a diamond made of numbers, `n` rows tall, where `n` is odd.
 
 ### Pattern Rules
-1. The total number of rows `n` is guaranteed to be an odd positive integer. The middle row is `mid = n / 2 + 1`.
-2. For each row `i` (from `1` to `n`), let its distance factor be `r = (i <= mid) ? i : (n - i + 1)`.
-3. Each row begins with `(mid - r)` leading tab characters (`\t`).
-4. The row contains `2 * r - 1` numbers, starting at `r`, incrementing up to `2 * r - 1`, and then decrementing back down to `r`.
-5. Numbers in each row are separated by a tab character (`\t`).
-6. Each row ends immediately with a newline character (`\n`) without trailing tabs.
+1. `n` is always an odd positive integer, and the middle row is `mid = n / 2 + 1`.
+2. For row `i` (from `1` to `n`), let `r = (i <= mid) ? i : (n - i + 1)`.
+3. The row starts with `(mid - r)` tab characters (`\t`).
+4. It then holds `2 * r - 1` numbers: counting up from `r` to `2 * r - 1` and then back down to `r`.
+5. Separate the numbers with a tab character (`\t`).
+6. End each row with a newline (`\n`), with no trailing tabs.

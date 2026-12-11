@@ -44,8 +44,8 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an undirected graph with `vtces` vertices (labeled from `0` to `vtces - 1`) and a 2D integer array `edges` where each edge is represented as `[u, v, wt]`.
+An undirected graph has `vtces` vertices labelled `0` to `vtces - 1`, with its edges listed in the 2D array `edges` as `[u, v, wt]`.
 
-Find and return **all connected components** of the graph.
+Group the vertices into their **connected components**: sets of vertices that can all reach one another.
 
-Each connected component should be a list of vertex IDs sorted in ascending order. The components themselves should also be ordered by the first vertex of each component.
+Return every component as a list of vertex IDs sorted in ascending order, and order the components by their first (smallest) vertex.

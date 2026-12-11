@@ -45,8 +45,8 @@ weight: 86
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-There are `n` flights labeled from `1` to `n`.
+An airline runs `n` flights labelled `1` to `n`.
 
-You are given an array of flight bookings `bookings`, where `bookings[i] = [first_i, last_i, seats_i]` represents a booking for each flight from `first_i` to `last_i` (inclusive) with `seats_i` seats reserved for each flight.
+Each booking `bookings[i] = [first_i, last_i, seats_i]` reserves `seats_i` seats on every flight from `first_i` through `last_i`, inclusive.
 
-Return an array `answer` of length `n`, where `answer[i]` is the total number of seats reserved for flight `i + 1`.
+Return the array `answer` of length `n` in which `answer[i]` is the total number of seats reserved on flight `i + 1`.

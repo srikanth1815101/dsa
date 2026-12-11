@@ -43,9 +43,9 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given two strings `word1` and `word2`, return the minimum number of operations required to convert `word1` to `word2`.
+Turn the string `word1` into the string `word2` using as few single-character edits as possible, and return that minimum number of edits.
 
-You are permitted to use the following three operations on a word:
+Three kinds of edit are allowed:
 1. **Insert** a character
 2. **Delete** a character
 3. **Replace** a character

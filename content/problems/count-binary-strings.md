@@ -43,6 +43,6 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given a positive integer `n`, find the number of distinct binary strings of length `n` that contain **no consecutive `0`s**.
+For a positive integer `n`, count how many binary strings of length `n` never have two `0`s next to each other.
 
-Return the total count of valid binary strings.
+Return that count.

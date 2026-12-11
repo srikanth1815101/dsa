@@ -43,6 +43,4 @@ weight: 72
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an integer `n`, return `true` if it is a power of four. Otherwise, return `false`.
-
-An integer `n` is a power of four if there exists an integer `x` such that `n == 4^x`.
+Return `true` if the integer `n` equals `4^x` for some integer `x`, and `false` otherwise.

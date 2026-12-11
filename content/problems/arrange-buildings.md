@@ -43,8 +43,8 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-You are given a number `n` representing the length of a road with `n` plots on both sides (Side A and Side B). Each plot can either have a Building (`B`) or an empty Space (`S`).
+A road is divided into `n` plots on each of its two sides (Side A and Side B). Every plot is either a Building (`B`) or an empty Space (`S`).
 
-No two buildings can be placed adjacent to each other on the **same side** of the road. Buildings on opposite sides do not conflict.
+On the **same side** of the road, two buildings may never stand in neighbouring plots. Buildings facing each other across the road are allowed.
 
-Find and return the total number of ways in which buildings can be arranged on both sides of the road as a `long`.
+Count every valid way to fill both sides and return the count as a `long`.

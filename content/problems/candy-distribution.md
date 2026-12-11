@@ -44,10 +44,8 @@ weight: 39
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-There are `n` children standing in a line. Each child is assigned a rating value given in the integer array `ratings`.
+`n` children stand in a row, and child `i` has the rating `ratings[i]`. You must hand out candies so that:
+- Every child receives at least one candy.
+- A child whose rating is higher than a neighbour's receives more candies than that neighbour.
 
-You are giving candies to these children subjected to the following requirements:
-- Each child must have at least one candy.
-- Children with a higher rating get more candies than their neighbors.
-
-Return the minimum number of candies you need to distribute to the children.
+Return the smallest total number of candies that satisfies both rules.

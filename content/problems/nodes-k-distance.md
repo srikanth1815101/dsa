@@ -44,6 +44,6 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an array of integers `arr` representing a pre-order binary tree serialization with `-1` denoting `null`, an integer `target`, and an integer `k`, find all nodes in the tree that are at a distance of `k` edges away from the node with value `target`.
+A binary tree is supplied as its pre-order serialization `arr`, with `-1` standing for `null`. Find every node exactly `k` edges away from the node whose value is `target`; the path may go up through parents as well as down.
 
-Return the values of all nodes at distance `k` as an array. If no such nodes exist, return an empty array `[]`.
+Return the values of those nodes as an array, or `[]` if there are none.

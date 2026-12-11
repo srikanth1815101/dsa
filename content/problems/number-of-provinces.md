@@ -45,10 +45,10 @@ weight: 146
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-There are `n` cities. Some of them are connected directly, while some are not. If city `a` is connected directly with city `b`, and city `b` is connected directly with city `c`, then city `a` is connected indirectly with city `c`.
+There are `n` cities. Some pairs are joined by a direct road, and connections chain: if `a` is joined to `b` and `b` to `c`, then `a` is connected to `c` indirectly.
 
-A **province** is a group of directly or indirectly connected cities and no other cities outside of the group.
+A **province** is a largest possible group of cities that are all connected, directly or indirectly, to each other.
 
-You are given an `n x n` binary matrix `isConnected` where `isConnected[i][j] = 1` if the `i`th city and the `j`th city are directly connected, and `isConnected[i][j] = 0` otherwise.
+The `n x n` matrix `isConnected` has `isConnected[i][j] = 1` when cities `i` and `j` are directly joined, and `0` otherwise.
 
-Return the total number of **provinces**.
+Return how many **provinces** there are.

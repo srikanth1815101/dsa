@@ -41,8 +41,8 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-The **n-queens** puzzle is the problem of placing `n` queens on an `n x n` chessboard such that no two queens attack each other.
+Place `n` chess queens on an `n x n` board so that none of them can capture another, meaning no two share a row, a column or a diagonal.
 
-Given an integer `n`, return all distinct solutions to the **n-queens puzzle**. You may return the answer in any order.
+For the given `n`, return every distinct placement that works, in any order.
 
-Each solution contains a distinct board configuration of the n-queens' placement, where `'Q'` and `'.'` both indicate a queen and an empty space, respectively.
+Write each placement as the rows of the board, using `'Q'` for a queen and `'.'` for an empty square.

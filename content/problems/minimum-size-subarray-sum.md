@@ -44,4 +44,4 @@ weight: 80
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an array of positive integers `nums` and a positive integer `target`, return the **minimal length** of a contiguous subarray `[nums_l, nums_{l+1}, ..., nums_{r-1}, nums_r]` of which the sum is greater than or equal to `target`. If there is no such subarray, return `0` instead.
+The array `nums` contains positive integers, and `target` is a positive integer. Find the shortest contiguous block `[nums_l, nums_{l+1}, ..., nums_{r-1}, nums_r]` whose sum is at least `target`, and return its **length**, or `0` if no block reaches `target`.

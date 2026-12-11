@@ -43,6 +43,6 @@ weight: 54
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given a string `s`, partition `s` such that every substring of the partition is a palindrome.
+Cut the string `s` into pieces so that every piece is a palindrome.
 
-Return the **minimum cuts** needed for a palindrome partitioning of `s`.
+Return the **smallest number of cuts** that achieves this.

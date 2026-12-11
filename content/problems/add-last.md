@@ -43,8 +43,8 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Implement the `addLast` operation for a singly linked list.
+Build the `addLast` operation of a singly linked list.
 
-Given an array of integers `arr` representing the initial nodes of a linked list in order and an integer `val`, insert a new node containing `val` at the end (tail) of the linked list.
+The list initially holds the values of `arr` from head to tail. Attach a new node containing `val` after the current last node so that it becomes the new tail.
 
-Return an array representing the sequence of elements in the linked list after inserting `val` at the tail.
+Return the list's values from head to tail as an array once the insertion is done.

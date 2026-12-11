@@ -43,6 +43,6 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given two sorted linked lists represented by integer arrays `l1` and `l2`, merge them into a single sorted linked list in non-decreasing order and return the merged list as an array.
+Two linked lists, given as arrays `l1` and `l2`, are each already sorted in ascending order.
 
-The elements in both input arrays are already sorted in ascending order. The merged result must contain all elements from both lists in sorted order.
+Combine them into one list that contains every element of both, in non-decreasing order, and return it as an array.

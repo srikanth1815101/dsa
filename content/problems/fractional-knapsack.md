@@ -45,8 +45,8 @@ weight: 36
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given the weights and values of `n` items, along with the maximum capacity `w` of a knapsack, determine the maximum total value that can be accommodated in the knapsack.
+`n` items each have a weight and a value, and a knapsack can carry a total weight of at most `w`. Find the largest total value you can carry.
 
-Unlike the 0/1 knapsack problem, in the **Fractional Knapsack** problem, items can be broken down into smaller fractions. If an item cannot fit completely into the knapsack, you may take any fraction of it proportional to its weight and value.
+Unlike the 0/1 version, here an item can be split: if a whole item does not fit, you may take any fraction of it, receiving the same fraction of its value.
 
-Return the maximum value as a double, rounded or accurate up to 2 decimal places.
+Return the maximum value as a double, accurate to 2 decimal places.

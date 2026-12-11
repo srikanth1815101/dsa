@@ -43,10 +43,8 @@ weight: 85
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an integer array `nums`, compute the **pivot index** of this array.
+Find the **pivot index** of the integer array `nums`.
 
-The pivot index is the index where the sum of all elements strictly to the left of the index is equal to the sum of all elements strictly to its right.
+At the pivot index, the sum of the elements strictly to its left equals the sum of the elements strictly to its right. At index `0` the left sum is `0`, because nothing lies to the left; at index `nums.length - 1` the right sum is `0` for the same reason.
 
-If the index is at the left edge (`0`), the left sum is considered `0` because there are no elements to the left. Likewise, if the index is at the right edge (`nums.length - 1`), the right sum is considered `0`.
-
-Return the **leftmost** pivot index. If no such index exists, return `-1`.
+Return the **leftmost** pivot index, or `-1` if no index qualifies.

@@ -43,6 +43,6 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-A prime number is a natural number greater than 1 that has no positive divisors other than 1 and itself.
+A prime is a natural number greater than 1 whose only positive divisors are 1 and the number itself.
 
-Given a positive integer `n`, determine if it is a prime number.
+Decide whether the positive integer `n` is prime.

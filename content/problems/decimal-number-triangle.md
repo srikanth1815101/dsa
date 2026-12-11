@@ -43,10 +43,10 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an integer `n`, construct a right-angled triangle pattern consisting of continuously increasing decimal numbers starting from `1` across `n` rows (often referred to as Floyd's Triangle).
+Print a right-angled triangle of `n` rows filled with the counting numbers `1, 2, 3, ...` in order. This layout is often called Floyd's Triangle.
 
 ### Pattern Rules
-1. The first row contains a single number: `1`.
-2. Each subsequent row `i` (from `1` to `n`) contains exactly `i` consecutive numbers continuing from where the previous row ended.
-3. Numbers within the same row are separated by a tab character (`\t`).
-4. Each row concludes immediately with a newline character (`\n`) without any trailing tab characters.
+1. Row 1 holds just the number `1`.
+2. Row `i` (for `1` to `n`) holds exactly `i` numbers, continuing the count from where the previous row stopped.
+3. Separate numbers in a row with a tab character (`\t`).
+4. End each row with a newline (`\n`), with no trailing tab.

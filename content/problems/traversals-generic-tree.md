@@ -43,10 +43,10 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an array of integers `arr` representing the Euler tour traversal of a generic tree, compute both the pre-order and post-order traversals of the tree.
+A generic tree is supplied as the Euler tour array `arr`. Produce both its pre-order and post-order traversals.
 
-Return a 2D integer array where:
-- Row 0 contains the pre-order traversal sequence.
-- Row 1 contains the post-order traversal sequence.
+Return them as a 2D integer array:
+- Row 0 is the pre-order traversal.
+- Row 1 is the post-order traversal.
 
-If the tree is empty, return an empty 2D array of size `[2][0]`.
+For an empty tree, return an empty 2D array of size `[2][0]`.

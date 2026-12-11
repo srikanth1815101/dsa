@@ -43,6 +43,6 @@ weight: 105
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-You are given an integer array `nums`. You are initially positioned at the array's **first index**, and each element in the array represents your maximum jump length at that position.
+You start at the **first index** of the integer array `nums`. Each value tells you the farthest you are allowed to jump forward from that position; shorter jumps are also allowed.
 
-Return `true` *if you can reach the last index, or* `false` *otherwise*.
+Return `true` *if some sequence of jumps reaches the last index, and* `false` *otherwise*.

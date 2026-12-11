@@ -41,14 +41,11 @@ realWorld:
   - title: "Custom Database Character Set Collation"
     description: "Database engines determine byte comparison orders for custom localization and language sorting collations."
 ---
-
 <!-- All rights reserved to CSRGO DSA -->
 
-There is a new alien language that uses the English alphabet. However, the order of the letters is unknown to you.
+An alien civilisation writes with the letters of the English alphabet, but ranks those letters in an order you do not know.
 
-You are given a list of strings `words` from the alien language's dictionary, where the strings are claimed to be **sorted lexicographically** by the rules of this new language.
-
-Derive the order of letters in this language:
-- Return a string of the unique letters in the new alien language sorted in lexicographical increasing order by the new language's rules.
-- If there are multiple valid orders, return the lexicographically smallest order.
-- If no valid order exists (such as when there is a cycle or an invalid prefix), return `""`.
+You are handed `words`, a list taken from their dictionary that is claimed to be **sorted lexicographically** according to their alphabet. Work out the alphabet order from it:
+- Return a string containing every distinct letter that appears, arranged according to the alien order.
+- When more than one order is consistent with the list, return the lexicographically smallest one.
+- When no order can be consistent, for example because the constraints form a cycle or a longer word appears before its own prefix, return `""`.

@@ -43,6 +43,6 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an array of integers `arr` representing the Euler tour traversal of a generic tree, and two node values `d1` and `d2`, calculate and return the distance (number of edges) between `d1` and `d2`.
+A generic tree is supplied as the Euler tour array `arr`. Given the values `d1` and `d2` of two nodes in it, return the number of edges on the path between them.
 
-The distance between any node and itself is `0`.
+A node's distance to itself is `0`.

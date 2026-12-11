@@ -42,6 +42,6 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given two integer arrays `a1` and `a2`, find all elements in `a2` that are also present in `a1`.
+List the values of `a2` that also appear somewhere in `a1`.
 
-Each common element must appear in the output array exactly once, strictly in the order of its first occurrence in `a2`.
+Each common value should appear in the output exactly once, in the order of its first appearance in `a2`.

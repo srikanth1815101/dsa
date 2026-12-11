@@ -43,6 +43,6 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an array of integers `arr` representing a pre-order binary tree serialization with `-1` denoting `null`, determine if the binary tree is height-balanced.
+A binary tree is supplied as its pre-order serialization `arr`, with `-1` standing for `null`.
 
-A height-balanced binary tree is defined as a binary tree in which the depth of the two subtrees of every node never differs by more than one. An empty tree is considered balanced. Return `true` if the tree is balanced, and `false` otherwise.
+Call the tree height-balanced when, at every node, the heights of its left and right subtrees differ by at most one. An empty tree counts as balanced. Return `true` if the tree is height-balanced and `false` if it is not.

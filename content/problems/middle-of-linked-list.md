@@ -43,6 +43,6 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an array of integers `arr` representing the initial nodes of a singly linked list, find and return the value of the middle node.
+A singly linked list holds the values of `arr` from head to tail. Return the value of its middle node.
 
-If there are two middle nodes (in an even-length list), return the second middle node.
+When the list has an even number of nodes there are two middle nodes; return the second of them.

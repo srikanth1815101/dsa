@@ -43,8 +43,8 @@ constraints:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an undirected connected graph with `vtces` vertices numbered `0` to `vtces - 1` and an array `edges` where `edges[i] = [u, v]` represents an undirected edge between `u` and `v`.
+A connected undirected graph has `vtces` vertices numbered `0` to `vtces - 1`; each `edges[i] = [u, v]` joins `u` and `v`.
 
-Find all **bridges** in the graph. A bridge (or critical connection) is an edge whose removal increases the number of connected components in the graph.
+An edge is a **bridge** (critical connection) when removing it leaves the graph with more connected components than before.
 
-Return the list of bridges. Each bridge should be represented as a pair `[u, v]` with `u < v`, and the list should be sorted lexicographically.
+Return all bridges, each written as `[u, v]` with `u < v`, with the whole list sorted lexicographically.

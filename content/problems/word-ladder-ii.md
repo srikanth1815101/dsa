@@ -45,9 +45,9 @@ weight: 42
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-A **transformation sequence** from word `beginWord` to word `endWord` using a dictionary `wordList` is a sequence of words `beginWord -> s1 -> s2 -> ... -> sk` such that:
-- Every adjacent pair of words differs by exactly one letter.
-- Every `si` for `1 <= i <= k` is in `wordList`. Note that `beginWord` does not need to be in `wordList`.
-- `sk == endWord`
+A **word ladder** from `beginWord` to `endWord` is a chain `beginWord -> s1 -> s2 -> ... -> sk` in which:
+- each word differs from the next in exactly one letter,
+- every word after `beginWord` (`s1` to `sk`) is in the dictionary `wordList`; `beginWord` itself need not be, and
+- the last word `sk` is `endWord`.
 
-Given two words, `beginWord` and `endWord`, and a dictionary `wordList`, return all the **shortest transformation sequences** from `beginWord` to `endWord`, or an empty list if no such sequence exists. Each sequence should be returned as a list of its words.
+Return every **shortest** word ladder from `beginWord` to `endWord`, each as a list of its words, or an empty list if no ladder exists.

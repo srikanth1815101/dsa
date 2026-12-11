@@ -43,4 +43,4 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given a binary number `n` (represented as a numeric integer containing only 0s and 1s), your task is to convert it into its decimal (base 10) representation.
+The integer `n` is written using only the digits 0 and 1, and should be read as a binary number. Convert it to its ordinary decimal (base 10) value and return that value.

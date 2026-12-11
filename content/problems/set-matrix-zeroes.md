@@ -43,6 +43,6 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an $m \times n$ integer matrix `mat`, if an element is `0`, set its entire row and column to `0`s.
+In the $m \times n$ integer matrix `mat`, every `0` causes its whole row and its whole column to become `0`.
 
-You must modify the matrix **in-place** with $O(1)$ extra space, and return the modified matrix `mat`.
+Apply this to the matrix **in place** using only $O(1)$ extra space, and return `mat`. Take care that zeros you write do not trigger further rows and columns.

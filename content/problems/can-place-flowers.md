@@ -45,6 +45,6 @@ weight: 107
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-You have a long flowerbed in which some of the plots are planted, and some are not. However, flowers cannot be planted in **adjacent** plots.
+A flowerbed is described by the integer array `flowerbed`, where `0` is an empty plot and `1` is a plot that already has a flower. Flowers may never grow in **adjacent** plots.
 
-Given an integer array `flowerbed` containing `0`'s and `1`'s, where `0` means empty and `1` means not empty, and an integer `n`, return `true` *if* `n` *new flowers can be planted in the* `flowerbed` *without violating the no-adjacent-flowers rule and* `false` *otherwise*.
+Return `true` if you can plant `n` additional flowers without any two flowers becoming neighbours, and `false` otherwise.

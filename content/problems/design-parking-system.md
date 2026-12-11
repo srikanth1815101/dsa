@@ -45,7 +45,6 @@ weight: 112
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Design a parking system for a parking lot. The parking lot has three kinds of parking spaces: **big**, **medium**, and **small**, with a fixed number of slots for each size.
+Model a parking lot with three sizes of space, **big**, **medium** and **small**, each with a fixed number of slots.
 
-Implement the `solve` function:
-Given initial capacities `big`, `medium`, `small` and an array of incoming car requests `carType` (where `1` = big, `2` = medium, and `3` = small), return a boolean array where the `i`-th element is `true` if the `i`-th car was successfully parked in an available slot of its type, and `false` otherwise.
+Write the `solve` function. It receives the starting capacities `big`, `medium` and `small`, plus an array `carType` of arriving cars (`1` = big, `2` = medium, `3` = small). Each car may only use a free space of its own size. Return a boolean array whose `i`-th value is `true` if car `i` found a space and parked, and `false` otherwise.

@@ -42,10 +42,8 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an array of integers `nums`, calculate the **equilibrium index** (also known as pivot index) of this array.
+Find the **equilibrium index** (also called the pivot index) of the integer array `nums`.
 
-The **equilibrium index** is the index where the sum of all the numbers strictly to the left of the index is equal to the sum of all the numbers strictly to the index's right.
+At an equilibrium index, the sum of the elements strictly before it equals the sum of the elements strictly after it. At the first position there is nothing to the left, so the left sum is `0`; the same applies to the right sum at the last position.
 
-If the index is on the left edge of the array, then the left sum is `0` because there are no elements to the left. This also applies to the right edge of the array.
-
-Return the **leftmost equilibrium index**. If no such index exists, return `-1`.
+Return the **leftmost** equilibrium index, or `-1` if there is none.

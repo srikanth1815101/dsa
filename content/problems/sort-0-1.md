@@ -43,8 +43,6 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an array `arr` containing only `0`s and `1`s, sort the array in-place in ascending order such that all `0`s appear before all `1`s.
+The array `arr` contains only `0`s and `1`s. Rearrange it in place so that every `0` comes before every `1`.
 
-You should achieve this in a single pass with $O(n)$ time complexity and $O(1)$ extra space.
-
-Return the sorted array.
+Do it in one pass, with $O(n)$ time and $O(1)$ extra space, and return the array.

@@ -43,8 +43,8 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given a string `s` representing a balanced algebraic expression with parentheses, determine if the expression contains any duplicate (redundant) brackets.
+The string `s` is a balanced algebraic expression that uses parentheses. Decide whether it contains any duplicate (redundant) brackets.
 
-A pair of brackets is considered duplicate if the sub-expression enclosed within them is already enclosed by another pair of brackets, meaning the outer brackets can be removed without altering the mathematical meaning.
+A bracket pair is duplicate when it wraps something that is already wrapped by another pair, such as `((a+b))`, so removing it would not change what the expression means.
 
-Return `true` if the expression contains duplicate brackets, and `false` otherwise.
+Return `true` if at least one duplicate pair exists and `false` otherwise.

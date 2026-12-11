@@ -45,8 +45,8 @@ weight: 47
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-You are given an undirected weighted graph of `n` nodes (0-indexed), represented by an edge list where `edges[i] = [a, b]` is an undirected edge connecting the nodes `a` and `b` with a probability of success of traversing that edge `succProb[i]`.
+An undirected graph has `n` nodes, numbered from `0`. Each `edges[i] = [a, b]` joins nodes `a` and `b`, and crossing that edge succeeds with probability `succProb[i]`.
 
-Given two nodes `startNode` and `endNode`, find the path with the maximum probability of success to go from `startNode` to `endNode`.
+The probability of a whole path succeeding is the product of the probabilities of its edges. Find the path from `startNode` to `endNode` with the highest success probability and return that probability.
 
-If there is no path from `startNode` to `endNode`, return `0.0`.
+Return `0.0` if `endNode` cannot be reached from `startNode`.

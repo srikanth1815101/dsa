@@ -44,4 +44,4 @@ weight: 13
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given a string `s`, check if it can be constructed by taking a substring of it and appending multiple copies of the substring together.
+Decide whether the string `s` is made by writing some shorter piece of it two or more times in a row (for example, `"abcabc"` is `"abc"` twice).

@@ -42,6 +42,6 @@ constraints:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an $m \times n$ matrix `grid` which is sorted in non-increasing order both row-wise and column-wise, return the number of **negative numbers** in `grid`.
+Every row and every column of the $m \times n$ matrix `grid` is sorted in non-increasing order. Count how many of its entries are **negative**.
 
-You must design an algorithm that runs in $O(m + n)$ time complexity.
+Use the sorted structure to finish in $O(m + n)$ time.

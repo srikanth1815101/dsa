@@ -43,10 +43,10 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an integer `n`, generate its standard multiplication table from `1` to `10`.
+Print the multiplication table of the integer `n`, from `n * 1` up to `n * 10`.
 
 ### Pattern Rules
-1. For each multiplier `i` from `1` to `10`, produce a line formatted as:
+1. For every multiplier `i` from `1` to `10`, print one line in the form:
    `n * i = result`
-2. Single space characters must separate the operands, the multiplication symbol (`*`), and the equals sign (`=`).
-3. Every line must end with a newline character (`\n`).
+2. Put a single space on each side of the `*` symbol and of the `=` sign.
+3. End every line with a newline (`\n`).

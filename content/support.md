@@ -1,6 +1,6 @@
 ---
 title: "Support CSRGO DSA"
-description: "Support the development and maintenance of the CSRGO DSA platform."
+description: "Support CSRGO DSA and help keep 394 Java practice problems, hints and solutions free: share the site, report issues, suggest problems or contribute."
 layout: "support"
 type: "support"
 ---

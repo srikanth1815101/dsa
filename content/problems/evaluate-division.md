@@ -45,10 +45,10 @@ weight: 45
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-You are given an array of variable pairs `equations` and an array of real numbers `values`, where `equations[i] = [Ai, Bi]` and `values[i]` represent the equation `Ai / Bi = values[i]`. Each `Ai` or `Bi` is a string representing a single variable.
+Each `equations[i] = [Ai, Bi]` comes with a real number `values[i]`, telling you that `Ai / Bi = values[i]`. Every `Ai` and `Bi` is a string naming a single variable.
 
-You are also given an array of query pairs `queries`, where `queries[j] = [Cj, Dj]` represents the $j^{th}$ query where you must find the answer for `Cj / Dj = ?`.
+Each query `queries[j] = [Cj, Dj]` asks for the value of `Cj / Dj`.
 
-Return an array of real numbers `ans` containing the answers to all queries. If a single answer cannot be determined or if either variable in a query does not appear in any equation, return `-1.0`.
+Return the array `ans` of answers, one per query. Use `-1.0` when an answer cannot be derived from the equations, including when a queried variable never appears in them.
 
-Note: The input is always valid. You may assume that evaluating the queries will not result in division by zero and there is no contradiction.
+Note: the input is always consistent, and no query requires dividing by zero.

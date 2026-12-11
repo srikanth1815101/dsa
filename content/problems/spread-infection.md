@@ -44,8 +44,8 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-You are given an undirected graph with `vtces` vertices (labeled from `0` to `vtces - 1`) and a 2D integer array `edges` where each edge is represented as `[u, v, wt]`.
+An undirected graph has `vtces` vertices labelled `0` to `vtces - 1`, with its edges listed in the 2D array `edges` as `[u, v, wt]`. Each vertex is a person, and each edge is a contact between two people.
 
-A person at vertex `src` becomes infected with a virus at time unit `t = 1`. In each subsequent time unit, an infected person transmits the infection to all of their direct uninfected neighbors.
+The person at vertex `src` is infected at time `t = 1`. In every following time unit, each infected person infects all of their direct contacts who are not yet infected.
 
-Given a time threshold `t`, find and return the **total number of people who will be infected** at or before time `t`.
+Return the **total number of people infected** by the end of time `t`.

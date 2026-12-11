@@ -44,6 +44,6 @@ weight: 10
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given a **0-indexed** integer array `nums` of size `n`, find the **maximum difference** between `nums[i]` and `nums[j]` (i.e., `nums[j] - nums[i]`), such that `0 <= i < j < n` and `nums[i] < nums[j]`.
+In the **0-indexed** array `nums` of length `n`, choose two positions `i < j` where the later value is bigger, `nums[i] < nums[j]`, and compute `nums[j] - nums[i]`.
 
-Return the **maximum difference**. If no such `i` and `j` exists, return `-1`.
+Return the largest such **difference**, or `-1` if no pair of positions satisfies the condition.

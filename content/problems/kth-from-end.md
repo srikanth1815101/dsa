@@ -43,8 +43,6 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an array of integers `arr` representing the initial nodes of a singly linked list and a 0-based integer offset `k`, find the value of the `k`-th node from the end of the linked list without calculating the size of the list in advance.
+A singly linked list holds the values of `arr` from head to tail. Find the node that sits `k` places from the end, where `k` is 0-based, without first counting how long the list is.
 
-Here, `k = 0` represents the tail node of the list, `k = 1` represents the second-to-last node, and so forth.
-
-Return the integer value stored in the `k`-th node from the end.
+`k = 0` means the last node, `k = 1` the one before it, and so on. Return the value stored in that node.

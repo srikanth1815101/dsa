@@ -43,8 +43,8 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-You are tasked with painting a fence of `n` posts using `k` distinct colors.
+A fence has `n` posts in a row, and each post is painted one of `k` colours.
 
-You must adhere to the condition that **no more than two adjacent fence posts can share the same color**.
+The only restriction is that **no three posts in a row may share the same colour**; two neighbouring posts with the same colour are fine.
 
-Compute and return the total number of valid ways to paint the entire fence. If painting is impossible under the constraints, return `0`.
+Return the number of different ways to paint the whole fence, or `0` if it cannot be done.

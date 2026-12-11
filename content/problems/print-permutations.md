@@ -42,4 +42,4 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given a string `str` of distinct characters, find and return all permutations of the characters of `str`.
+The string `str` has no repeated characters. Return every possible ordering (permutation) of its characters.

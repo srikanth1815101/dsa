@@ -43,4 +43,4 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given a number `n` represented in base `b` ($2 \le b \le 10$), convert it into its decimal (base 10) integer equivalent and return the resulting value.
+A number `n` is written in base `b`, where $2 \le b \le 10$. Work out the value it represents and return that value as an ordinary decimal (base 10) integer.

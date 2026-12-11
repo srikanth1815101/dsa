@@ -43,6 +43,6 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an array of integers `arr` representing the Euler tour traversal of a generic tree (n-ary tree), where `-1` represents a backtrack delimiter, calculate and return the total number of nodes (size) in the generic tree.
+A generic (n-ary) tree is supplied as the Euler tour array `arr`, where `-1` marks a step back up to the parent. Count how many nodes the tree contains and return that number.
 
-If the tree is empty, return `0`.
+Return `0` for an empty tree.

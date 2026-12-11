@@ -43,8 +43,6 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-There is a row of `n` houses, where each house can be painted one of three colors: Red, Blue, or Green. The cost of painting each house with a certain color is different and is represented by an `n x 3` array `costs`.
+`n` houses stand in a row, and each must be painted Red, Blue or Green. The price depends on the house and the colour, as given by the `n x 3` array `costs`.
 
-No two adjacent houses can have the same color.
-
-Find and return the minimum cost to paint all houses.
+Neighbouring houses must not have the same colour. Return the lowest total cost of painting every house.

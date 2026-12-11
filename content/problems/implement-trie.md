@@ -45,6 +45,6 @@ weight: 92
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-A **trie** (pronounced as "try") or **prefix tree** is a tree data structure used to efficiently store and retrieve keys in a dataset of strings.
+A **trie** (pronounced "try"), also called a **prefix tree**, stores strings character by character, so words that share a beginning share a path. This makes it fast to add words and to look words or prefixes up.
 
-Implement the `solve` function that processes a sequence of `operations` (`"insert"`, `"search"`, `"startsWith"`) with corresponding `words`, and returns a boolean array containing the results of all query operations (`search` and `startsWith`).
+Write the `solve` function. It receives a list of `operations`, each `"insert"`, `"search"` or `"startsWith"`, together with the matching `words`. `search` asks whether a whole word was inserted, and `startsWith` asks whether any inserted word begins with the given prefix. Return a boolean array holding the answer of every `search` and `startsWith`, in order.

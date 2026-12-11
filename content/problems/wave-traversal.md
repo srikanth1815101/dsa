@@ -43,8 +43,7 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given a 2D integer matrix `mat` with $r$ rows and $c$ columns, return an array of its elements traversed in **wave order** (column-by-column sinusoidal wave).
+Read the $r \times c$ integer matrix `mat` column by column in a **wave** pattern and return the elements as one array.
 
-In wave traversal:
-- For **even-indexed columns** ($0, 2, 4, \dots$), traverse elements from **top to bottom** (from row $0$ to row $r - 1$).
-- For **odd-indexed columns** ($1, 3, 5, \dots$), traverse elements from **bottom to top** (from row $r - 1$ down to row $0$).
+- For **even-numbered columns** ($0, 2, 4, \dots$), read from **top to bottom** (row $0$ to row $r - 1$).
+- For **odd-numbered columns** ($1, 3, 5, \dots$), read from **bottom to top** (row $r - 1$ to row $0$).

@@ -44,10 +44,10 @@ weight: 3
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-A peak element is an element that is strictly greater than its neighbors.
+Call an element a peak when it is strictly larger than the elements on both sides of it.
 
-Given a **0-indexed** integer array `nums`, find a peak element, and return its index. If the array contains multiple peaks, return the index to **any of the peaks**.
+In the **0-indexed** integer array `nums`, find any peak and return its index; when there are several peaks, any one of them is acceptable.
 
-You may imagine that `nums[-1] = nums[n] = -∞`. In other words, an element is always considered to be strictly greater than a neighbor that is outside the array.
+Treat the positions just outside the array as negative infinity, `nums[-1] = nums[n] = -∞`, so an edge element only has to beat its single neighbour inside the array.
 
-You must write an algorithm that runs in `O(log n)` time.
+Your algorithm must run in `O(log n)` time.

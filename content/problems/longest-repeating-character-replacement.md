@@ -44,6 +44,6 @@ weight: 14
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-You are given a string `s` and an integer `k`. You can choose any character of the string and change it to any other uppercase English character. You can perform this operation at most `k` times.
+The string `s` consists of uppercase English letters. You may change up to `k` of its characters, each into any uppercase letter you like.
 
-Return the length of the longest substring containing the same letter you can get after performing the above operations.
+After making those changes, return the length of the longest contiguous block in which every character is the same letter.

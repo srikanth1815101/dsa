@@ -44,8 +44,6 @@ weight: 4
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an integer array `nums`, find a contiguous non-empty subarray within the array that has the largest product, and return the product.
+Among all non-empty contiguous stretches of the integer array `nums`, find the one whose elements multiply to the largest product, and return that product. Keep in mind that two negative numbers multiply to a positive one.
 
-The test cases are generated so that the answer will fit in a **32-bit** integer.
-
-A **subarray** is a contiguous subsequence of the array.
+A **subarray** is a block of consecutive elements. The answer always fits in a **32-bit** integer.

@@ -43,9 +43,9 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given a sorted array of integers `nums` and a target value `target`:
+The array `nums` is sorted. For the value `target`, define:
 
-- **Ceil** is defined as the smallest element in `nums` that is greater than or equal to `target`. If no such element exists, ceil is `-1`.
-- **Floor** is defined as the greatest element in `nums` that is smaller than or equal to `target`. If no such element exists, floor is `-1`.
+- **Ceil**: the smallest element of `nums` that is greater than or equal to `target`, or `-1` if there is none.
+- **Floor**: the largest element of `nums` that is less than or equal to `target`, or `-1` if there is none.
 
-Write an algorithm with $O(\log n)$ runtime complexity to find the ceil and floor of `target`, and return an array of size 2 containing `[ceil, floor]`.
+Find both in $O(\log n)$ time and return them as the two-element array `[ceil, floor]`.

@@ -45,6 +45,6 @@ weight: 61
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-You have `k` lists of sorted integers in **non-decreasing order**. Find the **smallest range** that includes at least one number from each of the `k` lists.
+You have `k` lists of integers, each sorted in **non-decreasing order**. Find the **narrowest range** `[a, b]` that contains at least one number from every list.
 
-We define the range `[a, b]` is smaller than range `[c, d]` if `b - a < d - c` or `a < c` if `b - a == d - c`.
+Range `[a, b]` is narrower than `[c, d]` if `b - a < d - c`, or if both have the same width and `a < c`.

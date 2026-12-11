@@ -43,4 +43,4 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given a non-negative decimal integer `n`, your task is to convert it into its binary (base 2) representation.
+Convert the non-negative decimal integer `n` into binary (base 2) and return its binary representation.

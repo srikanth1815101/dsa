@@ -42,10 +42,9 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given a string `s`, compress it using **Run-Length Encoding (RLE)** according to the following rules:
-- For every consecutive group of identical characters:
-  - Append the character.
-  - If the character group has length strictly greater than `1`, append the count of occurrences.
-  - If the group has length `1`, do not append any number.
+Shorten the string `s` with **Run-Length Encoding (RLE)**. For each run of identical neighbouring characters:
+- write the character once, and
+- if the run is longer than `1`, write its length right after it;
+- a run of length `1` gets no number.
 
 Return the compressed string.

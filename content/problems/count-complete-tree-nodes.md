@@ -44,8 +44,8 @@ weight: 32
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given the root of a **complete** binary tree represented by its pre-order serialized array (where `-1` denotes a null node), return the number of nodes in the tree.
+A **complete** binary tree is given by its pre-order serialization, where `-1` marks a null node. Return how many nodes it contains.
 
-According to Wikipedia, every level in a complete binary tree, except possibly the last, is completely filled, and all nodes in the last level are as far left as possible. It can have between `1` and `2^h` nodes inclusive at the last level `h`.
+In a complete binary tree, every level is full except possibly the last, and the nodes on the last level are packed as far to the left as possible, so the last level `h` holds anywhere from `1` to `2^h` nodes.
 
-Design an algorithm that runs in less than $O(N)$ time complexity.
+Your algorithm should use that structure to run faster than $O(N)$.

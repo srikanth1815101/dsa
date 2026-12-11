@@ -42,8 +42,6 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an array `nums` of positive integers representing the number of chocolates in different packets, and an integer `m` representing the number of children.
+Each value in `nums` is the number of chocolates in one packet, and `m` children are waiting. Every child must be given exactly one whole packet.
 
-Every child must receive exactly one packet.
-
-Distribute chocolate packets such that the difference between the maximum number of chocolates given to a child and the minimum number of chocolates given to a child is minimized. Return this minimum difference.
+Among the children who receive packets, look at the difference between the largest packet and the smallest packet handed out. Choose the packets so that this difference is as small as possible, and return that minimum difference.

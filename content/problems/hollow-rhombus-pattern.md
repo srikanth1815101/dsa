@@ -43,13 +43,13 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an odd integer `n`, generate a hollow rhombus (diamond outline) pattern of asterisks (`*`) spanning `n` rows.
+Print only the outline of a diamond (a hollow rhombus) in asterisks (`*`), `n` rows tall, where `n` is odd.
 
-In this pattern:
-- The pattern consists of `n` rows where `n` is guaranteed to be an odd positive integer.
-- The outline forms a symmetric hollow diamond shape:
-  - The first row (top apex) and the last row (bottom apex) contain exactly `1` asterisk at column `(n / 2) + 1`.
-  - Every intermediate row contains exactly `2` asterisks situated at symmetric left and right perimeter positions.
-- Cells before and between the perimeter asterisks are filled with tab delimiters (`\t`).
-- Every row (including the final row) must end with a newline character (`\n`).
-- There must be no trailing tab or whitespace after the last star of any row.
+Formatting rules:
+- `n` is always an odd positive integer.
+- The outline is a symmetric diamond:
+  - The top row and the bottom row each have a single asterisk, at column `(n / 2) + 1`.
+  - Every row in between has exactly `2` asterisks, at mirror-image positions on the left and right edges of the diamond.
+- Cells before and between the edge asterisks are filled with tab characters (`\t`).
+- End every row, including the last, with a newline (`\n`).
+- Nothing may follow the last star of a row: no trailing tabs or spaces.

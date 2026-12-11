@@ -44,8 +44,6 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given a collection of candidate numbers (`candidates`) and a target number (`target`), find and return all unique combinations in `candidates` where the candidate numbers sum to `target`.
+The array `candidates` may contain repeated values. List every combination of its elements that adds up to `target`, where each element can be used at most **once**.
 
-Each number in `candidates` may only be used **once** in the combination.
-
-**Note**: The solution set must not contain duplicate combinations.
+**Note**: Two combinations that contain the same values are the same combination, so each one must appear only once in the result, even when `candidates` has duplicates.

@@ -43,4 +43,4 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an array of non-negative integers `arr` representing bar heights, generate a vertical text-based **bar chart** representing the values of the array from top to bottom.
+Each value in the array `arr` of non-negative integers is the height of one bar. Print these bars as a vertical text **bar chart**, drawing from the tallest level at the top down to the base.

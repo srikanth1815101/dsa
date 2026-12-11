@@ -44,8 +44,8 @@ weight: 34
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given a set of `n` jobs where each job `i` has a unique ID, a deadline, and a profit associated with it. Each job takes `1` unit of time to complete and only one job can be scheduled at any time slot. We earn the profit associated with a job if and only if the job is completed by or before its deadline.
+You have `n` jobs. Each job has a unique ID, a deadline and a profit. Every job takes exactly `1` unit of time, only one job can run in any time slot, and a job's profit is earned only if it finishes on or before its deadline.
 
-Find the number of jobs scheduled and the maximum total profit that can be earned.
+Schedule the jobs to earn as much as possible, and report how many jobs that schedule completes and the total profit it earns.
 
-In the input, jobs are represented as a 2D array where each row represents `[id, deadline, profit]`. Return an array of size `2` containing `[countOfJobs, maxProfit]`.
+The jobs arrive as a 2D array of rows `[id, deadline, profit]`. Return the two-element array `[countOfJobs, maxProfit]`.

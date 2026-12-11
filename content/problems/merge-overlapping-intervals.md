@@ -43,6 +43,6 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an array of `intervals` where `intervals[i] = [start_i, end_i]`, merge all overlapping intervals.
+Each `intervals[i] = [start_i, end_i]` is a range. Two ranges overlap when one starts at or before the moment the other ends.
 
-Two intervals overlap if the start time of one is less than or equal to the end time of the other. Return an array of the non-overlapping intervals that cover all intervals in the input.
+Combine overlapping ranges into single ranges and return the resulting non-overlapping ranges, which together cover everything the input covered.

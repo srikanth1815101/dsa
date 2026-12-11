@@ -43,6 +43,6 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an array of integers `arr` representing the Euler tour traversal of a generic tree, return the level-order traversal (breadth-first search) of the tree as an array.
+A generic tree is supplied as the Euler tour array `arr`. Return its node values in level order (breadth-first).
 
-Nodes on the same level should appear from left to right, and higher levels must precede lower levels. If the tree is empty, return an empty array.
+List the root's level first, then each deeper level in turn, with the nodes on each level from left to right. Return an empty array for an empty tree.

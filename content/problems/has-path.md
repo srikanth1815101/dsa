@@ -44,8 +44,6 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an undirected graph with `vtces` vertices (labeled from `0` to `vtces - 1`) and a 2D integer array `edges` where each edge is represented as `[u, v, wt]`.
+An undirected graph has `vtces` vertices labelled `0` to `vtces - 1`, with its edges listed in the 2D array `edges` as `[u, v, wt]`.
 
-Given two vertices `src` and `dest`, determine whether there exists a valid path between `src` and `dest` using **Depth-First Search (DFS)**.
-
-Return `true` if a path exists, otherwise return `false`.
+Using **Depth-First Search (DFS)**, determine whether vertex `dest` can be reached from vertex `src`. Return `true` if there is a path and `false` otherwise.

@@ -43,6 +43,6 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given two positive integers `n1` and `n2`, your task is to find their Greatest Common Divisor (GCD) and Least Common Multiple (LCM). 
+For two positive integers `n1` and `n2`, compute their Greatest Common Divisor (GCD) and Least Common Multiple (LCM).
 
-GCD is the largest positive integer that divides both numbers without leaving a remainder. LCM is the smallest positive integer that is divisible by both numbers.
+The GCD is the largest positive integer that divides both numbers exactly, and the LCM is the smallest positive integer that both numbers divide exactly.

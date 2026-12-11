@@ -43,6 +43,6 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an $n \times n$ 2D integer matrix `mat` representing an image, rotate the image by **90 degrees counter-clockwise (anti-clockwise)** in-place.
+The $n \times n$ integer matrix `mat` represents a square image. Turn the image **90 degrees anti-clockwise (counter-clockwise)** in place.
 
-You must rotate the input matrix directly in memory without allocating another full 2D matrix, and return the modified matrix `mat`.
+Work directly on `mat` without creating a second full-size matrix, and return it.

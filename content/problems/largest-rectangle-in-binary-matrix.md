@@ -44,4 +44,4 @@ weight: 99
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given a 2D binary matrix `matrix` filled with `'0'`s and `'1'`s, find the largest rectangle containing only `'1'`s and return its area.
+The 2D matrix `matrix` is filled with the characters `'0'` and `'1'`. Find the largest axis-aligned rectangle made up entirely of `'1'` cells and return its area.

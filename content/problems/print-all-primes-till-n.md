@@ -43,4 +43,4 @@ realWorld: # Exactly 3 real world
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an integer `N`, write a program to return a list of all prime numbers from 2 up to `N`. A prime number is a natural number greater than 1 that is only divisible by 1 and itself.
+Return a list of every prime number from 2 up to and including `N`. A prime is a natural number greater than 1 whose only divisors are 1 and itself.

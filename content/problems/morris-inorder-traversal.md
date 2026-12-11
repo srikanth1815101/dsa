@@ -44,6 +44,6 @@ weight: 28
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given a binary tree represented by its pre-order serialized array (where `-1` denotes a null node), return its inorder traversal without using recursion or an auxiliary stack, utilizing Morris Inorder Traversal.
+A binary tree is given by its pre-order serialization, where `-1` marks a null node. Return its inorder traversal using Morris Traversal, without recursion and without an explicit stack.
 
-Morris Traversal is an algorithm that achieves $O(N)$ time complexity while requiring only $O(1)$ auxiliary space by establishing temporary predecessor threads that are dismantled after traversal.
+Morris Traversal temporarily links each node's inorder predecessor back to it so the walk can return upward, then removes those links again. It visits every node in $O(N)$ time using only $O(1)$ extra space.

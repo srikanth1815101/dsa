@@ -43,4 +43,4 @@ weight: 76
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given two integers `a` and `b`, return the **sum of the two integers** without using the operators `+` and `-`.
+Return the **sum** of the integers `a` and `b` without using the `+` or `-` operators; bitwise operations are allowed.

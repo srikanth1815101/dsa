@@ -44,8 +44,8 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given a connected, weighted, and undirected graph containing `vtces` vertices (labeled from `0` to `vtces - 1`) and a 2D integer array `edges` where each edge is represented as `[u, v, wt]`.
+A weighted undirected graph has `vtces` vertices labelled `0` to `vtces - 1`, with its edges listed in the 2D array `edges` as `[u, v, wt]`.
 
-Compute and return the **total minimum weight** of a Minimum Spanning Tree (MST) using **Prim's Algorithm**.
+Use **Prim's Algorithm** to build a Minimum Spanning Tree (MST), a set of edges connecting every vertex with the smallest total weight, and return that **total weight**.
 
-If the graph is disconnected and a spanning tree cannot cover all vertices, return `-1`.
+If the graph is not connected, so no spanning tree can reach every vertex, return `-1`.

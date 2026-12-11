@@ -43,11 +43,10 @@ realWorld:
   - title: "Complex Manufacturing Assembly Pipelines"
     description: "Industrial robotic assembly pipelines schedule subassembly steps in valid physical precedence orders."
 ---
-
 <!-- All rights reserved to CSRGO DSA -->
 
-There are a total of `numCourses` courses you have to take, labeled from `0` to `numCourses - 1`. You are given an array `prerequisites` where `prerequisites[i] = [ai, bi]` indicates that you **must** take course `bi` first if you want to take course `ai`.
+You need to complete `numCourses` courses labelled `0` to `numCourses - 1`. Each pair `prerequisites[i] = [ai, bi]` means course `bi` **must** be completed before course `ai` can be started.
 
-- For example, the pair `[0, 1]` indicates that to take course `0` you have to first take course `1`.
+- For instance, `[0, 1]` means you have to finish course `1` before starting course `0`.
 
-Return the ordering of courses you should take to finish all courses. If there are many valid answers, return any of them (or the deterministic lexicographical order). If it is impossible to finish all courses, return an empty array `[]`.
+Return an order in which all the courses can be taken. Any valid order is accepted (the deterministic lexicographical order is fine). If the prerequisites make it impossible to finish every course, return an empty array `[]`.

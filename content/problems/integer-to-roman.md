@@ -41,7 +41,7 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Seven different symbols represent Roman numerals with the following values:
+Roman numerals use seven symbols:
 
 | Symbol | Value |
 |---|---|
@@ -53,6 +53,6 @@ Seven different symbols represent Roman numerals with the following values:
 | D | 500 |
 | M | 1000 |
 
-Roman numerals are formed by appending the conversions of decimal place values from highest to lowest. Converting 39 is 30 + 9, which is `XXX` + `IX` = `XXXIX`. Converting 246 is 200 + 40 + 6, which is `CC` + `XL` + `VI` = `CCXLVI`.
+A number is written by converting each decimal place separately, from the largest place to the smallest, and joining the pieces. Places that would need four of the same symbol use the subtractive forms instead (`IV` = 4, `IX` = 9, `XL` = 40, `XC` = 90, `CD` = 400, `CM` = 900). For example, 39 is 30 + 9, written `XXX` + `IX` = `XXXIX`, and 246 is 200 + 40 + 6, written `CC` + `XL` + `VI` = `CCXLVI`.
 
-Given an integer `num`, convert it to a Roman numeral and return its string representation.
+Convert the integer `num` into Roman numerals and return the resulting string.

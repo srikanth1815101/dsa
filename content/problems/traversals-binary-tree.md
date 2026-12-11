@@ -43,11 +43,11 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an array of integers `arr` representing a pre-order binary tree serialization with `-1` denoting `null`, compute the pre-order, in-order, and post-order traversals of the binary tree.
+A binary tree is supplied as its pre-order serialization `arr`, with `-1` standing for `null`. Produce its pre-order, in-order and post-order traversals.
 
-Return a 2D integer array where:
-- Row 0 contains the pre-order traversal sequence.
-- Row 1 contains the in-order traversal sequence.
-- Row 2 contains the post-order traversal sequence.
+Return them as a 2D integer array:
+- Row 0 is the pre-order traversal.
+- Row 1 is the in-order traversal.
+- Row 2 is the post-order traversal.
 
-If the tree is empty, return an empty 2D array of dimensions `[3][0]`.
+For an empty tree, return an empty 2D array of size `[3][0]`.

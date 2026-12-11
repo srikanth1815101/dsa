@@ -41,4 +41,4 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given a positive integer `n`, generate and print the numbers from `1` up to `n` in increasing order using recursion.
+Using recursion, print the numbers from `1` up to `n`, one per step, for the positive integer `n`.

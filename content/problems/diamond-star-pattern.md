@@ -43,13 +43,13 @@ realWorld:
 ---
 <!-- All rights reserved to CSRGO DSA -->
 
-Given an odd integer `n`, generate a solid symmetrical diamond pattern of asterisks (`*`) having `n` rows.
+Print a filled diamond of asterisks (`*`) that is `n` rows tall, where `n` is odd.
 
-In this pattern:
-- The pattern consists of `n` rows where `n` is guaranteed to be an odd positive integer.
-- The middle row (row `(n / 2) + 1`) contains `n` stars and `0` leading tabs.
-- Prior to the middle row, each row decreases leading tabs by `1` and increases the star count by `2`.
-- After the middle row, each row increases leading tabs by `1` and decreases the star count by `2`.
-- Consecutive stars in the same row are separated by a tab character (`\t`).
-- Every row (including the final row) must end with a newline character (`\n`).
-- There must be no trailing tab or whitespace after the last star of any row.
+Formatting rules:
+- `n` is always an odd positive integer.
+- The middle row, row `(n / 2) + 1`, is the widest: `n` stars with `0` leading tabs.
+- Moving toward the middle from the top, each row has one fewer leading tab and two more stars than the row above.
+- Moving away from the middle toward the bottom, each row has one more leading tab and two fewer stars.
+- Separate stars in a row with a tab character (`\t`).
+- End every row, including the last, with a newline (`\n`).
+- Nothing may follow the last star of a row: no trailing tabs or spaces.

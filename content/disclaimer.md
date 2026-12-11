@@ -1,5 +1,6 @@
 ---
 title: "Disclaimer"
+description: "Disclaimer for CSRGO DSA: problems, hints and solutions are for learning only, company tags are indicative, and code is provided as is without warranty."
 date: 2026-03-13
 layout: "legal"
 ---
